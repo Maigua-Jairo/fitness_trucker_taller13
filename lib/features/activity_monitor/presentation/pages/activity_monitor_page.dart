@@ -5,6 +5,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../domain/entities/movement_activity.dart';
 import '../cubit/activity_monitor_cubit.dart';
+import '../widgets/diagnostics_panel.dart';
 
 class ActivityMonitorPage extends StatelessWidget {
   const ActivityMonitorPage({super.key});
@@ -77,6 +78,8 @@ class ActivityMonitorPage extends StatelessWidget {
                       padding: const EdgeInsets.symmetric(vertical: 16),
                     ),
                   ),
+                  const SizedBox(height: 16),
+                  DiagnosticsPanel(diagnostics: state.diagnostics),
                   if (state.permissionDenied) ...[
                     const SizedBox(height: 16),
                     const Text(

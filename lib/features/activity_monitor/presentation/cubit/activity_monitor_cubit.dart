@@ -18,35 +18,34 @@ class ActivityMonitorState extends Equatable {
     this.activity,
     this.fallEventId = 0,
     this.permissionDenied = false,
+    this.diagnostics,
   });
 
   final bool monitoring;
-
-  /// Actividad confirmada (ya pasó el debounce y se anunció)
   final MovementActivity? activity;
-
-  /// Se incrementa en cada caída para disparar el diálogo
   final int fallEventId;
-
   final bool permissionDenied;
+  final MotionDiagnostics? diagnostics;
 
   ActivityMonitorState copyWith({
     bool? monitoring,
     MovementActivity? activity,
     int? fallEventId,
     bool? permissionDenied,
+    MotionDiagnostics? diagnostics,
   }) {
     return ActivityMonitorState(
       monitoring: monitoring ?? this.monitoring,
       activity: activity ?? this.activity,
       fallEventId: fallEventId ?? this.fallEventId,
       permissionDenied: permissionDenied ?? this.permissionDenied,
+      diagnostics: diagnostics ?? this.diagnostics,
     );
   }
 
   @override
   List<Object?> get props =>
-      [monitoring, activity, fallEventId, permissionDenied];
+      [monitoring, activity, fallEventId, permissionDenied, diagnostics];
 }
 
 class ActivityMonitorCubit extends Cubit<ActivityMonitorState> {
@@ -71,6 +70,14 @@ class ActivityMonitorCubit extends Cubit<ActivityMonitorState> {
 
   StreamSubscription<MotionSample>? _subscription;
 
+  // Métricas para el diagnóstico
+  int _samplesInSecond = 0;
+  int _sampleRate = 0;
+  DateTime? _secondStart;
+  double _peakRaw = 0;
+  DateTime? _peakWindowStart;
+  DateTime? _lastDiagnosticAt;
+
   Future<void> start() async {
     if (state.monitoring) return;
 
@@ -92,21 +99,64 @@ class ActivityMonitorCubit extends Cubit<ActivityMonitorState> {
   }
 
   void _onSample(MotionSample sample) {
+    final t = sample.time;
     final frame = _analyzer.analyze(sample);
+    _updateRateAndPeak(frame, t);
 
-    // Caídas: sin debounce, el aviso es inmediato
-    final fallDetected = _fallDetector.analyze(frame.rawMagnitude, sample.time);
+    final fallDetected = _fallDetector.analyze(frame.rawMagnitude, t);
     if (fallDetected) {
       _voice.speak('Detecté una posible caída. ¿Estás bien?');
       emit(state.copyWith(fallEventId: state.fallEventId + 1));
     }
 
-    // Actividad: solo cuando el estado es estable y nuevo
-    final confirmed = _debouncer.offer(frame.activity, sample.time);
+    final confirmed = _debouncer.offer(frame.activity, t);
     if (confirmed != null) {
       _voice.speak(confirmed.announcement);
       emit(state.copyWith(activity: confirmed));
     }
+
+    if (_shouldEmitDiagnostics(t)) {
+      emit(state.copyWith(
+        diagnostics: MotionDiagnostics(
+          sampleRate: _sampleRate,
+          rawMagnitude: frame.rawMagnitude,
+          peakRaw: _peakRaw,
+          rms: frame.rms,
+          averageInterval: frame.averageInterval,
+          activity: frame.activity,
+        ),
+      ));
+    }
+  }
+
+  void _updateRateAndPeak(MotionFrame frame, DateTime t) {
+    // Muestras por segundo
+    _samplesInSecond++;
+    _secondStart ??= t;
+    if (t.difference(_secondStart!) >= const Duration(seconds: 1)) {
+      _sampleRate = _samplesInSecond;
+      _samplesInSecond = 0;
+      _secondStart = t;
+    }
+
+    // Pico de magnitud bruta en ventanas de 3 s
+    _peakWindowStart ??= t;
+    if (t.difference(_peakWindowStart!) >= const Duration(seconds: 3)) {
+      _peakRaw = 0;
+      _peakWindowStart = t;
+    }
+    if (frame.rawMagnitude > _peakRaw) _peakRaw = frame.rawMagnitude;
+  }
+
+  /// Limita las actualizaciones de pantalla a 4 por segundo
+  bool _shouldEmitDiagnostics(DateTime t) {
+    final last = _lastDiagnosticAt;
+    if (last != null &&
+        t.difference(last) < const Duration(milliseconds: 250)) {
+      return false;
+    }
+    _lastDiagnosticAt = t;
+    return true;
   }
 
   @override

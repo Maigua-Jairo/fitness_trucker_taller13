@@ -28,7 +28,7 @@ class DetectionConfig {
     freeFallThreshold: 3.0,
     freeFallMinDuration: Duration(milliseconds: 150),
     impactWindow: Duration(seconds: 1),
-    impactThreshold: 22.0,
+    impactThreshold: 13.0,
     fallCooldown: Duration(seconds: 30),
     debounceHold: Duration(seconds: 1),
   );

@@ -5,11 +5,8 @@ import '../config/detection_config.dart';
 import '../entities/motion_sample.dart';
 import '../entities/movement_activity.dart';
 
-/// Convierte muestras crudas en actividad.
-/// - Quita la gravedad con un filtro pasabajos (queda la aceleración lineal).
-/// - Cuenta pasos con umbral + histéresis + periodo refractario.
-/// - Clasifica por reposo (RMS) y por intervalo entre pasos (cadencia).
-/// Dart puro: se puede probar sin dispositivo.
+/// Convierte muestras crudas en actividad y expone las métricas intermedias
+/// (RMS e intervalo entre pasos) para poder calibrar.
 class MotionAnalyzer {
   MotionAnalyzer({this.config = DetectionConfig.defaults});
 
@@ -33,14 +30,18 @@ class MotionAnalyzer {
     final linear = math.sqrt(lx * lx + ly * ly + lz * lz);
 
     _detectStep(linear, s.time);
-
     _linearHistory.add((s.time, linear));
     _trimHistory(s.time);
+
+    final rms = _rms();
+    final averageInterval = _averageInterval();
 
     return MotionFrame(
       time: s.time,
       rawMagnitude: raw,
-      activity: _classify(s.time),
+      activity: _classify(s.time, rms, averageInterval),
+      rms: rms,
+      averageInterval: averageInterval,
     );
   }
 
@@ -80,28 +81,35 @@ class MotionAnalyzer {
     }
   }
 
-  MovementActivity _classify(DateTime now) {
-    if (_linearHistory.isEmpty) return MovementActivity.still;
-
+  double _rms() {
+    if (_linearHistory.isEmpty) return 0;
     var sumSquares = 0.0;
     for (final (_, value) in _linearHistory) {
       sumSquares += value * value;
     }
-    final rms = math.sqrt(sumSquares / _linearHistory.length);
-    if (rms < config.stillRms) return MovementActivity.still;
+    return math.sqrt(sumSquares / _linearHistory.length);
+  }
 
-    if (_stepTimes.length < 2) return MovementActivity.still;
-    if (now.difference(_stepTimes.last) > config.stepTimeout) {
-      return MovementActivity.still;
-    }
-
+  double? _averageInterval() {
+    if (_stepTimes.length < 2) return null;
     final times = _stepTimes.toList();
     var totalSeconds = 0.0;
     for (var i = 1; i < times.length; i++) {
       totalSeconds += times[i].difference(times[i - 1]).inMicroseconds / 1e6;
     }
-    final averageInterval = totalSeconds / (times.length - 1);
+    return totalSeconds / (times.length - 1);
+  }
 
+  MovementActivity _classify(
+    DateTime now,
+    double rms,
+    double? averageInterval,
+  ) {
+    if (rms < config.stillRms) return MovementActivity.still;
+    if (averageInterval == null) return MovementActivity.still;
+    if (now.difference(_stepTimes.last) > config.stepTimeout) {
+      return MovementActivity.still;
+    }
     return averageInterval <= config.runningMaxIntervalSeconds
         ? MovementActivity.running
         : MovementActivity.walking;
