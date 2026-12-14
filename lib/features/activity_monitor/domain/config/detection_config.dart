@@ -65,4 +65,56 @@ class DetectionConfig {
   final double impactThreshold;
   final Duration fallCooldown;
   final Duration debounceHold;
+
+  DetectionConfig copyWith({
+    double? gravityAlpha,
+    double? stepThreshold,
+    double? stepHysteresisRatio,
+    Duration? stepRefractory,
+    int? stepSequenceConfirmationCount,
+    double? stepIntervalToleranceSeconds,
+    int? minimumStepsForRunning,
+    int? minimumStepsForClassification,
+    Duration? rmsWindow,
+    double? stillRms,
+    Duration? stepTimeout,
+    double? fastRunningIntervalSeconds,
+    double? runningMaxIntervalSeconds,
+    double? runningMinRms,
+    double? freeFallThreshold,
+    Duration? freeFallMinDuration,
+    Duration? impactWindow,
+    double? impactThreshold,
+    Duration? fallCooldown,
+    Duration? debounceHold,
+  }) {
+    return DetectionConfig(
+      gravityAlpha: gravityAlpha ?? this.gravityAlpha,
+      stepThreshold: stepThreshold ?? this.stepThreshold,
+      stepHysteresisRatio: stepHysteresisRatio ?? this.stepHysteresisRatio,
+      stepRefractory: stepRefractory ?? this.stepRefractory,
+      stepSequenceConfirmationCount:
+          stepSequenceConfirmationCount ?? this.stepSequenceConfirmationCount,
+      stepIntervalToleranceSeconds:
+          stepIntervalToleranceSeconds ?? this.stepIntervalToleranceSeconds,
+      minimumStepsForRunning:
+          minimumStepsForRunning ?? this.minimumStepsForRunning,
+      minimumStepsForClassification:
+          minimumStepsForClassification ?? this.minimumStepsForClassification,
+      rmsWindow: rmsWindow ?? this.rmsWindow,
+      stillRms: stillRms ?? this.stillRms,
+      stepTimeout: stepTimeout ?? this.stepTimeout,
+      fastRunningIntervalSeconds:
+          fastRunningIntervalSeconds ?? this.fastRunningIntervalSeconds,
+      runningMaxIntervalSeconds:
+          runningMaxIntervalSeconds ?? this.runningMaxIntervalSeconds,
+      runningMinRms: runningMinRms ?? this.runningMinRms,
+      freeFallThreshold: freeFallThreshold ?? this.freeFallThreshold,
+      freeFallMinDuration: freeFallMinDuration ?? this.freeFallMinDuration,
+      impactWindow: impactWindow ?? this.impactWindow,
+      impactThreshold: impactThreshold ?? this.impactThreshold,
+      fallCooldown: fallCooldown ?? this.fallCooldown,
+      debounceHold: debounceHold ?? this.debounceHold,
+    );
+  }
 }

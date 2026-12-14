@@ -109,6 +109,12 @@ class MotionAnalyzer {
   }
 
   void _recordStepCountCandidate(DateTime time) {
+    // Modo inmediato: cuenta cada paso válido sin esperar secuencia previa
+    if (config.stepSequenceConfirmationCount <= 1) {
+      _totalSteps++;
+      return;
+    }
+
     final previous = _stepCountCandidates.isEmpty
         ? null
         : _stepCountCandidates.last;
@@ -144,6 +150,9 @@ class MotionAnalyzer {
   bool _hasConsistentStepSequence() {
     if (_stepCountCandidates.length < config.stepSequenceConfirmationCount) {
       return false;
+    }
+    if (_stepCountCandidates.length < 2) {
+      return true;
     }
 
     final times = _stepCountCandidates.toList();
@@ -196,11 +205,14 @@ class MotionAnalyzer {
     double? averageInterval,
   ) {
     if (rms < config.stillRms) return MovementActivity.still;
-    if (_stepTimes.length < config.minimumStepsForRunning ||
-        averageInterval == null) {
+    if (_stepTimes.isEmpty) return MovementActivity.still;
+    if (now.difference(_stepTimes.last) > config.stepTimeout) {
       return MovementActivity.still;
     }
-    if (now.difference(_stepTimes.last) > config.stepTimeout) {
+    // Si la energía (RMS) ya supera el umbral de carrera, clasifica de inmediato
+    if (rms >= config.runningMinRms) return MovementActivity.running;
+    if (_stepTimes.length < config.minimumStepsForRunning ||
+        averageInterval == null) {
       return MovementActivity.still;
     }
     if (_hasRunningCadence(rms)) return MovementActivity.running;
@@ -210,7 +222,14 @@ class MotionAnalyzer {
   }
 
   bool _hasRunningCadence(double rms) {
+    if (rms >= config.runningMinRms) return true;
     final times = _stepTimes.toList();
+    if (times.length < 2) return false;
+
+    final lastInterval =
+        times.last.difference(times[times.length - 2]).inMicroseconds / 1e6;
+    if (lastInterval <= config.fastRunningIntervalSeconds) return true;
+
     final intervals = <double>[];
     for (var i = 1; i < times.length; i++) {
       final interval =
@@ -219,9 +238,8 @@ class MotionAnalyzer {
       intervals.add(interval);
     }
 
-    final fastCadence = intervals.every(
+    return intervals.every(
       (interval) => interval <= config.fastRunningIntervalSeconds,
     );
-    return fastCadence || rms >= config.runningMinRms;
   }
 }

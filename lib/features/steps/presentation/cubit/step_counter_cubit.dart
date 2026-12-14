@@ -11,36 +11,75 @@ import '../../../activity_monitor/domain/services/motion_analyzer.dart';
 import '../../../activity_monitor/domain/services/stable_value_debouncer.dart';
 import '../../../auth/domain/entities/step_data.dart';
 
+class StepSessionSummary extends Equatable {
+  const StepSessionSummary({
+    required this.steps,
+    required this.calories,
+    required this.durationSeconds,
+    required this.predominantActivity,
+  });
+
+  final int steps;
+  final double calories;
+  final int durationSeconds;
+
+  /// 'walking', 'running' o 'still'
+  final String predominantActivity;
+
+  @override
+  List<Object> get props => [
+        steps,
+        calories,
+        durationSeconds,
+        predominantActivity,
+      ];
+}
+
 class StepCounterState extends Equatable {
   const StepCounterState({
     this.tracking = false,
     this.data,
     this.permissionDenied = false,
+    this.elapsedSeconds = 0,
+    this.pendingSummary,
   });
 
   final bool tracking;
   final StepData? data;
   final bool permissionDenied;
+  final int elapsedSeconds;
+  final StepSessionSummary? pendingSummary;
 
   StepCounterState copyWith({
     bool? tracking,
     StepData? data,
     bool? permissionDenied,
+    int? elapsedSeconds,
+    StepSessionSummary? pendingSummary,
+    bool clearPendingSummary = false,
   }) {
     return StepCounterState(
       tracking: tracking ?? this.tracking,
       data: data ?? this.data,
       permissionDenied: permissionDenied ?? this.permissionDenied,
+      elapsedSeconds: elapsedSeconds ?? this.elapsedSeconds,
+      pendingSummary: clearPendingSummary
+          ? null
+          : (pendingSummary ?? this.pendingSummary),
     );
   }
 
   @override
-  List<Object?> get props => [tracking, data, permissionDenied];
+  List<Object?> get props => [
+        tracking,
+        data,
+        permissionDenied,
+        elapsedSeconds,
+        pendingSummary,
+      ];
 }
 
-/// Cuenta pasos con el mismo analizador que usa el reto.
-/// Solo emite cuando cambian los pasos o la actividad confirmada,
-/// para no reconstruir la UI con cada muestra del sensor (~50 por segundo).
+/// Cuenta pasos en tiempo real con respuesta inmediata paso a paso.
 class StepCounterCubit extends Cubit<StepCounterState> {
   StepCounterCubit({required AccelerometerSource source})
       : _source = source,
@@ -48,10 +87,31 @@ class StepCounterCubit extends Cubit<StepCounterState> {
 
   final AccelerometerSource _source;
 
+  static final DetectionConfig _liveStepConfig =
+      DetectionConfig.defaults.copyWith(
+    stepSequenceConfirmationCount: 1,
+    stepThreshold: 0.85,
+    stillRms: 0.28,
+    rmsWindow: const Duration(milliseconds: 1200),
+    stepTimeout: const Duration(milliseconds: 1400),
+    runningMinRms: 0.55,
+    fastRunningIntervalSeconds: 0.45,
+    runningMaxIntervalSeconds: 0.62,
+    debounceHold: const Duration(milliseconds: 1300),
+  );
+
   MotionAnalyzer? _analyzer;
   StableValueDebouncer<MovementActivity>? _debouncer;
   StreamSubscription<MotionSample>? _subscription;
+  Timer? _clockTimer;
+
   MovementActivity _activity = MovementActivity.still;
+  DateTime? _sessionStart;
+  final Map<MovementActivity, int> _activitySamples = {
+    MovementActivity.still: 0,
+    MovementActivity.walking: 0,
+    MovementActivity.running: 0,
+  };
 
   Future<void> start() async {
     if (state.tracking) return;
@@ -62,25 +122,69 @@ class StepCounterCubit extends Cubit<StepCounterState> {
       return;
     }
 
-    // Estado nuevo en cada inicio: sin pasos ni gravedad de la sesión anterior
-    _analyzer = MotionAnalyzer();
+    _analyzer = MotionAnalyzer(config: _liveStepConfig);
     _debouncer = StableValueDebouncer<MovementActivity>(
-      hold: DetectionConfig.defaults.debounceHold,
+      hold: _liveStepConfig.debounceHold,
     );
     _activity = MovementActivity.still;
+    _sessionStart = DateTime.now();
+    _activitySamples[MovementActivity.still] = 0;
+    _activitySamples[MovementActivity.walking] = 0;
+    _activitySamples[MovementActivity.running] = 0;
+
+    _clockTimer?.cancel();
+    _clockTimer = Timer.periodic(const Duration(seconds: 1), (_) {
+      if (!state.tracking || _sessionStart == null) return;
+      final elapsed = DateTime.now().difference(_sessionStart!).inSeconds;
+      if (elapsed != state.elapsedSeconds) {
+        emit(state.copyWith(elapsedSeconds: elapsed));
+      }
+    });
 
     _subscription = _source.samples.listen(_onSample);
-    emit(state.copyWith(
-      tracking: true,
-      permissionDenied: false,
-      data: _buildData(0),
-    ));
+    emit(
+      state.copyWith(
+        tracking: true,
+        permissionDenied: false,
+        elapsedSeconds: 0,
+        data: _buildData(0),
+        clearPendingSummary: true,
+      ),
+    );
   }
 
   Future<void> stop() async {
+    if (!state.tracking) return;
+
     await _subscription?.cancel();
     _subscription = null;
-    emit(state.copyWith(tracking: false));
+    _clockTimer?.cancel();
+    _clockTimer = null;
+
+    final start = _sessionStart;
+    final durationSeconds = start == null
+        ? state.elapsedSeconds
+        : DateTime.now().difference(start).inSeconds;
+    final currentData = state.data ?? _buildData(0);
+
+    final summary = StepSessionSummary(
+      steps: currentData.stepCount,
+      calories: currentData.estimatedCalories,
+      durationSeconds: durationSeconds < 1 ? 1 : durationSeconds,
+      predominantActivity: _resolvePredominantActivity(),
+    );
+
+    emit(
+      state.copyWith(
+        tracking: false,
+        elapsedSeconds: durationSeconds,
+        pendingSummary: summary,
+      ),
+    );
+  }
+
+  void clearPendingSummary() {
+    emit(state.copyWith(clearPendingSummary: true));
   }
 
   void _onSample(MotionSample sample) {
@@ -89,6 +193,8 @@ class StepCounterCubit extends Cubit<StepCounterState> {
     if (analyzer == null || debouncer == null) return;
 
     final frame = analyzer.analyze(sample);
+    _activitySamples[frame.activity] =
+        (_activitySamples[frame.activity] ?? 0) + 1;
 
     final confirmed = debouncer.offer(frame.activity, sample.time);
     if (confirmed != null) _activity = confirmed;
@@ -101,6 +207,14 @@ class StepCounterCubit extends Cubit<StepCounterState> {
     if (stepsChanged || activityChanged) {
       emit(state.copyWith(data: _buildData(frame.totalSteps)));
     }
+  }
+
+  String _resolvePredominantActivity() {
+    final walking = _activitySamples[MovementActivity.walking] ?? 0;
+    final running = _activitySamples[MovementActivity.running] ?? 0;
+    if (running > walking && running > 0) return 'running';
+    if (walking > 0) return 'walking';
+    return 'still';
   }
 
   StepData _buildData(int steps) {
@@ -125,6 +239,7 @@ class StepCounterCubit extends Cubit<StepCounterState> {
   @override
   Future<void> close() async {
     await _subscription?.cancel();
+    _clockTimer?.cancel();
     return super.close();
   }
 }

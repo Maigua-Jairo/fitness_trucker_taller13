@@ -6,7 +6,24 @@
 ARCHIVO: .flutter-plugins-dependencies
 ================================================
 
-{"info":"This is a generated file; do not edit or check into version control.","plugins":{"ios":[{"name":"flutter_tts","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_tts-4.2.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"permission_handler_apple","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\permission_handler_apple-9.7.0\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"sensors_plus","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\sensors_plus-6.1.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false}],"android":[{"name":"flutter_tts","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_tts-4.2.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"permission_handler_android","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\permission_handler_android-12.1.0\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"sensors_plus","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\sensors_plus-6.1.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false}],"macos":[{"name":"flutter_tts","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_tts-4.2.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false}],"linux":[],"windows":[{"name":"flutter_tts","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_tts-4.2.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"permission_handler_windows","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\permission_handler_windows-0.2.8\\\\","native_build":true,"dependencies":[],"dev_dependency":false}],"web":[{"name":"flutter_tts","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_tts-4.2.5\\\\","dependencies":[],"dev_dependency":false},{"name":"permission_handler_html","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\permission_handler_html-0.1.5\\\\","dependencies":[],"dev_dependency":false},{"name":"sensors_plus","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\sensors_plus-6.1.2\\\\","dependencies":[],"dev_dependency":false}]},"dependencyGraph":[{"name":"flutter_tts","dependencies":[]},{"name":"permission_handler_android","dependencies":[]},{"name":"permission_handler_apple","dependencies":[]},{"name":"permission_handler_html","dependencies":[]},{"name":"permission_handler_windows","dependencies":[]},{"name":"permission_handler","dependencies":["permission_handler_android","permission_handler_apple","permission_handler_html","permission_handler_windows"]},{"name":"sensors_plus","dependencies":[]}],"date_created":"2026-12-13 18:08:28.930442","version":"3.50.2","swift_package_manager_enabled":{"ios":false,"macos":false}}
+{"info":"This is a generated file; do not edit or check into version control.","plugins":{"ios":[{"name":"app_links","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\app_links-7.2.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_tts","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_tts-4.2.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"geolocator_apple","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\geolocator_apple-2.5.0\\\\","shared_darwin_source":true,"native_build":true,"dependencies":[],"dev_dependency":false},{"name":"package_info_plus","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\package_info_plus-10.2.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"permission_handler_apple","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\permission_handler_apple-9.7.0\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"sensors_plus","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\sensors_plus-6.1.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"shared_preferences_foundation","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\shared_preferences_foundation-2.6.2\\\\","shared_darwin_source":true,"native_build":true,"dependencies":[],"dev_dependency":false},{"name":"url_launcher_ios","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\url_launcher_ios-6.4.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false}],"android":[{"name":"app_links","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\app_links-7.2.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_tts","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_tts-4.2.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"geolocator_android","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\geolocator_android-5.3.0\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"jni","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\jni-1.2.1\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"package_info_plus","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\package_info_plus-10.2.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"permission_handler_android","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\permission_handler_android-12.1.0\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"sensors_plus","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\sensors_plus-6.1.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"shared_preferences_android","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\shared_preferences_android-2.5.5\\\\","native_build":true,"dependencies":["jni"],"dev_dependency":false},{"name":"url_launcher_android","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\url_launcher_android-6.3.35\\\\","native_build":true,"dependencies":[],"dev_dependency":false}],"macos":[{"name":"app_links","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\app_links-7.2.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_tts","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_tts-4.2.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"geolocator_apple","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\geolocator_apple-2.5.0\\\\","shared_darwin_source":true,"native_build":true,"dependencies":[],"dev_dependency":false},{"name":"package_info_plus","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\package_info_plus-10.2.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"shared_preferences_foundation","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\shared_preferences_foundation-2.6.2\\\\","shared_darwin_source":true,"native_build":true,"dependencies":[],"dev_dependency":false},{"name":"url_launcher_macos","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\url_launcher_macos-3.2.6\\\\","native_build":true,"dependencies":[],"dev_dependency":false}],"linux":[{"name":"app_links_linux","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\app_links_linux-1.0.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"jni","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\jni-1.2.1\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"package_info_plus","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\package_info_plus-10.2.2\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"geolocator_linux","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\geolocator_linux-0.3.0\\\\","native_build":false,"dependencies":["package_info_plus"],"dev_dependency":false},{"name":"path_provider_linux","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\path_provider_linux-2.2.2\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"shared_preferences_linux","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\shared_preferences_linux-2.4.1\\\\","native_build":false,"dependencies":["path_provider_linux"],"dev_dependency":false},{"name":"url_launcher_linux","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\url_launcher_linux-3.2.3\\\\","native_build":true,"dependencies":[],"dev_dependency":false}],"windows":[{"name":"app_links","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\app_links-7.2.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_tts","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_tts-4.2.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"geolocator_windows","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\geolocator_windows-0.3.0\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"jni","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\jni-1.2.1\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"package_info_plus","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\package_info_plus-10.2.2\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"path_provider_windows","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\path_provider_windows-2.3.0\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"permission_handler_windows","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\permission_handler_windows-0.2.8\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"shared_preferences_windows","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\shared_preferences_windows-2.4.1\\\\","native_build":false,"dependencies":["path_provider_windows"],"dev_dependency":false},{"name":"url_launcher_windows","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\url_launcher_windows-3.1.7\\\\","native_build":true,"dependencies":[],"dev_dependency":false}],"web":[{"name":"app_links_web","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\app_links_web-1.0.5\\\\","dependencies":[],"dev_dependency":false},{"name":"flutter_tts","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_tts-4.2.5\\\\","dependencies":[],"dev_dependency":false},{"name":"geolocator_web","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\geolocator_web-4.2.0\\\\","dependencies":[],"dev_dependency":false},{"name":"package_info_plus","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\package_info_plus-10.2.2\\\\","dependencies":[],"dev_dependency":false},{"name":"permission_handler_html","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\permission_handler_html-0.1.5\\\\","dependencies":[],"dev_dependency":false},{"name":"sensors_plus","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\sensors_plus-6.1.2\\\\","dependencies":[],"dev_dependency":false},{"name":"shared_preferences_web","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\shared_preferences_web-2.4.3\\\\","dependencies":[],"dev_dependency":false},{"name":"url_launcher_web","path":"C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\url_launcher_web-2.4.3\\\\","dependencies":[],"dev_dependency":false}]},"dependencyGraph":[{"name":"app_links_linux","dependencies":[]},{"name":"app_links_web","dependencies":[]},{"name":"app_links","dependencies":["app_links_linux","app_links_web"]},{"name":"flutter_tts","dependencies":[]},{"name":"geolocator_android","dependencies":[]},{"name":"geolocator_apple","dependencies":[]},{"name":"geolocator_web","dependencies":[]},{"name":"geolocator_windows","dependencies":[]},{"name":"jni","dependencies":[]},{"name":"package_info_plus","dependencies":[]},{"name":"geolocator_linux","dependencies":["package_info_plus"]},{"name":"geolocator","dependencies":["geolocator_android","geolocator_apple","geolocator_web","geolocator_windows","geolocator_linux"]},{"name":"path_provider_linux","dependencies":[]},{"name":"path_provider_windows","dependencies":[]},{"name":"permission_handler_android","dependencies":[]},{"name":"permission_handler_apple","dependencies":[]},{"name":"permission_handler_html","dependencies":[]},{"name":"permission_handler_windows","dependencies":[]},{"name":"permission_handler","dependencies":["permission_handler_android","permission_handler_apple","permission_handler_html","permission_handler_windows"]},{"name":"sensors_plus","dependencies":[]},{"name":"shared_preferences_android","dependencies":["jni"]},{"name":"shared_preferences_foundation","dependencies":[]},{"name":"shared_preferences_linux","dependencies":["path_provider_linux"]},{"name":"shared_preferences_web","dependencies":[]},{"name":"shared_preferences_windows","dependencies":["path_provider_windows"]},{"name":"shared_preferences","dependencies":["shared_preferences_android","shared_preferences_foundation","shared_preferences_linux","shared_preferences_web","shared_preferences_windows"]},{"name":"url_launcher_android","dependencies":[]},{"name":"url_launcher_ios","dependencies":[]},{"name":"url_launcher_linux","dependencies":[]},{"name":"url_launcher_macos","dependencies":[]},{"name":"url_launcher_web","dependencies":[]},{"name":"url_launcher_windows","dependencies":[]},{"name":"url_launcher","dependencies":["url_launcher_android","url_launcher_ios","url_launcher_linux","url_launcher_macos","url_launcher_web","url_launcher_windows"]}],"date_created":"2026-12-14 11:26:21.493577","version":"3.50.2","swift_package_manager_enabled":{"ios":false,"macos":false}}
+
+================================================
+
+ARCHIVO: .github\modernize\.runtime\agent-hooks\.gitignore
+================================================
+
+*
+
+
+================================================
+
+ARCHIVO: .github\modernize\java-upgrade\.gitignore
+================================================
+
+
+**/*
+
 
 ================================================
 
@@ -26,6 +43,8 @@ local.properties
 .flutter-plugins
 .flutter-plugins-dependencies
 
+# Claves de Supabase: nunca al repositorio
+env/supabase.json
 
 ================================================
 
@@ -219,6 +238,8 @@ ARCHIVO: android\app\src\main\AndroidManifest.xml
 
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <uses-permission android:name="android.permission.INTERNET"/>
+
     <!-- Permisos del taller (Módulos 1, 2 y 3) -->
     <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
     <uses-permission android:name="android.permission.BODY_SENSORS"/>
@@ -226,7 +247,8 @@ ARCHIVO: android\app\src\main\AndroidManifest.xml
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
-
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <application
         android:label="Fitness Tracker"
         android:name="${applicationName}"
@@ -296,9 +318,29 @@ public final class GeneratedPluginRegistrant {
   private static final String TAG = "GeneratedPluginRegistrant";
   public static void registerWith(@NonNull FlutterEngine flutterEngine) {
     try {
+      flutterEngine.getPlugins().add(new com.llfbandit.app_links.AppLinksPlugin());
+    } catch (Exception e) {
+      Log.e(TAG, "Error registering plugin app_links, com.llfbandit.app_links.AppLinksPlugin", e);
+    }
+    try {
       flutterEngine.getPlugins().add(new com.eyedeadevelopment.fluttertts.FlutterTtsPlugin());
     } catch (Exception e) {
       Log.e(TAG, "Error registering plugin flutter_tts, com.eyedeadevelopment.fluttertts.FlutterTtsPlugin", e);
+    }
+    try {
+      flutterEngine.getPlugins().add(new com.baseflow.geolocator.GeolocatorPlugin());
+    } catch (Exception e) {
+      Log.e(TAG, "Error registering plugin geolocator_android, com.baseflow.geolocator.GeolocatorPlugin", e);
+    }
+    try {
+      flutterEngine.getPlugins().add(new com.github.dart_lang.jni.JniPlugin());
+    } catch (Exception e) {
+      Log.e(TAG, "Error registering plugin jni, com.github.dart_lang.jni.JniPlugin", e);
+    }
+    try {
+      flutterEngine.getPlugins().add(new dev.fluttercommunity.plus.packageinfo.PackageInfoPlugin());
+    } catch (Exception e) {
+      Log.e(TAG, "Error registering plugin package_info_plus, dev.fluttercommunity.plus.packageinfo.PackageInfoPlugin", e);
     }
     try {
       flutterEngine.getPlugins().add(new com.baseflow.permissionhandler.PermissionHandlerPlugin());
@@ -310,9 +352,428 @@ public final class GeneratedPluginRegistrant {
     } catch (Exception e) {
       Log.e(TAG, "Error registering plugin sensors_plus, dev.fluttercommunity.plus.sensors.SensorsPlugin", e);
     }
+    try {
+      flutterEngine.getPlugins().add(new io.flutter.plugins.sharedpreferences.SharedPreferencesPlugin());
+    } catch (Exception e) {
+      Log.e(TAG, "Error registering plugin shared_preferences_android, io.flutter.plugins.sharedpreferences.SharedPreferencesPlugin", e);
+    }
+    try {
+      flutterEngine.getPlugins().add(new io.flutter.plugins.urllauncher.UrlLauncherPlugin());
+    } catch (Exception e) {
+      Log.e(TAG, "Error registering plugin url_launcher_android, io.flutter.plugins.urllauncher.UrlLauncherPlugin", e);
+    }
   }
 }
 
+
+================================================
+
+ARCHIVO: android\app\src\main\kotlin\com\tuinstituto\fitness_tracker\BiometricApi.g.kt
+================================================
+
+// Autogenerated from Pigeon (v30.0.4), do not edit directly.
+// See also: https://pub.dev/packages/pigeon
+@file:Suppress("UNCHECKED_CAST", "ArrayInDataClass")
+
+package com.tuinstituto.fitness_tracker
+
+import android.util.Log
+import io.flutter.plugin.common.BasicMessageChannel
+import io.flutter.plugin.common.BinaryMessenger
+import io.flutter.plugin.common.EventChannel
+import io.flutter.plugin.common.MessageCodec
+import io.flutter.plugin.common.StandardMethodCodec
+import io.flutter.plugin.common.StandardMessageCodec
+import java.io.ByteArrayOutputStream
+import java.nio.ByteBuffer
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.suspendCancellableCoroutine
+import kotlin.coroutines.resume
+import kotlin.coroutines.resumeWithException
+private object BiometricApiPigeonUtils {
+
+  fun wrapResult(result: Any?): List<Any?> {
+    return listOf(result)
+  }
+
+  fun wrapError(exception: Throwable): List<Any?> {
+    return if (exception is FlutterError) {
+      listOf(
+        exception.code,
+        exception.message,
+        exception.details
+      )
+    } else {
+      listOf(
+        exception.javaClass.simpleName,
+        exception.toString(),
+        "Cause: " + exception.cause + ", Stacktrace: " + Log.getStackTraceString(exception)
+      )
+    }
+  }
+  fun doubleEquals(a: Double, b: Double): Boolean {
+    // Normalize -0.0 to 0.0 and handle NaN equality.
+    return (if (a == 0.0) 0.0 else a) == (if (b == 0.0) 0.0 else b) || (a.isNaN() && b.isNaN())
+  }
+
+  fun floatEquals(a: Float, b: Float): Boolean {
+    // Normalize -0.0 to 0.0 and handle NaN equality.
+    return (if (a == 0.0f) 0.0f else a) == (if (b == 0.0f) 0.0f else b) || (a.isNaN() && b.isNaN())
+  }
+
+  fun doubleHash(d: Double): Int {
+    // Normalize -0.0 to 0.0 and handle NaN to ensure consistent hash codes.
+    val normalized = if (d == 0.0) 0.0 else d
+    val bits = java.lang.Double.doubleToLongBits(normalized)
+    return (bits xor (bits ushr 32)).toInt()
+  }
+
+  fun floatHash(f: Float): Int {
+    // Normalize -0.0 to 0.0 and handle NaN to ensure consistent hash codes.
+    val normalized = if (f == 0.0f) 0.0f else f
+    return java.lang.Float.floatToIntBits(normalized)
+  }
+
+  fun deepEquals(a: Any?, b: Any?): Boolean {
+    if (a === b) {
+      return true
+    }
+    if (a == null || b == null) {
+      return false
+    }
+    if (a is ByteArray && b is ByteArray) {
+      return a.contentEquals(b)
+    }
+    if (a is IntArray && b is IntArray) {
+      return a.contentEquals(b)
+    }
+    if (a is LongArray && b is LongArray) {
+      return a.contentEquals(b)
+    }
+    if (a is DoubleArray && b is DoubleArray) {
+      if (a.size != b.size) return false
+      for (i in a.indices) {
+        if (!doubleEquals(a[i], b[i])) return false
+      }
+      return true
+    }
+    if (a is FloatArray && b is FloatArray) {
+      if (a.size != b.size) return false
+      for (i in a.indices) {
+        if (!floatEquals(a[i], b[i])) return false
+      }
+      return true
+    }
+    if (a is Array<*> && b is Array<*>) {
+      if (a.size != b.size) return false
+      for (i in a.indices) {
+        if (!deepEquals(a[i], b[i])) return false
+      }
+      return true
+    }
+    if (a is List<*> && b is List<*>) {
+      if (a.size != b.size) return false
+      val iterA = a.iterator()
+      val iterB = b.iterator()
+      while (iterA.hasNext() && iterB.hasNext()) {
+        if (!deepEquals(iterA.next(), iterB.next())) return false
+      }
+      return true
+    }
+    if (a is Map<*, *> && b is Map<*, *>) {
+      if (a.size != b.size) return false
+      for (entry in a) {
+        val key = entry.key
+        var found = false
+        for (bEntry in b) {
+          if (deepEquals(key, bEntry.key)) {
+            if (deepEquals(entry.value, bEntry.value)) {
+              found = true
+              break
+            } else {
+              return false
+            }
+          }
+        }
+        if (!found) return false
+      }
+      return true
+    }
+    if (a is Double && b is Double) {
+      return doubleEquals(a, b)
+    }
+    if (a is Float && b is Float) {
+      return floatEquals(a, b)
+    }
+    return a == b
+  }
+
+  fun deepHash(value: Any?): Int {
+    return when (value) {
+      null -> 0
+      is ByteArray -> value.contentHashCode()
+      is IntArray -> value.contentHashCode()
+      is LongArray -> value.contentHashCode()
+      is DoubleArray -> {
+        var result = 1
+        for (item in value) {
+          result = 31 * result + doubleHash(item)
+        }
+        result
+      }
+      is FloatArray -> {
+        var result = 1
+        for (item in value) {
+          result = 31 * result + floatHash(item)
+        }
+        result
+      }
+      is Array<*> -> {
+        var result = 1
+        for (item in value) {
+          result = 31 * result + deepHash(item)
+        }
+        result
+      }
+      is List<*> -> {
+        var result = 1
+        for (item in value) {
+          result = 31 * result + deepHash(item)
+        }
+        result
+      }
+      is Map<*, *> -> {
+        var result = 0
+        for (entry in value) {
+          result += ((deepHash(entry.key) * 31) xor deepHash(entry.value))
+        }
+        result
+      }
+      is Double -> doubleHash(value)
+      is Float -> floatHash(value)
+      else -> value.hashCode()
+    }
+  }
+
+}
+
+/**
+ * Error class for passing custom error details to Flutter via a thrown PlatformException.
+ * @property code The error code.
+ * @property message The error message.
+ * @property details The error details. Must be a datatype supported by the api codec.
+ */
+class FlutterError (
+  val code: String,
+  override val message: String? = null,
+  val details: Any? = null
+) : RuntimeException()
+
+/**
+ * Resultado de la autenticación biométrica.
+ *
+ * Generated class from Pigeon that represents data sent in messages.
+ */
+data class BiometricResult (
+  val success: Boolean,
+  val message: String? = null
+)
+ {
+  companion object {
+    fun fromList(pigeonVar_list: List<Any?>): BiometricResult {
+      val success = pigeonVar_list[0] as Boolean
+      val message = pigeonVar_list[1] as String?
+      return BiometricResult(success, message)
+    }
+  }
+  fun toList(): List<Any?> {
+    return listOf(
+      success,
+      message,
+    )
+  }
+  override fun equals(other: Any?): Boolean {
+    if (other == null || other.javaClass != javaClass) {
+      return false
+    }
+    if (this === other) {
+      return true
+    }
+    val other = other as BiometricResult
+    return BiometricApiPigeonUtils.deepEquals(this.success, other.success) && BiometricApiPigeonUtils.deepEquals(this.message, other.message)
+  }
+
+  override fun hashCode(): Int {
+    var result = javaClass.hashCode()
+    result = 31 * result + BiometricApiPigeonUtils.deepHash(this.success)
+    result = 31 * result + BiometricApiPigeonUtils.deepHash(this.message)
+    return result
+  }
+  override fun toString(): String {
+    return "BiometricResult(success=$success, message=$message)"
+  }
+}
+private open class BiometricApiPigeonCodec : StandardMessageCodec() {
+  override fun readValueOfType(type: Byte, buffer: ByteBuffer): Any? {
+    return when (type) {
+      129.toByte() -> {
+        (readValue(buffer) as? List<Any?>)?.let {
+          BiometricResult.fromList(it)
+        }
+      }
+      else -> super.readValueOfType(type, buffer)
+    }
+  }
+  override fun writeValue(stream: ByteArrayOutputStream, value: Any?)   {
+    when (value) {
+      is BiometricResult -> {
+        stream.write(129)
+        writeValue(stream, value.toList())
+      }
+      else -> super.writeValue(stream, value)
+    }
+  }
+}
+
+
+/**
+ * Contrato entre Flutter y Android. Pigeon genera el código de ambos lados.
+ *
+ * Generated interface from Pigeon that represents a handler of messages from Flutter.
+ */
+interface BiometricApi {
+  /** Síncrono: solo consulta si el hardware está disponible. */
+  fun checkBiometricSupport(): Boolean
+  /** Asíncrono: espera la respuesta del diálogo de huella. */
+  suspend fun authenticate(): BiometricResult
+
+  companion object {
+    /** The codec used by BiometricApi. */
+    val codec: MessageCodec<Any?> by lazy {
+      BiometricApiPigeonCodec()
+    }
+    /** Sets up an instance of `BiometricApi` to handle messages through the `binaryMessenger`. */
+    @JvmOverloads
+    fun setUp(binaryMessenger: BinaryMessenger, api: BiometricApi?, messageChannelSuffix: String = "") {
+      val separatedMessageChannelSuffix = if (messageChannelSuffix.isNotEmpty()) ".$messageChannelSuffix" else ""
+      run {
+        val channel = BasicMessageChannel<Any?>(binaryMessenger, "dev.flutter.pigeon.fitness_tracker.BiometricApi.checkBiometricSupport$separatedMessageChannelSuffix", codec)
+        if (api != null) {
+          channel.setMessageHandler { _, reply ->
+            val wrapped: List<Any?> = try {
+              listOf(api.checkBiometricSupport())
+            } catch (exception: Throwable) {
+              BiometricApiPigeonUtils.wrapError(exception)
+            }
+            reply.reply(wrapped)
+          }
+        } else {
+          channel.setMessageHandler(null)
+        }
+      }
+      run {
+        val channel = BasicMessageChannel<Any?>(binaryMessenger, "dev.flutter.pigeon.fitness_tracker.BiometricApi.authenticate$separatedMessageChannelSuffix", codec)
+        if (api != null) {
+          channel.setMessageHandler { _, reply ->
+            CoroutineScope(Dispatchers.Main).launch {
+              val wrapped: List<Any?> = try {
+                listOf(api.authenticate())
+              } catch (exception: Throwable) {
+                BiometricApiPigeonUtils.wrapError(exception)
+              }
+              reply.reply(wrapped)
+            }
+          }
+        } else {
+          channel.setMessageHandler(null)
+        }
+      }
+    }
+  }
+}
+
+
+================================================
+
+ARCHIVO: android\app\src\main\kotlin\com\tuinstituto\fitness_tracker\BiometricApiImpl.kt
+================================================
+
+package com.tuinstituto.fitness_tracker
+
+import androidx.biometric.BiometricManager
+import androidx.biometric.BiometricPrompt
+import androidx.core.content.ContextCompat
+import androidx.fragment.app.FragmentActivity
+import kotlinx.coroutines.suspendCancellableCoroutine
+import kotlin.coroutines.resume
+
+/**
+ * Implementación nativa de la interfaz generada por Pigeon.
+ * Contiene la misma lógica de BiometricPrompt que antes estaba en MainActivity.
+ */
+class BiometricApiImpl(private val activity: FragmentActivity) : BiometricApi {
+
+    private var inProgress = false
+
+    override fun checkBiometricSupport(): Boolean {
+        return BiometricManager.from(activity).canAuthenticate(
+            BiometricManager.Authenticators.BIOMETRIC_STRONG
+        ) == BiometricManager.BIOMETRIC_SUCCESS
+    }
+
+    override suspend fun authenticate(): BiometricResult {
+        // Evita dos diálogos a la vez, como hacía el AUTH_IN_PROGRESS anterior
+        if (inProgress) {
+            throw IllegalStateException("Ya hay una autenticación en curso")
+        }
+        inProgress = true
+
+        return suspendCancellableCoroutine { continuation ->
+            val promptInfo = BiometricPrompt.PromptInfo.Builder()
+                .setTitle("Autenticación Biométrica")
+                .setSubtitle("Usa tu huella dactilar")
+                .setDescription("Coloca tu dedo en el sensor")
+                .setNegativeButtonText("Cancelar")
+                .setAllowedAuthenticators(BiometricManager.Authenticators.BIOMETRIC_STRONG)
+                .build()
+
+            val prompt = BiometricPrompt(
+                activity,
+                ContextCompat.getMainExecutor(activity),
+                object : BiometricPrompt.AuthenticationCallback() {
+                    override fun onAuthenticationSucceeded(result: BiometricPrompt.AuthenticationResult) {
+                        inProgress = false
+                        if (continuation.isActive) {
+                            continuation.resume(
+                                BiometricResult(success = true, message = "Autenticación exitosa")
+                            )
+                        }
+                    }
+
+                    override fun onAuthenticationError(errorCode: Int, errString: CharSequence) {
+                        inProgress = false
+                        if (continuation.isActive) {
+                            continuation.resume(
+                                BiometricResult(success = false, message = errString.toString())
+                            )
+                        }
+                    }
+
+                    // onAuthenticationFailed no cierra el diálogo: el usuario puede reintentar
+                }
+            )
+
+            // Si la corrutina se cancela desde Flutter/Android, libera la bandera
+            continuation.invokeOnCancellation {
+                inProgress = false
+            }
+
+            prompt.authenticate(promptInfo)
+        }
+    }
+}
 
 ================================================
 
@@ -321,339 +782,24 @@ ARCHIVO: android\app\src\main\kotlin\com\tuinstituto\fitness_tracker\MainActivit
 
 package com.tuinstituto.fitness_tracker
 
-import android.Manifest
-import android.content.pm.PackageManager
-import android.hardware.Sensor
-import android.hardware.SensorEvent
-import android.hardware.SensorEventListener
-import android.hardware.SensorManager
-import android.location.Location
-import android.location.LocationListener
-import android.location.LocationManager
-import android.os.Bundle
-import androidx.biometric.BiometricManager
-import androidx.biometric.BiometricPrompt
-import androidx.core.app.ActivityCompat
-import androidx.core.content.ContextCompat
 import io.flutter.embedding.android.FlutterFragmentActivity
 import io.flutter.embedding.engine.FlutterEngine
-import io.flutter.plugin.common.EventChannel
-import io.flutter.plugin.common.MethodChannel
-import java.util.concurrent.Executor
-import kotlin.math.sqrt
 
+/**
+ * MainActivity: punto de entrada de la app.
+ * Extiende FlutterFragmentActivity porque BiometricPrompt lo necesita.
+ * Ya no tiene Platform Channels manuales: biometría (Pigeon), GPS (geolocator)
+ * y acelerómetro (sensors_plus) se manejan desde Dart.
+ */
 class MainActivity : FlutterFragmentActivity() {
-
-    companion object {
-        private const val BIOMETRIC_CHANNEL = "com.tuinstituto.fitness/biometric"
-        private const val ACCELEROMETER_CHANNEL = "com.tuinstituto.fitness/accelerometer"
-        private const val GPS_CHANNEL = "com.tuinstituto.fitness/gps"
-        private const val LOCATION_PERMISSION_REQUEST_CODE = 1001
-    }
-
-    private lateinit var executor: Executor
-    private lateinit var biometricPrompt: BiometricPrompt
-    private var pendingResult: MethodChannel.Result? = null
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
 
-        executor = ContextCompat.getMainExecutor(this)
-
-        setupBiometricChannel(flutterEngine)
-        setupAccelerometerChannel(flutterEngine)
-        setupGpsChannel(flutterEngine)
-    }
-
-    // ═══════════════════════════════════════════════════════════
-    // MÓDULO 1: BIOMETRÍA
-    // ═══════════════════════════════════════════════════════════
-    private fun setupBiometricChannel(flutterEngine: FlutterEngine) {
-        MethodChannel(
+        // Biometría (Pigeon)
+        BiometricApi.setUp(
             flutterEngine.dartExecutor.binaryMessenger,
-            BIOMETRIC_CHANNEL
-        ).setMethodCallHandler { call, result ->
-            when (call.method) {
-                "checkBiometricSupport" -> {
-                    result.success(checkBiometricSupport())
-                }
-                "authenticate" -> {
-                    if (pendingResult != null) {
-                        result.error("AUTH_IN_PROGRESS", "Ya hay una autenticación en curso", null)
-                        return@setMethodCallHandler
-                    }
-                    pendingResult = result
-                    showBiometricPrompt()
-                }
-                else -> result.notImplemented()
-            }
-        }
-    }
-
-    private fun checkBiometricSupport(): Boolean {
-        val biometricManager = BiometricManager.from(this)
-        return biometricManager.canAuthenticate(
-            BiometricManager.Authenticators.BIOMETRIC_STRONG
-        ) == BiometricManager.BIOMETRIC_SUCCESS
-    }
-
-    private fun showBiometricPrompt() {
-        val promptInfo = BiometricPrompt.PromptInfo.Builder()
-            .setTitle("Autenticación Biométrica")
-            .setSubtitle("Usa tu huella dactilar")
-            .setDescription("Coloca tu dedo en el sensor")
-            .setNegativeButtonText("Cancelar")
-            .setAllowedAuthenticators(BiometricManager.Authenticators.BIOMETRIC_STRONG)
-            .build()
-
-        biometricPrompt = BiometricPrompt(
-            this,
-            executor,
-            object : BiometricPrompt.AuthenticationCallback() {
-                override fun onAuthenticationSucceeded(result: BiometricPrompt.AuthenticationResult) {
-                    super.onAuthenticationSucceeded(result)
-                    pendingResult?.success(true)
-                    pendingResult = null
-                }
-
-                override fun onAuthenticationError(errorCode: Int, errString: CharSequence) {
-                    super.onAuthenticationError(errorCode, errString)
-                    pendingResult?.success(false)
-                    pendingResult = null
-                }
-
-                override fun onAuthenticationFailed() {
-                    super.onAuthenticationFailed()
-                }
-            }
-        )
-
-        biometricPrompt.authenticate(promptInfo)
-    }
-
-    // ═══════════════════════════════════════════════════════════
-    // MÓDULO 2: ACELERÓMETRO (CONTADOR DE PASOS)
-    // ═══════════════════════════════════════════════════════════
-    private fun setupAccelerometerChannel(flutterEngine: FlutterEngine) {
-        val sensorManager = getSystemService(SENSOR_SERVICE) as SensorManager
-        val accelerometer = sensorManager.getDefaultSensor(Sensor.TYPE_ACCELEROMETER)
-
-        var stepCount = 0
-        var lastMagnitude = 0.0
-        var sensorEventListener: SensorEventListener? = null
-
-        val magnitudeHistory = mutableListOf<Double>()
-        val historySize = 10
-        var sampleCount = 0
-        var lastActivityType = "stationary"
-        var activityConfidence = 0
-
-        EventChannel(
-            flutterEngine.dartExecutor.binaryMessenger,
-            ACCELEROMETER_CHANNEL
-        ).setStreamHandler(object : EventChannel.StreamHandler {
-            override fun onListen(arguments: Any?, events: EventChannel.EventSink?) {
-                if (accelerometer == null) {
-                    events?.error("NO_SENSOR", "El dispositivo no tiene acelerómetro", null)
-                    return
-                }
-
-                sensorEventListener = object : SensorEventListener {
-                    override fun onSensorChanged(event: SensorEvent?) {
-                        event?.let {
-                            val x = it.values[0]
-                            val y = it.values[1]
-                            val z = it.values[2]
-                            val magnitude = sqrt((x * x + y * y + z * z).toDouble())
-
-                            magnitudeHistory.add(magnitude)
-                            if (magnitudeHistory.size > historySize) {
-                                magnitudeHistory.removeAt(0)
-                            }
-                            val avgMagnitude = magnitudeHistory.average()
-
-                            if (magnitude > 12 && lastMagnitude <= 12) {
-                                stepCount++
-                            }
-                            lastMagnitude = magnitude
-
-                            val newActivityType = when {
-                                avgMagnitude < 10.5 -> "stationary"
-                                avgMagnitude < 13.5 -> "walking"
-                                else -> "running"
-                            }
-
-                            if (newActivityType == lastActivityType) {
-                                activityConfidence++
-                            } else {
-                                activityConfidence = 0
-                            }
-
-                            val finalActivityType = if (activityConfidence >= 3) {
-                                newActivityType
-                            } else {
-                                lastActivityType
-                            }
-                            lastActivityType = newActivityType
-
-                            sampleCount++
-                            if (sampleCount >= 3) {
-                                sampleCount = 0
-                                val data = mapOf(
-                                    "stepCount" to stepCount,
-                                    "activityType" to finalActivityType,
-                                    "magnitude" to avgMagnitude
-                                )
-                                events?.success(data)
-                            }
-                        }
-                    }
-
-                    override fun onAccuracyChanged(sensor: Sensor?, accuracy: Int) {}
-                }
-
-                sensorManager.registerListener(
-                    sensorEventListener,
-                    accelerometer,
-                    SensorManager.SENSOR_DELAY_GAME
-                )
-            }
-
-            override fun onCancel(arguments: Any?) {
-                sensorEventListener?.let {
-                    sensorManager.unregisterListener(it)
-                }
-                sensorEventListener = null
-            }
-        })
-
-        MethodChannel(
-            flutterEngine.dartExecutor.binaryMessenger,
-            "$ACCELEROMETER_CHANNEL/control"
-        ).setMethodCallHandler { call, result ->
-            when (call.method) {
-                "start", "reset" -> {
-                    stepCount = 0
-                    result.success(null)
-                }
-                "stop" -> {
-                    result.success(null)
-                }
-                else -> result.notImplemented()
-            }
-        }
-    }
-
-    // ═══════════════════════════════════════════════════════════
-    // MÓDULO 3: GPS
-    // ═══════════════════════════════════════════════════════════
-    private fun setupGpsChannel(flutterEngine: FlutterEngine) {
-        val locationManager = getSystemService(LOCATION_SERVICE) as LocationManager
-        var locationListener: LocationListener? = null
-
-        MethodChannel(
-            flutterEngine.dartExecutor.binaryMessenger,
-            GPS_CHANNEL
-        ).setMethodCallHandler { call, result ->
-            when (call.method) {
-                "isGpsEnabled" -> {
-                    val isEnabled = locationManager.isProviderEnabled(LocationManager.GPS_PROVIDER)
-                    result.success(isEnabled)
-                }
-                "requestPermissions" -> {
-                    if (hasLocationPermission()) {
-                        result.success(true)
-                    } else {
-                        ActivityCompat.requestPermissions(
-                            this,
-                            arrayOf(
-                                Manifest.permission.ACCESS_FINE_LOCATION,
-                                Manifest.permission.ACCESS_COARSE_LOCATION
-                            ),
-                            LOCATION_PERMISSION_REQUEST_CODE
-                        )
-                        result.success(hasLocationPermission())
-                    }
-                }
-                "getCurrentLocation" -> {
-                    if (!hasLocationPermission()) {
-                        result.error("PERMISSION_DENIED", "Sin permisos", null)
-                        return@setMethodCallHandler
-                    }
-                    try {
-                        val location = locationManager.getLastKnownLocation(LocationManager.GPS_PROVIDER)
-                            ?: locationManager.getLastKnownLocation(LocationManager.NETWORK_PROVIDER)
-                        if (location != null) {
-                            result.success(locationToMap(location))
-                        } else {
-                            result.error("NO_LOCATION", "No disponible", null)
-                        }
-                    } catch (e: SecurityException) {
-                        result.error("SECURITY_ERROR", e.message, null)
-                    }
-                }
-                else -> result.notImplemented()
-            }
-        }
-
-        EventChannel(
-            flutterEngine.dartExecutor.binaryMessenger,
-            "$GPS_CHANNEL/stream"
-        ).setStreamHandler(object : EventChannel.StreamHandler {
-            override fun onListen(arguments: Any?, events: EventChannel.EventSink?) {
-                if (!hasLocationPermission()) {
-                    events?.error("PERMISSION_DENIED", "Sin permisos", null)
-                    return
-                }
-
-                val listener = object : LocationListener {
-                    override fun onLocationChanged(location: Location) {
-                        events?.success(locationToMap(location))
-                    }
-
-                    @Deprecated("Deprecated in Java")
-                    override fun onStatusChanged(provider: String?, status: Int, extras: Bundle?) {}
-                    override fun onProviderEnabled(provider: String) {}
-                    override fun onProviderDisabled(provider: String) {}
-                }
-                locationListener = listener
-
-                try {
-                    locationManager.requestLocationUpdates(
-                        LocationManager.GPS_PROVIDER,
-                        1000L,
-                        0f,
-                        listener
-                    )
-                } catch (e: SecurityException) {
-                    events?.error("SECURITY_ERROR", e.message, null)
-                }
-            }
-
-            override fun onCancel(arguments: Any?) {
-                locationListener?.let {
-                    locationManager.removeUpdates(it)
-                }
-                locationListener = null
-            }
-        })
-    }
-
-    private fun hasLocationPermission(): Boolean {
-        return ContextCompat.checkSelfPermission(
-            this,
-            Manifest.permission.ACCESS_FINE_LOCATION
-        ) == PackageManager.PERMISSION_GRANTED
-    }
-
-    private fun locationToMap(location: Location): Map<String, Any> {
-        return mapOf(
-            "latitude" to location.latitude,
-            "longitude" to location.longitude,
-            "altitude" to location.altitude,
-            "speed" to location.speed.toDouble(),
-            "accuracy" to location.accuracy.toDouble(),
-            "timestamp" to location.time
+            BiometricApiImpl(this)
         )
     }
 }
@@ -799,7 +945,7 @@ distributionBase=GRADLE_USER_HOME
 distributionPath=wrapper/dists
 zipStoreBase=GRADLE_USER_HOME
 zipStorePath=wrapper/dists
-distributionUrl=https\://services.gradle.org/distributions/gradle-9.3.1-all.zip
+distributionUrl=https\://services.gradle.org/distributions/gradle-9.5.0-all.zip
 
 
 ================================================
@@ -821,6 +967,10 @@ ARCHIVO: android\local.properties
 ================================================
 
 flutter.sdk=C:\\flutter
+sdk.dir=C:\\Users\\User\\AppData\\Local\\Android\\Sdk
+flutter.buildMode=release
+flutter.versionName=1.0.0
+flutter.versionCode=1
 
 ================================================
 
@@ -848,12 +998,32 @@ pluginManagement {
 
 plugins {
     id("dev.flutter.flutter-plugin-loader") version "1.0.0"
-    id("com.android.application") version "9.1.0" apply false
+    id("com.android.application") version "9.1.1" apply false
     id("org.jetbrains.kotlin.android") version "2.4.0" apply false
 }
 
 include(":app")
 
+
+================================================
+
+ARCHIVO: env\supabase.example.json
+================================================
+
+{
+  "SUPABASE_URL": "https://TU-PROYECTO.supabase.co",
+  "SUPABASE_ANON_KEY": "TU_ANON_KEY"
+}
+
+================================================
+
+ARCHIVO: env\supabase.json
+================================================
+
+{
+  "SUPABASE_URL": "https://lysgnshnfbwherkclejz.supabase.co",
+  "SUPABASE_ANON_KEY": "sb_publishable_vW7KLSwjuUL3ZBfU0Kr4KQ_SOsfqIho"
+}
 
 ================================================
 
@@ -1197,10 +1367,28 @@ ARCHIVO: ios\Runner\GeneratedPluginRegistrant.m
 
 #import "GeneratedPluginRegistrant.h"
 
+#if __has_include(<app_links/AppLinksIosPlugin.h>)
+#import <app_links/AppLinksIosPlugin.h>
+#else
+@import app_links;
+#endif
+
 #if __has_include(<flutter_tts/FlutterTtsPlugin.h>)
 #import <flutter_tts/FlutterTtsPlugin.h>
 #else
 @import flutter_tts;
+#endif
+
+#if __has_include(<geolocator_apple/GeolocatorPlugin.h>)
+#import <geolocator_apple/GeolocatorPlugin.h>
+#else
+@import geolocator_apple;
+#endif
+
+#if __has_include(<package_info_plus/FPPPackageInfoPlusPlugin.h>)
+#import <package_info_plus/FPPPackageInfoPlusPlugin.h>
+#else
+@import package_info_plus;
 #endif
 
 #if __has_include(<permission_handler_apple/PermissionHandlerPlugin.h>)
@@ -1215,12 +1403,29 @@ ARCHIVO: ios\Runner\GeneratedPluginRegistrant.m
 @import sensors_plus;
 #endif
 
+#if __has_include(<shared_preferences_foundation/SharedPreferencesPlugin.h>)
+#import <shared_preferences_foundation/SharedPreferencesPlugin.h>
+#else
+@import shared_preferences_foundation;
+#endif
+
+#if __has_include(<url_launcher_ios/URLLauncherPlugin.h>)
+#import <url_launcher_ios/URLLauncherPlugin.h>
+#else
+@import url_launcher_ios;
+#endif
+
 @implementation GeneratedPluginRegistrant
 
 + (void)registerWithRegistry:(NSObject<FlutterPluginRegistry>*)registry {
+  [AppLinksIosPlugin registerWithRegistrar:[registry registrarForPlugin:@"AppLinksIosPlugin"]];
   [FlutterTtsPlugin registerWithRegistrar:[registry registrarForPlugin:@"FlutterTtsPlugin"]];
+  [GeolocatorPlugin registerWithRegistrar:[registry registrarForPlugin:@"GeolocatorPlugin"]];
+  [FPPPackageInfoPlusPlugin registerWithRegistrar:[registry registrarForPlugin:@"FPPPackageInfoPlusPlugin"]];
   [PermissionHandlerPlugin registerWithRegistrar:[registry registrarForPlugin:@"PermissionHandlerPlugin"]];
   [FPPSensorsPlusPlugin registerWithRegistrar:[registry registrarForPlugin:@"FPPSensorsPlusPlugin"]];
+  [SharedPreferencesPlugin registerWithRegistrar:[registry registrarForPlugin:@"SharedPreferencesPlugin"]];
+  [URLLauncherPlugin registerWithRegistrar:[registry registrarForPlugin:@"URLLauncherPlugin"]];
 }
 
 @end
@@ -2031,20 +2236,281 @@ class RunnerTests: XCTestCase {
 
 ================================================
 
+ARCHIVO: lib\core\config\supabase_config.dart
+================================================
+
+/// Configuración de Supabase inyectada en tiempo de compilación.
+/// Se pasa con: --dart-define-from-file=env/supabase.json
+class SupabaseConfig {
+  SupabaseConfig._();
+
+  static const String url = String.fromEnvironment('SUPABASE_URL');
+  static const String _publishableKey =
+      String.fromEnvironment('SUPABASE_PUBLISHABLE_KEY');
+  static const String _legacyAnonKey =
+      String.fromEnvironment('SUPABASE_ANON_KEY');
+
+  static String get publishableKey =>
+      _publishableKey.isNotEmpty ? _publishableKey : _legacyAnonKey;
+
+  static bool get isConfigured => url.isNotEmpty && publishableKey.isNotEmpty;
+}
+
+
+================================================
+
+ARCHIVO: lib\core\pigeon\biometric_api.g.dart
+================================================
+
+// Autogenerated from Pigeon (v30.0.4), do not edit directly.
+// See also: https://pub.dev/packages/pigeon
+// ignore_for_file: unused_import, unused_shown_name
+// ignore_for_file: type=lint
+
+import 'dart:async';
+import 'dart:typed_data' show Float64List, Int32List, Int64List;
+
+import 'package:flutter/services.dart';
+import 'package:meta/meta.dart' show immutable, protected, visibleForTesting;
+
+Object? _extractReplyValueOrThrow(
+    List<Object?>? replyList,
+    String channelName, {
+    required bool isNullValid,
+}) {
+  if (replyList == null) {
+    throw PlatformException(
+      code: 'channel-error',
+      message: 'Unable to establish connection on channel: "$channelName".',
+    );
+  } else if (replyList.length > 1) {
+    throw PlatformException(
+      code: replyList[0]! as String,
+      message: replyList[1] as String?,
+      details: replyList[2],
+    );
+  } else if (!isNullValid && (replyList.isNotEmpty && replyList[0] == null)) {
+    throw PlatformException(
+      code: 'null-error',
+      message: 'Host platform returned null value for non-null return value.',
+    );
+  }
+  return replyList.firstOrNull;
+}
+
+bool _deepEquals(Object? a, Object? b) {
+  if (identical(a, b)) {
+    return true;
+  }
+  if (a is double && b is double) {
+    if (a.isNaN && b.isNaN) {
+      return true;
+    }
+    return a == b;
+  }
+  if (a is List && b is List) {
+    return a.length == b.length &&
+        a.indexed
+            .every(((int, dynamic) item) => _deepEquals(item.$2, b[item.$1]));
+  }
+  if (a is Map && b is Map) {
+    if (a.length != b.length) {
+      return false;
+    }
+    for (final MapEntry<Object?, Object?> entryA in a.entries) {
+      bool found = false;
+      for (final MapEntry<Object?, Object?> entryB in b.entries) {
+        if (_deepEquals(entryA.key, entryB.key)) {
+          if (_deepEquals(entryA.value, entryB.value)) {
+            found = true;
+            break;
+          } else {
+            return false;
+          }
+        }
+      }
+      if (!found) {
+        return false;
+      }
+    }
+    return true;
+  }
+  return a == b;
+}
+
+int _deepHash(Object? value) {
+  if (value is List) {
+    return Object.hashAll(value.map(_deepHash));
+  }
+  if (value is Map) {
+    int result = 0;
+    for (final MapEntry<Object?, Object?> entry in value.entries) {
+      result += (_deepHash(entry.key) * 31) ^ _deepHash(entry.value);
+    }
+    return result;
+  }
+  if (value is double && value.isNaN) {
+    // Normalize NaN to a consistent hash.
+    return 0x7FF8000000000000.hashCode;
+  }
+  if (value is double && value == 0.0) {
+    // Normalize -0.0 to 0.0 so they have the same hash code.
+    return 0.0.hashCode;
+  }
+  return value.hashCode;
+}
+
+
+/// Resultado de la autenticación biométrica.
+class BiometricResult {
+  BiometricResult({
+    required this.success,
+    this.message,
+  });
+
+  bool success;
+
+  String? message;
+
+  List<Object?> _toList() {
+    return <Object?>[
+      success,
+      message,
+    ];
+  }
+
+  Object encode() {
+    return _toList();  }
+
+  static BiometricResult decode(Object result) {
+    result as List<Object?>;
+    return BiometricResult(
+      success: result[0]! as bool,
+      message: result[1] as String?,
+    );
+  }
+
+  @override
+  // ignore: avoid_equals_and_hash_code_on_mutable_classes
+  bool operator ==(Object other) {
+    if (other is! BiometricResult || other.runtimeType != runtimeType) {
+      return false;
+    }
+    if (identical(this, other)) {
+      return true;
+    }
+    return _deepEquals(success, other.success) && _deepEquals(message, other.message);
+  }
+
+  @override
+  // ignore: avoid_equals_and_hash_code_on_mutable_classes
+  int get hashCode => _deepHash(<Object?>[runtimeType, ..._toList()]);
+
+  @override
+  String toString() {
+    return 'BiometricResult(success: $success, message: $message)';
+  }
+}
+
+
+class _PigeonCodec extends StandardMessageCodec {
+  const _PigeonCodec();
+  @override
+  void writeValue(WriteBuffer buffer, Object? value) {
+    if (value is int) {
+      buffer.putUint8(4);
+      buffer.putInt64(value);
+    }    else if (value is BiometricResult) {
+      buffer.putUint8(129);
+      writeValue(buffer, value.encode());
+    } else {
+      super.writeValue(buffer, value);
+    }
+  }
+
+  @override
+  Object? readValueOfType(int type, ReadBuffer buffer) {
+    switch (type) {
+      case 129:
+        return BiometricResult.decode(readValue(buffer)!);
+      default:
+        return super.readValueOfType(type, buffer);
+    }
+  }
+}
+
+/// Contrato entre Flutter y Android. Pigeon genera el código de ambos lados.
+class BiometricApi {
+  /// Constructor for [BiometricApi]. The [binaryMessenger] named argument is
+  /// available for dependency injection. If it is left null, the default
+  /// BinaryMessenger will be used which routes to the host platform.
+  BiometricApi({
+      BinaryMessenger? binaryMessenger, 
+      String messageChannelSuffix = '', 
+      })
+      : pigeonVar_binaryMessenger = binaryMessenger,
+        pigeonVar_messageChannelSuffix = messageChannelSuffix.isNotEmpty ? '.$messageChannelSuffix' : '';
+
+  final BinaryMessenger? pigeonVar_binaryMessenger;
+  static const MessageCodec<Object?> pigeonChannelCodec = _PigeonCodec();
+
+  final String pigeonVar_messageChannelSuffix;
+
+
+  /// Síncrono: solo consulta si el hardware está disponible.
+  Future<bool> checkBiometricSupport() async {
+    final pigeonVar_channelName = 'dev.flutter.pigeon.fitness_tracker.BiometricApi.checkBiometricSupport$pigeonVar_messageChannelSuffix';
+    final pigeonVar_channel = BasicMessageChannel<Object?>(
+      pigeonVar_channelName,
+      pigeonChannelCodec,
+      binaryMessenger: pigeonVar_binaryMessenger,
+    );
+    final Future<Object?> pigeonVar_sendFuture = pigeonVar_channel.send(null);
+    final pigeonVar_replyList = await pigeonVar_sendFuture as List<Object?>?;
+    final Object? pigeonVar_replyValue = _extractReplyValueOrThrow(
+        pigeonVar_replyList,
+        pigeonVar_channelName,
+        isNullValid: false,
+    )
+    ;
+    return pigeonVar_replyValue! as bool;
+  }
+
+  /// Asíncrono: espera la respuesta del diálogo de huella.
+  Future<BiometricResult> authenticate() async {
+    final pigeonVar_channelName = 'dev.flutter.pigeon.fitness_tracker.BiometricApi.authenticate$pigeonVar_messageChannelSuffix';
+    final pigeonVar_channel = BasicMessageChannel<Object?>(
+      pigeonVar_channelName,
+      pigeonChannelCodec,
+      binaryMessenger: pigeonVar_binaryMessenger,
+    );
+    final Future<Object?> pigeonVar_sendFuture = pigeonVar_channel.send(null);
+    final pigeonVar_replyList = await pigeonVar_sendFuture as List<Object?>?;
+    final Object? pigeonVar_replyValue = _extractReplyValueOrThrow(
+        pigeonVar_replyList,
+        pigeonVar_channelName,
+        isNullValid: false,
+    )
+    ;
+    return pigeonVar_replyValue! as BiometricResult;
+  }
+}
+
+
+================================================
+
 ARCHIVO: lib\core\platform\platform_channels.dart
 ================================================
 
-/// Constantes para los nombres de Platform Channels
-/// Centralizar nombres evita errores de tipeo
+/// Constantes para los nombres de Platform Channels.
+/// Centralizar nombres evita errores de tipeo.
+/// Solo queda el canal de GPS; biometría (Pigeon) y acelerómetro (sensors_plus) ya no lo usan.
 class PlatformChannels {
   // Prevenir instanciación
   PlatformChannels._();
 
-  static const String biometric = 'com.tuinstituto.fitness/biometric';
-  static const String accelerometer = 'com.tuinstituto.fitness/accelerometer';
   static const String gps = 'com.tuinstituto.fitness/gps';
 }
-
 
 ================================================
 
@@ -2059,7 +2525,7 @@ import '../../domain/entities/motion_sample.dart';
 /// Envuelve sensors_plus y el permiso de actividad física.
 class AccelerometerSource {
   /// Solicita el permiso antes de tocar el sensor.
-  Future<bool> requestActivityPermission() async {
+  Future<bool> requestPermission() async {
     final status = await Permission.activityRecognition.request();
     return status.isGranted;
   }
@@ -2079,7 +2545,6 @@ class AccelerometerSource {
     );
   }
 }
-
 
 ================================================
 
@@ -2140,11 +2605,16 @@ class DetectionConfig {
     required this.stepThreshold,
     required this.stepHysteresisRatio,
     required this.stepRefractory,
+    required this.stepSequenceConfirmationCount,
+    required this.stepIntervalToleranceSeconds,
+    required this.minimumStepsForRunning,
     required this.minimumStepsForClassification,
     required this.rmsWindow,
     required this.stillRms,
     required this.stepTimeout,
+    required this.fastRunningIntervalSeconds,
     required this.runningMaxIntervalSeconds,
+    required this.runningMinRms,
     required this.freeFallThreshold,
     required this.freeFallMinDuration,
     required this.impactWindow,
@@ -2155,31 +2625,41 @@ class DetectionConfig {
 
   static const defaults = DetectionConfig(
     gravityAlpha: 0.8,
-    stepThreshold: 0.9,
+    stepThreshold: 0.7,
     stepHysteresisRatio: 0.55,
     stepRefractory: Duration(milliseconds: 300),
+    stepSequenceConfirmationCount: 4,
+    stepIntervalToleranceSeconds: 0.20,
+    minimumStepsForRunning: 2,
     minimumStepsForClassification: 3,
     rmsWindow: Duration(seconds: 2),
-    stillRms: 0.25,
+    stillRms: 0.18,
     stepTimeout: Duration(seconds: 2),
-    runningMaxIntervalSeconds: 0.42,
-    freeFallThreshold: 4.0,
-    freeFallMinDuration: Duration(milliseconds: 80),
-    impactWindow: Duration(milliseconds: 700),
-    impactThreshold: 10.5,
-    fallCooldown: Duration(seconds: 30),
-    debounceHold: Duration(seconds: 1),
+    fastRunningIntervalSeconds: 0.38,
+    runningMaxIntervalSeconds: 0.55,
+    runningMinRms: 0.8,
+    freeFallThreshold: 3.5,
+    freeFallMinDuration: Duration(milliseconds: 100),
+    impactWindow: Duration(milliseconds: 350),
+    impactThreshold: 12.0,
+    fallCooldown: Duration(seconds: 5),
+    debounceHold: Duration(milliseconds: 1300),
   );
 
   final double gravityAlpha;
   final double stepThreshold;
   final double stepHysteresisRatio;
   final Duration stepRefractory;
+  final int stepSequenceConfirmationCount;
+  final double stepIntervalToleranceSeconds;
+  final int minimumStepsForRunning;
   final int minimumStepsForClassification;
   final Duration rmsWindow;
   final double stillRms;
   final Duration stepTimeout;
+  final double fastRunningIntervalSeconds;
   final double runningMaxIntervalSeconds;
+  final double runningMinRms;
   final double freeFallThreshold;
   final Duration freeFallMinDuration;
   final Duration impactWindow;
@@ -2219,6 +2699,7 @@ class MotionFrame {
     required this.activity,
     required this.rms,
     required this.averageInterval,
+    required this.totalSteps,
   });
 
   final DateTime time;
@@ -2230,12 +2711,16 @@ class MotionFrame {
 
   /// Promedio de intervalos entre pasos (s). Null si hay menos de 2 pasos.
   final double? averageInterval;
+
+  /// Total de pasos desde que se creó el analizador.
+  final int totalSteps;
 }
 
 /// Datos que se muestran en pantalla durante la calibración
 class MotionDiagnostics {
   const MotionDiagnostics({
     required this.sampleRate,
+    required this.totalSteps,
     required this.rawMagnitude,
     required this.peakRaw,
     required this.rms,
@@ -2245,6 +2730,7 @@ class MotionDiagnostics {
 
   /// Muestras recibidas en el último segundo
   final int sampleRate;
+  final int totalSteps;
   final double rawMagnitude;
 
   /// Máximo de la magnitud bruta en los últimos 3 s
@@ -2253,7 +2739,6 @@ class MotionDiagnostics {
   final double? averageInterval;
   final MovementActivity activity;
 }
-
 
 ================================================
 
@@ -2284,7 +2769,7 @@ import '../config/detection_config.dart';
 
 /// Detecta caídas con dos fases consecutivas:
 /// 1) Caída libre: magnitud muy baja sostenida (≥ freeFallMinDuration).
-/// 2) Impacto: magnitud alta dentro de impactWindow tras la caída libre.
+/// 2) Recuperación/impacto: magnitud suficiente dentro de impactWindow.
 /// Correr produce impactos fuertes pero NO caída libre, por eso reduce falsos positivos.
 class FallDetector {
   FallDetector({this.config = DetectionConfig.defaults});
@@ -2339,12 +2824,14 @@ ARCHIVO: lib\features\activity_monitor\domain\services\motion_analyzer.dart
 import 'dart:collection';
 import 'dart:math' as math;
 
+import 'package:flutter/foundation.dart';
+
 import '../config/detection_config.dart';
 import '../entities/motion_sample.dart';
 import '../entities/movement_activity.dart';
 
 /// Convierte muestras crudas en actividad y expone las métricas intermedias
-/// (RMS e intervalo entre pasos) para poder calibrar.
+/// (RMS, intervalo entre pasos y total de pasos) para poder calibrar.
 class MotionAnalyzer {
   MotionAnalyzer({this.config = DetectionConfig.defaults});
 
@@ -2356,7 +2843,13 @@ class MotionAnalyzer {
 
   final Queue<(DateTime, double)> _linearHistory = Queue();
   final Queue<DateTime> _stepTimes = Queue();
+  final Queue<DateTime> _stepCountCandidates = Queue();
   bool _aboveThreshold = false;
+  bool _stepCountSequenceConfirmed = false;
+  int _totalSteps = 0;
+
+  // Diagnóstico: pico de la aceleración lineal durante el cruce actual
+  double _currentPeak = 0;
 
   MotionFrame analyze(MotionSample s) {
     final raw = math.sqrt(s.x * s.x + s.y * s.y + s.z * s.z);
@@ -2380,6 +2873,7 @@ class MotionAnalyzer {
       activity: _classify(s.time, rms, averageInterval),
       rms: rms,
       averageInterval: averageInterval,
+      totalSteps: _totalSteps,
     );
   }
 
@@ -2401,21 +2895,96 @@ class MotionAnalyzer {
 
     if (!_aboveThreshold && linear >= threshold) {
       _aboveThreshold = true;
+      _currentPeak = linear;
+
       var lastStep = _stepTimes.isEmpty ? null : _stepTimes.last;
       if (lastStep != null && t.difference(lastStep) > config.stepTimeout) {
         _stepTimes.clear();
         lastStep = null;
       }
+
       if (lastStep == null || t.difference(lastStep) >= config.stepRefractory) {
         _stepTimes.add(t);
+        _recordStepCountCandidate(t);
         if (_stepTimes.length > config.minimumStepsForClassification) {
           _stepTimes.removeFirst();
         }
+        if (kDebugMode) {
+          final gap = lastStep == null
+              ? '-'
+              : '${t.difference(lastStep).inMilliseconds} ms';
+          debugPrint('[PASOS] candidato lineal=${linear.toStringAsFixed(2)} intervalo=$gap total=$_totalSteps');
+        }
+      } else {
+        if (kDebugMode) {
+          debugPrint('[PASOS] DESCARTADO por refractario  lineal=${linear.toStringAsFixed(2)}  desde último=${t.difference(lastStep).inMilliseconds} ms');
+        }
       }
-    } else if (_aboveThreshold &&
-        linear < threshold * config.stepHysteresisRatio) {
-      _aboveThreshold = false;
+    } else if (_aboveThreshold) {
+      if (linear > _currentPeak) _currentPeak = linear;
+      if (linear < threshold * config.stepHysteresisRatio) {
+        _aboveThreshold = false;
+        if (kDebugMode) {
+          debugPrint('[PASOS] fin del cruce, pico=${_currentPeak.toStringAsFixed(2)}');
+        }
+      }
     }
+  }
+
+  void _recordStepCountCandidate(DateTime time) {
+    final previous = _stepCountCandidates.isEmpty
+        ? null
+        : _stepCountCandidates.last;
+    if (previous != null && time.difference(previous) > config.stepTimeout) {
+      _stepCountCandidates.clear();
+      _stepCountSequenceConfirmed = false;
+    }
+
+    _stepCountCandidates.add(time);
+    while (_stepCountCandidates.length >
+        config.stepSequenceConfirmationCount) {
+      _stepCountCandidates.removeFirst();
+    }
+
+    if (!_hasConsistentStepSequence()) {
+      if (_stepCountSequenceConfirmed) {
+        _stepCountCandidates
+          ..clear()
+          ..add(time);
+        _stepCountSequenceConfirmed = false;
+      }
+      return;
+    }
+
+    if (_stepCountSequenceConfirmed) {
+      _totalSteps++;
+    } else {
+      _totalSteps += config.stepSequenceConfirmationCount;
+      _stepCountSequenceConfirmed = true;
+    }
+  }
+
+  bool _hasConsistentStepSequence() {
+    if (_stepCountCandidates.length < config.stepSequenceConfirmationCount) {
+      return false;
+    }
+
+    final times = _stepCountCandidates.toList();
+    final intervals = <double>[];
+    for (var i = 1; i < times.length; i++) {
+      final interval =
+          times[i].difference(times[i - 1]).inMicroseconds / 1e6;
+      if (interval > config.stepTimeout.inMilliseconds / 1000) return false;
+      intervals.add(interval);
+    }
+
+    final average =
+        intervals.reduce((total, interval) => total + interval) /
+        intervals.length;
+    return intervals.every(
+      (interval) =>
+          (interval - average).abs() <= config.stepIntervalToleranceSeconds,
+    );
   }
 
   void _trimHistory(DateTime now) {
@@ -2450,19 +3019,35 @@ class MotionAnalyzer {
     double? averageInterval,
   ) {
     if (rms < config.stillRms) return MovementActivity.still;
-    if (_stepTimes.length < config.minimumStepsForClassification ||
+    if (_stepTimes.length < config.minimumStepsForRunning ||
         averageInterval == null) {
       return MovementActivity.still;
     }
     if (now.difference(_stepTimes.last) > config.stepTimeout) {
       return MovementActivity.still;
     }
-    return averageInterval <= config.runningMaxIntervalSeconds
-        ? MovementActivity.running
-        : MovementActivity.walking;
+    if (_hasRunningCadence(rms)) return MovementActivity.running;
+    return _stepTimes.length >= config.minimumStepsForClassification
+        ? MovementActivity.walking
+        : MovementActivity.still;
+  }
+
+  bool _hasRunningCadence(double rms) {
+    final times = _stepTimes.toList();
+    final intervals = <double>[];
+    for (var i = 1; i < times.length; i++) {
+      final interval =
+          times[i].difference(times[i - 1]).inMicroseconds / 1e6;
+      if (interval > config.runningMaxIntervalSeconds) return false;
+      intervals.add(interval);
+    }
+
+    final fastCadence = intervals.every(
+      (interval) => interval <= config.fastRunningIntervalSeconds,
+    );
+    return fastCadence || rms >= config.runningMinRms;
   }
 }
-
 
 ================================================
 
@@ -2483,11 +3068,16 @@ class StableValueDebouncer<T> {
   DateTime? _candidateSince;
   T? _announced;
 
-  T? offer(T value, DateTime now) {
+  T? offer(T value, DateTime now, {bool immediate = false}) {
     if (value != _candidate) {
       _candidate = value;
       _candidateSince = now;
-      return null;
+    }
+
+    if (immediate) {
+      if (value == _announced) return null;
+      _announced = value;
+      return value;
     }
 
     final since = _candidateSince ?? now;
@@ -2588,7 +3178,7 @@ class ActivityMonitorCubit extends Cubit<ActivityMonitorState> {
   Future<void> start() async {
     if (state.monitoring) return;
 
-    final granted = await _source.requestActivityPermission();
+    final granted = await _source.requestPermission();
     if (!granted) {
       emit(state.copyWith(permissionDenied: true));
       return;
@@ -2616,7 +3206,11 @@ class ActivityMonitorCubit extends Cubit<ActivityMonitorState> {
       emit(state.copyWith(fallEventId: state.fallEventId + 1));
     }
 
-    final confirmed = _debouncer.offer(frame.activity, t);
+    final confirmed = _debouncer.offer(
+      frame.activity,
+      t,
+      immediate: frame.activity == MovementActivity.running,
+    );
     if (confirmed != null) {
       _voice.speak(confirmed.announcement);
       emit(state.copyWith(activity: confirmed));
@@ -2626,6 +3220,7 @@ class ActivityMonitorCubit extends Cubit<ActivityMonitorState> {
       emit(state.copyWith(
         diagnostics: MotionDiagnostics(
           sampleRate: _sampleRate,
+          totalSteps: frame.totalSteps,
           rawMagnitude: frame.rawMagnitude,
           peakRaw: _peakRaw,
           rms: frame.rms,
@@ -2673,6 +3268,7 @@ class ActivityMonitorCubit extends Cubit<ActivityMonitorState> {
     return super.close();
   }
 }
+
 
 ================================================
 
@@ -2829,7 +3425,9 @@ class _FallAlertDialogState extends State<FallAlertDialog> {
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text('Detectamos un impacto fuerte. Confirma que estás bien.'),
+          const Text(
+            'Detectamos señales de una posible caída. Confirma que estás bien.',
+          ),
           if (_showSecondaryMessage) ...[
             const SizedBox(height: 12),
             const Text(
@@ -2897,6 +3495,7 @@ class DiagnosticsPanel extends StatelessWidget {
               ),
               const SizedBox(height: 6),
               Text('Muestras/s: ${d.sampleRate}'),
+              Text('Pasos detectados: ${d.totalSteps}'),
               Text('Magnitud bruta: ${d.rawMagnitude.toStringAsFixed(1)} m/s²'),
               Text(
                 'Pico 3 s: ${d.peakRaw.toStringAsFixed(1)} '
@@ -2908,17 +3507,25 @@ class DiagnosticsPanel extends StatelessWidget {
               ),
               Text(
                 'Umbral de paso: ${cfg.stepThreshold} m/s² '
-                '[mínimo ${cfg.minimumStepsForClassification} pasos]',
+                '[conteo tras ${cfg.stepSequenceConfirmationCount} pasos '
+                'regulares; correr: ${cfg.minimumStepsForRunning}; '
+                'caminar: ${cfg.minimumStepsForClassification}]',
               ),
               Text(
                 'Intervalo pasos: $interval '
-                '[corriendo ≤ '
-                '${cfg.runningMaxIntervalSeconds.toStringAsFixed(2)} s]',
+                '[correr ≤ ${cfg.fastRunningIntervalSeconds.toStringAsFixed(2)} s; '
+                'o ≤ ${cfg.runningMaxIntervalSeconds.toStringAsFixed(2)} s '
+                'con RMS ≥ ${cfg.runningMinRms}]',
               ),
               Text(
                 'Caída: < ${cfg.freeFallThreshold} m/s² por '
                 '${cfg.freeFallMinDuration.inMilliseconds} ms; '
-                'impacto ≥ ${cfg.impactThreshold} m/s²',
+                'impacto ≥ ${cfg.impactThreshold} m/s²; '
+                'espera ${cfg.fallCooldown.inSeconds} s',
+              ),
+              Text(
+                'Estabilidad del estado: '
+                '${cfg.debounceHold.inMilliseconds} ms',
               ),
               Text('Estado calculado: ${d.activity.label}'),
             ],
@@ -2932,105 +3539,29 @@ class DiagnosticsPanel extends StatelessWidget {
 
 ================================================
 
-ARCHIVO: lib\features\auth\data\datasources\accelerometer_datasource.dart
-================================================
-
-import 'package:flutter/services.dart';
-import 'package:permission_handler/permission_handler.dart';
-import '../../../../core/platform/platform_channels.dart';
-import '../../domain/entities/step_data.dart';
-
-/// DataSource para acelerómetro usando EventChannel
-///
-/// - EventChannel se usa para STREAMS de datos continuos
-/// - A diferencia de MethodChannel (petición/respuesta),
-///   EventChannel envía datos constantemente
-abstract class AccelerometerDataSource {
-  Stream<StepData> get stepStream;
-  Future<void> startCounting();
-  Future<void> stopCounting();
-  Future<bool> requestPermissions();
-}
-
-class AccelerometerDataSourceImpl implements AccelerometerDataSource {
-  /// EventChannel: para recibir stream de datos
-  final EventChannel _eventChannel = const EventChannel(
-    PlatformChannels.accelerometer,
-  );
-
-  /// MethodChannel auxiliar: para control (start/stop)
-  final MethodChannel _methodChannel = const MethodChannel(
-    '${PlatformChannels.accelerometer}/control',
-  );
-
-  @override
-  Stream<StepData> get stepStream {
-    /// receiveBroadcastStream(): crea un stream que recibe
-    /// datos continuamente desde el lado Android
-    return _eventChannel.receiveBroadcastStream().map((event) {
-      return StepData.fromMap(event as Map<dynamic, dynamic>);
-    });
-  }
-
-  @override
-  Future<void> startCounting() async {
-    await _methodChannel.invokeMethod('start');
-  }
-
-  @override
-  Future<void> stopCounting() async {
-    await _methodChannel.invokeMethod('stop');
-  }
-
-  @override
-  Future<bool> requestPermissions() async {
-    final activityStatus = await Permission.activityRecognition.request();
-    // BODY_SENSORS ya no se concede en Android 16+ y el acelerómetro
-    // no lo necesita: se solicita, pero solo se exige el permiso de
-    // actividad física.
-    await Permission.sensors.request();
-    return activityStatus.isGranted;
-  }
-}
-
-
-================================================
-
 ARCHIVO: lib\features\auth\data\datasources\biometric_datasource.dart
 ================================================
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
-import '../../../../core/platform/platform_channels.dart';
+
+import '../../../../core/pigeon/biometric_api.g.dart';
 import '../../domain/entities/auth_result.dart';
 
-/// DataSource para autenticación biométrica usando Platform Channels
-/// - Este es el LADO FLUTTER del Platform Channel
-/// - Usamos MethodChannel porque es petición/respuesta
-/// - El nombre del canal DEBE coincidir con el lado Android
+/// DataSource de biometría. Ya no usa MethodChannel: habla con Android
+/// a través de la interfaz generada por Pigeon.
 abstract class BiometricDataSource {
   Future<bool> canAuthenticate();
   Future<AuthResult> authenticate();
 }
 
 class BiometricDataSourceImpl implements BiometricDataSource {
-  /// MethodChannel: canal de comunicación Flutter ↔ Android
-  /// El nombre debe ser exactamente igual en ambos lados
-  final MethodChannel _channel = const MethodChannel(
-    PlatformChannels.biometric,
-  );
+  final BiometricApi _api = BiometricApi();
 
   @override
   Future<bool> canAuthenticate() async {
     try {
-      /// invokeMethod: envía un mensaje a Android y espera respuesta
-      /// - Parámetro 1: nombre del método (debe coincidir en Android)
-      /// - Retorna: un Future con la respuesta
-      final result = await _channel.invokeMethod<bool>(
-        'checkBiometricSupport',
-      );
-
-      return result ?? false;
+      return await _api.checkBiometricSupport();
     } on PlatformException catch (e) {
       debugPrint('Error verificando biometría: ${e.message}');
       return false;
@@ -3040,14 +3571,12 @@ class BiometricDataSourceImpl implements BiometricDataSource {
   @override
   Future<AuthResult> authenticate() async {
     try {
-      /// Llamamos al método 'authenticate' del lado Android
-      final result = await _channel.invokeMethod<bool>('authenticate');
-
+      final result = await _api.authenticate();
       return AuthResult(
-        success: result ?? false,
-        message: result == true
+        success: result.success,
+        message: result.success
             ? 'Autenticación exitosa'
-            : 'Autenticación fallida',
+            : (result.message ?? 'Autenticación fallida'),
       );
     } on PlatformException catch (e) {
       return AuthResult(
@@ -3057,7 +3586,6 @@ class BiometricDataSourceImpl implements BiometricDataSource {
     }
   }
 }
-
 
 ================================================
 
@@ -3090,12 +3618,12 @@ import 'package:equatable/equatable.dart';
 
 /// Tipos de actividad detectados
 enum ActivityType {
-  stationary,  // Quieto
-  walking,     // Caminando
-  running,     // Corriendo
+  stationary, // Quieto
+  walking,    // Caminando
+  running,    // Corriendo
 }
 
-/// Datos del acelerómetro
+/// Datos mostrados por el contador de pasos
 class StepData extends Equatable {
   final int stepCount;
   final ActivityType activityType;
@@ -3110,32 +3638,9 @@ class StepData extends Equatable {
   /// Calorías estimadas (0.04 cal por paso)
   double get estimatedCalories => stepCount * 0.04;
 
-  /// Factory para crear desde Map del Platform Channel
-  factory StepData.fromMap(Map<dynamic, dynamic> map) {
-    final activityTypeString = map['activityType'] as String;
-
-    return StepData(
-      stepCount: map['stepCount'] as int,
-      activityType: _parseActivityType(activityTypeString),
-      magnitude: (map['magnitude'] as num).toDouble(),
-    );
-  }
-
-  static ActivityType _parseActivityType(String type) {
-    switch (type) {
-      case 'walking':
-        return ActivityType.walking;
-      case 'running':
-        return ActivityType.running;
-      default:
-        return ActivityType.stationary;
-    }
-  }
-
   @override
   List<Object> get props => [stepCount, activityType, magnitude];
 }
-
 
 ================================================
 
@@ -3333,154 +3838,821 @@ class LoginPage extends StatelessWidget {
 
 ================================================
 
-ARCHIVO: lib\features\steps\presentation\widgets\step_counter_widget.dart
+ARCHIVO: lib\features\history\data\datasources\activity_remote_datasource.dart
 ================================================
 
-import 'dart:async';
-import 'package:flutter/material.dart';
-import '../../../auth/data/datasources/accelerometer_datasource.dart';
-import '../../../auth/domain/entities/step_data.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
 
-/// Widget que muestra el contador de pasos
-/// - Usa StreamSubscription para escuchar el EventChannel
-/// - Actualiza UI cada vez que llegan nuevos datos
-class StepCounterWidget extends StatefulWidget {
-  const StepCounterWidget({super.key});
+import '../../domain/entities/activity_record.dart';
 
-  @override
-  State<StepCounterWidget> createState() => _StepCounterWidgetState();
+/// Contrato del historial. El cubit depende de esto, no de Supabase.
+abstract class ActivityRemoteDataSource {
+  Future<List<ActivityRecord>> fetchAll();
+  Future<void> insert(ActivityRecord record);
+  Future<void> update(ActivityRecord record);
+  Future<void> delete(String id);
 }
 
-class _StepCounterWidgetState extends State<StepCounterWidget> {
-  final AccelerometerDataSource _dataSource = AccelerometerDataSourceImpl();
+class ActivityRemoteDataSourceImpl implements ActivityRemoteDataSource {
+  static const _table = 'activity_records';
 
-  StreamSubscription<StepData>? _subscription;
-  StepData? _currentData;
-  bool _isTracking = false;
+  Future<String>? _anonymousSignIn;
+
+  /// Se obtiene en cada uso: si Supabase no está inicializado,
+  /// el error llega al cubit y se muestra en pantalla, no al crear el objeto.
+  SupabaseClient get _client => Supabase.instance.client;
 
   @override
-  void dispose() {
-    _subscription?.cancel();
-    super.dispose();
+  Future<List<ActivityRecord>> fetchAll() async {
+    final client = _client;
+    final userId = await _requireUserId(client);
+    final rows = await client
+        .from(_table)
+        .select()
+        .eq('user_id', userId)
+        .order('created_at', ascending: false);
+    return rows.map(_fromRow).toList();
   }
 
-  void _toggleTracking() {
-    if (_isTracking) {
-      _stopTracking();
-    } else {
-      _startTracking();
+  @override
+  Future<void> insert(ActivityRecord record) async {
+    final client = _client;
+    final userId = await _requireUserId(client);
+    await client.from(_table).insert({
+      ..._toRow(record),
+      'user_id': userId,
+    });
+  }
+
+  @override
+  Future<void> update(ActivityRecord record) async {
+    final id = record.id;
+    if (id == null) {
+      throw ArgumentError.value(id, 'record.id', 'No puede ser null al editar');
+    }
+
+    final client = _client;
+    final userId = await _requireUserId(client);
+    await client
+        .from(_table)
+        .update(_toRow(record))
+        .eq('id', id)
+        .eq('user_id', userId);
+  }
+
+  @override
+  Future<void> delete(String id) async {
+    final client = _client;
+    final userId = await _requireUserId(client);
+    await client.from(_table).delete().eq('id', id).eq('user_id', userId);
+  }
+
+  Future<String> _requireUserId(SupabaseClient client) async {
+    final currentUser = client.auth.currentUser;
+    if (currentUser != null) return currentUser.id;
+
+    final pendingSignIn = _anonymousSignIn ??= _createAnonymousSession(client);
+    try {
+      return await pendingSignIn;
+    } finally {
+      if (identical(_anonymousSignIn, pendingSignIn)) {
+        _anonymousSignIn = null;
+      }
     }
   }
 
-  Future<void> _startTracking() async {
-    // Solicitar permisos
-    final hasPermission = await _dataSource.requestPermissions();
-    if (!hasPermission) {
-      if (mounted) {
+  Future<String> _createAnonymousSession(SupabaseClient client) async {
+    try {
+      final response = await client.auth.signInAnonymously();
+      final userId = response.user?.id;
+      if (userId == null) {
+        throw StateError('Supabase no devolvió el usuario anónimo');
+      }
+      return userId;
+    } catch (error) {
+      if (error.toString().contains('anonymous_provider_disabled')) {
+        throw StateError(
+          'Las sesiones anónimas están deshabilitadas en Supabase. '
+          'En Authentication > Providers, habilita Anonymous.',
+        );
+      }
+      rethrow;
+    }
+  }
+
+  /// Fila de Supabase -> entidad del dominio
+  ActivityRecord _fromRow(Map<String, dynamic> row) {
+    return ActivityRecord(
+      id: row['id'] as String,
+      activityType: row['activity_type'] as String,
+      steps: row['steps'] as int,
+      distanceMeters: (row['distance_m'] as num).toDouble(),
+      durationSeconds: row['duration_s'] as int,
+      calories: (row['calories'] as num).toDouble(),
+      createdAt: DateTime.parse(row['created_at'] as String),
+    );
+  }
+
+  /// Entidad -> fila. No envía id ni created_at: los genera la base.
+  Map<String, dynamic> _toRow(ActivityRecord record) {
+    return {
+      'activity_type': record.activityType,
+      'steps': record.steps,
+      'distance_m': record.distanceMeters,
+      'duration_s': record.durationSeconds,
+      'calories': record.calories,
+    };
+  }
+}
+
+
+================================================
+
+ARCHIVO: lib\features\history\domain\entities\activity_record.dart
+================================================
+
+import 'package:equatable/equatable.dart';
+
+/// Un registro del historial de actividad física.
+/// No conoce Supabase: el formato de la base vive en el data source.
+class ActivityRecord extends Equatable {
+  const ActivityRecord({
+    this.id,
+    required this.activityType,
+    required this.steps,
+    required this.distanceMeters,
+    required this.durationSeconds,
+    required this.calories,
+    this.createdAt,
+  });
+
+  /// Null mientras el registro no existe en la base.
+  final String? id;
+
+  /// 'walking', 'running' o 'still'
+  final String activityType;
+  final int steps;
+  final double distanceMeters;
+  final int durationSeconds;
+  final double calories;
+  final DateTime? createdAt;
+
+  @override
+  List<Object?> get props => [
+        id,
+        activityType,
+        steps,
+        distanceMeters,
+        durationSeconds,
+        calories,
+        createdAt,
+      ];
+}
+
+================================================
+
+ARCHIVO: lib\features\history\presentation\cubit\history_cubit.dart
+================================================
+
+import 'package:equatable/equatable.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+
+import '../../data/datasources/activity_remote_datasource.dart';
+import '../../domain/entities/activity_record.dart';
+
+enum HistoryStatus { loading, ready, error }
+
+class HistoryState extends Equatable {
+  const HistoryState({
+    this.status = HistoryStatus.loading,
+    this.records = const [],
+    this.message,
+  });
+
+  final HistoryStatus status;
+  final List<ActivityRecord> records;
+
+  /// Solo se llena cuando status == error
+  final String? message;
+
+  @override
+  List<Object?> get props => [status, records, message];
+}
+
+class HistoryCubit extends Cubit<HistoryState> {
+  HistoryCubit({required ActivityRemoteDataSource dataSource})
+      : _dataSource = dataSource,
+        super(const HistoryState());
+
+  final ActivityRemoteDataSource _dataSource;
+
+  String _friendlyMessage(Object error, String action) {
+    final details = error.toString();
+    if (details.contains('anonymous_provider_disabled') ||
+        details.contains('Las sesiones anónimas están deshabilitadas')) {
+      return 'No se pudo $action: habilita "Anonymous sign-ins" en Supabase '
+          '(Authentication > Providers).';
+    }
+    return 'No se pudo $action. Revisa tu conexión a Internet e intenta nuevamente.';
+  }
+
+  Future<void> load() async {
+    emit(HistoryState(status: HistoryStatus.loading, records: state.records));
+    try {
+      final records = await _dataSource.fetchAll();
+      emit(HistoryState(status: HistoryStatus.ready, records: records));
+    } catch (e) {
+      // Conserva la lista anterior para no perder lo que ya se veía
+      emit(HistoryState(
+        status: HistoryStatus.error,
+        records: state.records,
+        message: _friendlyMessage(e, 'cargar el historial'),
+      ));
+    }
+  }
+
+  /// Crea si no tiene id; actualiza si ya existe.
+  Future<void> save(ActivityRecord record) async {
+    try {
+      if (record.id == null) {
+        await _dataSource.insert(record);
+      } else {
+        await _dataSource.update(record);
+      }
+      await load();
+    } catch (e) {
+      emit(HistoryState(
+        status: HistoryStatus.error,
+        records: state.records,
+        message: _friendlyMessage(e, 'guardar'),
+      ));
+    }
+  }
+
+  Future<void> remove(String id) async {
+    try {
+      await _dataSource.delete(id);
+      await load();
+    } catch (e) {
+      emit(HistoryState(
+        status: HistoryStatus.error,
+        records: state.records,
+        message: _friendlyMessage(e, 'eliminar'),
+      ));
+    }
+  }
+}
+
+================================================
+
+ARCHIVO: lib\features\history\presentation\pages\history_page.dart
+================================================
+
+import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+
+import '../../domain/entities/activity_record.dart';
+import '../cubit/history_cubit.dart';
+
+const _primary = Color(0xFF6366F1);
+
+String _labelFor(String type) {
+  switch (type) {
+    case 'walking':
+      return 'Caminata';
+    case 'running':
+      return 'Carrera';
+    default:
+      return 'Reposo';
+  }
+}
+
+IconData _iconFor(String type) {
+  switch (type) {
+    case 'walking':
+      return Icons.directions_walk;
+    case 'running':
+      return Icons.directions_run;
+    default:
+      return Icons.accessibility_new;
+  }
+}
+
+class HistoryPage extends StatelessWidget {
+  const HistoryPage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Historial de actividad'),
+        backgroundColor: _primary,
+        foregroundColor: Colors.white,
+      ),
+      floatingActionButton: FloatingActionButton.extended(
+        backgroundColor: _primary,
+        foregroundColor: Colors.white,
+        icon: const Icon(Icons.add),
+        label: const Text('Nuevo'),
+        onPressed: () => _openForm(context),
+      ),
+      body: BlocBuilder<HistoryCubit, HistoryState>(
+        builder: (context, state) {
+          if (state.status == HistoryStatus.loading && state.records.isEmpty) {
+            return const Center(child: CircularProgressIndicator());
+          }
+
+          return Column(
+            children: [
+              if (state.status == HistoryStatus.error && state.message != null)
+                Container(
+                  width: double.infinity,
+                  color: Colors.red.shade50,
+                  padding: const EdgeInsets.all(12),
+                  child: Text(
+                    state.message!,
+                    style: const TextStyle(color: Colors.red),
+                  ),
+                ),
+              Expanded(
+                child: state.records.isEmpty
+                    ? const Center(child: Text('Aún no hay registros'))
+                    : RefreshIndicator(
+                        onRefresh: () => context.read<HistoryCubit>().load(),
+                        child: ListView.builder(
+                          padding: const EdgeInsets.all(16),
+                          itemCount: state.records.length,
+                          itemBuilder: (context, index) {
+                            final record = state.records[index];
+                            return _RecordTile(
+                              record: record,
+                              onEdit: () => _openForm(context, existing: record),
+                              onDelete: () => _confirmDelete(context, record),
+                            );
+                          },
+                        ),
+                      ),
+              ),
+            ],
+          );
+        },
+      ),
+    );
+  }
+
+  Future<void> _openForm(BuildContext context, {ActivityRecord? existing}) async {
+    final cubit = context.read<HistoryCubit>();
+    final result = await showDialog<ActivityRecord>(
+      context: context,
+      builder: (_) => _RecordFormDialog(existing: existing),
+    );
+    if (result != null) {
+      await cubit.save(result);
+    }
+  }
+
+  Future<void> _confirmDelete(BuildContext context, ActivityRecord record) async {
+    final cubit = context.read<HistoryCubit>();
+    final confirmed = await showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: const Text('¿Eliminar registro?'),
+        content: const Text('Esta acción no se puede deshacer.'),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.of(context).pop(false),
+            child: const Text('Cancelar'),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.of(context).pop(true),
+            child: const Text('Eliminar'),
+          ),
+        ],
+      ),
+    );
+    if (confirmed == true && record.id != null) {
+      await cubit.remove(record.id!);
+    }
+  }
+}
+
+class _RecordTile extends StatelessWidget {
+  const _RecordTile({
+    required this.record,
+    required this.onEdit,
+    required this.onDelete,
+  });
+
+  final ActivityRecord record;
+  final VoidCallback onEdit;
+  final VoidCallback onDelete;
+
+  @override
+  Widget build(BuildContext context) {
+    final date = record.createdAt?.toLocal();
+    final dateText = date == null
+        ? ''
+        : '${date.day.toString().padLeft(2, '0')}/'
+            '${date.month.toString().padLeft(2, '0')}/${date.year} '
+            '${date.hour.toString().padLeft(2, '0')}:'
+            '${date.minute.toString().padLeft(2, '0')}';
+
+    final minutes = (record.durationSeconds / 60).round();
+    final km = (record.distanceMeters / 1000).toStringAsFixed(2);
+
+    return Card(
+      margin: const EdgeInsets.only(bottom: 12),
+      child: ListTile(
+        leading: Icon(_iconFor(record.activityType), color: _primary, size: 32),
+        title: Text(
+          '${_labelFor(record.activityType)} · ${record.steps} pasos',
+          style: const TextStyle(fontWeight: FontWeight.bold),
+        ),
+        subtitle: Text(
+          '$km km · $minutes min · ${record.calories.toStringAsFixed(1)} cal\n$dateText',
+        ),
+        isThreeLine: true,
+        trailing: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            IconButton(
+              icon: const Icon(Icons.edit, color: _primary),
+              tooltip: 'Editar',
+              onPressed: onEdit,
+            ),
+            IconButton(
+              icon: const Icon(Icons.delete_outline, color: Colors.red),
+              tooltip: 'Eliminar',
+              onPressed: onDelete,
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Formulario de creación y edición.
+/// Devuelve un ActivityRecord al guardar, o null si se cancela.
+class _RecordFormDialog extends StatefulWidget {
+  const _RecordFormDialog({this.existing});
+
+  final ActivityRecord? existing;
+
+  @override
+  State<_RecordFormDialog> createState() => _RecordFormDialogState();
+}
+
+class _RecordFormDialogState extends State<_RecordFormDialog> {
+  final _formKey = GlobalKey<FormState>();
+  late String _type;
+  late final TextEditingController _steps;
+  late final TextEditingController _distanceKm;
+  late final TextEditingController _minutes;
+
+  @override
+  void initState() {
+    super.initState();
+    final e = widget.existing;
+    _type = e?.activityType ?? 'walking';
+    _steps = TextEditingController(text: e?.steps.toString() ?? '');
+    _distanceKm = TextEditingController(
+      text: e == null ? '' : (e.distanceMeters / 1000).toStringAsFixed(2),
+    );
+    _minutes = TextEditingController(
+      text: e == null ? '' : (e.durationSeconds / 60).round().toString(),
+    );
+  }
+
+  @override
+  void dispose() {
+    _steps.dispose();
+    _distanceKm.dispose();
+    _minutes.dispose();
+    super.dispose();
+  }
+
+  void _submit() {
+    if (!_formKey.currentState!.validate()) return;
+
+    final steps = int.parse(_steps.text);
+    final record = ActivityRecord(
+      id: widget.existing?.id,
+      createdAt: widget.existing?.createdAt,
+      activityType: _type,
+      steps: steps,
+      distanceMeters: double.parse(_distanceKm.text.replaceAll(',', '.')) * 1000,
+      durationSeconds: int.parse(_minutes.text) * 60,
+      calories: steps * 0.04, // misma fórmula que StepData
+    );
+    Navigator.of(context).pop(record);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final isEdit = widget.existing != null;
+
+    return AlertDialog(
+      title: Text(isEdit ? 'Editar registro' : 'Nuevo registro'),
+      content: SingleChildScrollView(
+        child: Form(
+          key: _formKey,
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              DropdownButtonFormField<String>(
+                initialValue: _type,
+                decoration: const InputDecoration(labelText: 'Actividad'),
+                items: const [
+                  DropdownMenuItem(value: 'walking', child: Text('Caminata')),
+                  DropdownMenuItem(value: 'running', child: Text('Carrera')),
+                  DropdownMenuItem(value: 'still', child: Text('Reposo')),
+                ],
+                onChanged: (value) => setState(() => _type = value ?? _type),
+              ),
+              TextFormField(
+                controller: _steps,
+                keyboardType: TextInputType.number,
+                decoration: const InputDecoration(labelText: 'Pasos'),
+                validator: (v) {
+                  final n = int.tryParse(v ?? '');
+                  return (n == null || n < 0) ? 'Ingresa un entero mayor o igual a 0' : null;
+                },
+              ),
+              TextFormField(
+                controller: _distanceKm,
+                keyboardType: const TextInputType.numberWithOptions(decimal: true),
+                decoration: const InputDecoration(labelText: 'Distancia (km)'),
+                validator: (v) {
+                  final n = double.tryParse((v ?? '').replaceAll(',', '.'));
+                  return (n == null || n < 0) ? 'Ingresa un número mayor o igual a 0' : null;
+                },
+              ),
+              TextFormField(
+                controller: _minutes,
+                keyboardType: TextInputType.number,
+                decoration: const InputDecoration(labelText: 'Duración (min)'),
+                validator: (v) {
+                  final n = int.tryParse(v ?? '');
+                  return (n == null || n <= 0) ? 'Ingresa un entero mayor a 0' : null;
+                },
+              ),
+            ],
+          ),
+        ),
+      ),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.of(context).pop(),
+          child: const Text('Cancelar'),
+        ),
+        FilledButton(
+          onPressed: _submit,
+          child: const Text('Guardar'),
+        ),
+      ],
+    );
+  }
+}
+
+================================================
+
+ARCHIVO: lib\features\steps\presentation\cubit\step_counter_cubit.dart
+================================================
+
+import 'dart:async';
+
+import 'package:equatable/equatable.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+
+import '../../../activity_monitor/data/sensors/accelerometer_source.dart';
+import '../../../activity_monitor/domain/config/detection_config.dart';
+import '../../../activity_monitor/domain/entities/motion_sample.dart';
+import '../../../activity_monitor/domain/entities/movement_activity.dart';
+import '../../../activity_monitor/domain/services/motion_analyzer.dart';
+import '../../../activity_monitor/domain/services/stable_value_debouncer.dart';
+import '../../../auth/domain/entities/step_data.dart';
+
+class StepCounterState extends Equatable {
+  const StepCounterState({
+    this.tracking = false,
+    this.data,
+    this.permissionDenied = false,
+  });
+
+  final bool tracking;
+  final StepData? data;
+  final bool permissionDenied;
+
+  StepCounterState copyWith({
+    bool? tracking,
+    StepData? data,
+    bool? permissionDenied,
+  }) {
+    return StepCounterState(
+      tracking: tracking ?? this.tracking,
+      data: data ?? this.data,
+      permissionDenied: permissionDenied ?? this.permissionDenied,
+    );
+  }
+
+  @override
+  List<Object?> get props => [tracking, data, permissionDenied];
+}
+
+/// Cuenta pasos con el mismo analizador que usa el reto.
+/// Solo emite cuando cambian los pasos o la actividad confirmada,
+/// para no reconstruir la UI con cada muestra del sensor (~50 por segundo).
+class StepCounterCubit extends Cubit<StepCounterState> {
+  StepCounterCubit({required AccelerometerSource source})
+      : _source = source,
+        super(const StepCounterState());
+
+  final AccelerometerSource _source;
+
+  MotionAnalyzer? _analyzer;
+  StableValueDebouncer<MovementActivity>? _debouncer;
+  StreamSubscription<MotionSample>? _subscription;
+  MovementActivity _activity = MovementActivity.still;
+
+  Future<void> start() async {
+    if (state.tracking) return;
+
+    final granted = await _source.requestPermission();
+    if (!granted) {
+      emit(state.copyWith(permissionDenied: true));
+      return;
+    }
+
+    // Estado nuevo en cada inicio: sin pasos ni gravedad de la sesión anterior
+    _analyzer = MotionAnalyzer();
+    _debouncer = StableValueDebouncer<MovementActivity>(
+      hold: DetectionConfig.defaults.debounceHold,
+    );
+    _activity = MovementActivity.still;
+
+    _subscription = _source.samples.listen(_onSample);
+    emit(state.copyWith(
+      tracking: true,
+      permissionDenied: false,
+      data: _buildData(0),
+    ));
+  }
+
+  Future<void> stop() async {
+    await _subscription?.cancel();
+    _subscription = null;
+    emit(state.copyWith(tracking: false));
+  }
+
+  void _onSample(MotionSample sample) {
+    final analyzer = _analyzer;
+    final debouncer = _debouncer;
+    if (analyzer == null || debouncer == null) return;
+
+    final frame = analyzer.analyze(sample);
+
+    final confirmed = debouncer.offer(frame.activity, sample.time);
+    if (confirmed != null) _activity = confirmed;
+
+    final current = state.data;
+    final stepsChanged = current == null || current.stepCount != frame.totalSteps;
+    final activityChanged = current == null ||
+        current.activityType != _toActivityType(_activity);
+
+    if (stepsChanged || activityChanged) {
+      emit(state.copyWith(data: _buildData(frame.totalSteps)));
+    }
+  }
+
+  StepData _buildData(int steps) {
+    return StepData(
+      stepCount: steps,
+      activityType: _toActivityType(_activity),
+      magnitude: 0,
+    );
+  }
+
+  ActivityType _toActivityType(MovementActivity activity) {
+    switch (activity) {
+      case MovementActivity.walking:
+        return ActivityType.walking;
+      case MovementActivity.running:
+        return ActivityType.running;
+      case MovementActivity.still:
+        return ActivityType.stationary;
+    }
+  }
+
+  @override
+  Future<void> close() async {
+    await _subscription?.cancel();
+    return super.close();
+  }
+}
+
+================================================
+
+ARCHIVO: lib\features\steps\presentation\widgets\step_counter_widget.dart
+================================================
+
+import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+
+import '../../../auth/domain/entities/step_data.dart';
+import '../cubit/step_counter_cubit.dart';
+
+/// Widget que muestra el contador de pasos.
+class StepCounterWidget extends StatelessWidget {
+  const StepCounterWidget({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return BlocConsumer<StepCounterCubit, StepCounterState>(
+      listenWhen: (previous, current) =>
+          current.permissionDenied && !previous.permissionDenied,
+      listener: (context, state) {
         ScaffoldMessenger.of(context).showSnackBar(
           const SnackBar(
             content: Text('Permisos de sensores denegados'),
             backgroundColor: Colors.red,
           ),
         );
-      }
-      return;
-    }
-
-    await _dataSource.startCounting();
-
-    // SUSCRIBIRSE AL STREAM
-    _subscription = _dataSource.stepStream.listen(
-      (data) {
-        if (!mounted) return;
-        setState(() {
-          _currentData = data;
-        });
       },
-      onError: (error) {
-        debugPrint('Error en stream: $error');
-      },
-    );
+      builder: (context, state) {
+        final data = state.data;
+        final cubit = context.read<StepCounterCubit>();
 
-    if (!mounted) return;
-    setState(() {
-      _isTracking = true;
-    });
-  }
-
-  Future<void> _stopTracking() async {
-    await _dataSource.stopCounting();
-    await _subscription?.cancel();
-
-    if (!mounted) return;
-    setState(() {
-      _isTracking = false;
-    });
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    return Card(
-      elevation: 4,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
-      child: Padding(
-        padding: const EdgeInsets.all(20),
-        child: Column(
-          children: [
-            // Header
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        return Card(
+          elevation: 4,
+          shape:
+              RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+          child: Padding(
+            padding: const EdgeInsets.all(20),
+            child: Column(
               children: [
-                const Text(
-                  'Contador de Pasos',
-                  style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    const Text(
+                      'Contador de Pasos',
+                      style:
+                          TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+                    ),
+                    ElevatedButton.icon(
+                      onPressed: () async {
+                        if (state.tracking) {
+                          await cubit.stop();
+                        } else {
+                          await cubit.start();
+                        }
+                      },
+                      icon:
+                          Icon(state.tracking ? Icons.stop : Icons.play_arrow),
+                      label: Text(state.tracking ? 'Detener' : 'Iniciar'),
+                      style: ElevatedButton.styleFrom(
+                        backgroundColor:
+                            state.tracking ? Colors.red : Colors.green,
+                        foregroundColor: Colors.white,
+                      ),
+                    ),
+                  ],
                 ),
-                ElevatedButton.icon(
-                  onPressed: _toggleTracking,
-                  icon: Icon(_isTracking ? Icons.stop : Icons.play_arrow),
-                  label: Text(_isTracking ? 'Detener' : 'Iniciar'),
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: _isTracking ? Colors.red : Colors.green,
-                    foregroundColor: Colors.white,
+                const Divider(),
+                Text(
+                  '${data?.stepCount ?? 0}',
+                  style: const TextStyle(
+                    fontSize: 64,
+                    fontWeight: FontWeight.bold,
+                    color: Color(0xFF6366F1),
                   ),
                 ),
-              ],
-            ),
-            const Divider(),
-
-            // Contador
-            Text(
-              '${_currentData?.stepCount ?? 0}',
-              style: const TextStyle(
-                fontSize: 64,
-                fontWeight: FontWeight.bold,
-                color: Color(0xFF6366F1),
-              ),
-            ),
-            const Text('pasos',
-                style: TextStyle(fontSize: 16, color: Colors.grey)),
-            const SizedBox(height: 16),
-
-            // Indicadores
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-              children: [
-                _buildInfoChip(
-                  icon: _getActivityIcon(_currentData?.activityType),
-                  label: _getActivityLabel(_currentData?.activityType),
-                  color: Colors.blue,
+                const Text(
+                  'pasos',
+                  style: TextStyle(fontSize: 16, color: Colors.grey),
                 ),
-                _buildInfoChip(
-                  icon: Icons.local_fire_department,
-                  label:
-                      '${_currentData?.estimatedCalories.toStringAsFixed(1) ?? "0"} cal',
-                  color: Colors.orange,
+                const SizedBox(height: 16),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                  children: [
+                    _buildInfoChip(
+                      icon: _getActivityIcon(data?.activityType),
+                      label: _getActivityLabel(data?.activityType),
+                      color: Colors.blue,
+                    ),
+                    _buildInfoChip(
+                      icon: Icons.local_fire_department,
+                      label:
+                          '${data?.estimatedCalories.toStringAsFixed(1) ?? "0"} cal',
+                      color: Colors.orange,
+                    ),
+                  ],
                 ),
               ],
             ),
-          ],
-        ),
-      ),
+          ),
+        );
+      },
     );
   }
 
@@ -3540,16 +4712,12 @@ ARCHIVO: lib\features\tracking\data\datasources\gps_datasource.dart
 ================================================
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/services.dart';
-import 'package:permission_handler/permission_handler.dart';
-import '../../../../core/platform/platform_channels.dart';
+import 'package:geolocator/geolocator.dart';
+
 import '../../domain/entities/location_point.dart';
 
-/// DataSource para GPS
-///
-/// EXPLICACIÓN DIDÁCTICA:
-/// - Combina MethodChannel (operaciones puntuales)
-/// - Con EventChannel (stream de ubicaciones)
+/// DataSource de GPS con geolocator.
+/// Mantiene la misma interfaz que antes para que el widget no cambie.
 abstract class GpsDataSource {
   Future<LocationPoint?> getCurrentLocation();
   Stream<LocationPoint> get locationStream;
@@ -3558,55 +4726,67 @@ abstract class GpsDataSource {
 }
 
 class GpsDataSourceImpl implements GpsDataSource {
-  final MethodChannel _methodChannel = const MethodChannel(
-    PlatformChannels.gps,
-  );
-
-  final EventChannel _eventChannel = const EventChannel(
-    '${PlatformChannels.gps}/stream',
-  );
-
   @override
   Future<LocationPoint?> getCurrentLocation() async {
     try {
-      final result = await _methodChannel.invokeMethod('getCurrentLocation');
-      if (result != null) {
-        return LocationPoint.fromMap(result as Map<dynamic, dynamic>);
-      }
-      return null;
-    } on PlatformException catch (e) {
-      debugPrint('Error obteniendo ubicación: ${e.message}');
+      final position = await Geolocator.getLastKnownPosition() ??
+          await Geolocator.getCurrentPosition(
+            locationSettings: const LocationSettings(
+              accuracy: LocationAccuracy.high,
+            ),
+          );
+      return _toPoint(position);
+    } on Exception catch (e) {
+      debugPrint('Error obteniendo ubicación: $e');
       return null;
     }
   }
 
   @override
   Stream<LocationPoint> get locationStream {
-    return _eventChannel.receiveBroadcastStream().map((event) {
-      return LocationPoint.fromMap(event as Map<dynamic, dynamic>);
-    });
+    // Una posición por segundo, sin filtro de distancia.
+    // El filtro de 2 m vive en el widget, como antes.
+    return Geolocator.getPositionStream(
+      locationSettings: AndroidSettings(
+        accuracy: LocationAccuracy.high,
+        distanceFilter: 0,
+        intervalDuration: const Duration(seconds: 1),
+      ),
+    ).map(_toPoint);
   }
 
   @override
   Future<bool> isGpsEnabled() async {
     try {
-      return await _methodChannel.invokeMethod<bool>('isGpsEnabled') ?? false;
-    } on PlatformException {
+      return await Geolocator.isLocationServiceEnabled();
+    } on Exception {
       return false;
     }
   }
 
   @override
   Future<bool> requestPermissions() async {
-    final locationStatus = await Permission.location.request();
-    if (!locationStatus.isGranted) {
-      final whenInUseStatus = await Permission.locationWhenInUse.request();
-      return whenInUseStatus.isGranted;
+    var permission = await Geolocator.checkPermission();
+    if (permission == LocationPermission.denied) {
+      permission = await Geolocator.requestPermission();
     }
-    return locationStatus.isGranted;
+    return permission == LocationPermission.whileInUse ||
+        permission == LocationPermission.always;
+  }
+
+  /// Conversión del modelo del plugin al modelo del dominio.
+  /// Así el dominio no depende de geolocator.
+  LocationPoint _toPoint(Position position) {
+    return LocationPoint(
+      latitude: position.latitude,
+      longitude: position.longitude,
+      altitude: position.altitude,
+      speed: position.speed,
+      accuracy: position.accuracy,
+      timestamp: position.timestamp,
+    );
   }
 }
-
 
 ================================================
 
@@ -3616,7 +4796,8 @@ ARCHIVO: lib\features\tracking\domain\entities\location_point.dart
 import 'package:equatable/equatable.dart';
 import 'dart:math' as math;
 
-/// Punto de ubicación GPS
+/// Punto de ubicación GPS.
+/// No depende de ningún plugin: la conversión está en el data source.
 class LocationPoint extends Equatable {
   final double latitude;
   final double longitude;
@@ -3634,32 +4815,18 @@ class LocationPoint extends Equatable {
     required this.timestamp,
   });
 
-  factory LocationPoint.fromMap(Map<dynamic, dynamic> map) {
-    return LocationPoint(
-      latitude: (map['latitude'] as num).toDouble(),
-      longitude: (map['longitude'] as num).toDouble(),
-      altitude: (map['altitude'] as num?)?.toDouble() ?? 0,
-      speed: (map['speed'] as num?)?.toDouble() ?? 0,
-      accuracy: (map['accuracy'] as num?)?.toDouble() ?? 0,
-      timestamp: DateTime.now(),
-    );
-  }
-
   /// Calcular distancia a otro punto (fórmula Haversine)
   double distanceTo(LocationPoint other) {
     const earthRadius = 6371000.0; // metros
-
     final lat1Rad = latitude * math.pi / 180;
     final lat2Rad = other.latitude * math.pi / 180;
     final deltaLat = (other.latitude - latitude) * math.pi / 180;
     final deltaLon = (other.longitude - longitude) * math.pi / 180;
 
     final a = math.sin(deltaLat / 2) * math.sin(deltaLat / 2) +
-              math.cos(lat1Rad) * math.cos(lat2Rad) *
-              math.sin(deltaLon / 2) * math.sin(deltaLon / 2);
-
+        math.cos(lat1Rad) * math.cos(lat2Rad) *
+            math.sin(deltaLon / 2) * math.sin(deltaLon / 2);
     final c = 2 * math.atan2(math.sqrt(a), math.sqrt(1 - a));
-
     return earthRadius * c;
   }
 
@@ -3689,7 +4856,6 @@ class Route {
 
   double get totalDistance {
     if (points.length < 2) return 0;
-
     double distance = 0;
     for (int i = 1; i < points.length; i++) {
       distance += points[i - 1].distanceTo(points[i]);
@@ -3712,7 +4878,6 @@ class Route {
 
   double get estimatedCalories => distanceKm * 60;
 }
-
 
 ================================================
 
@@ -4049,6 +5214,10 @@ ARCHIVO: lib\main.dart
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
+
+// Configuración de Supabase
+import 'core/config/supabase_config.dart';
 
 // Taller: autenticación biométrica
 import 'features/auth/data/datasources/biometric_datasource.dart';
@@ -4057,17 +5226,41 @@ import 'features/auth/presentation/bloc/auth_bloc.dart';
 import 'features/auth/presentation/pages/login_page.dart';
 
 // Taller: contador de pasos y ruta GPS
+import 'features/activity_monitor/data/sensors/accelerometer_source.dart';
+import 'features/steps/presentation/cubit/step_counter_cubit.dart';
 import 'features/steps/presentation/widgets/step_counter_widget.dart';
 import 'features/tracking/presentation/widgets/route_map_widget.dart';
 
 // Reto: detector de actividad con voz
-import 'features/activity_monitor/data/sensors/accelerometer_source.dart';
 import 'features/activity_monitor/data/voice/voice_announcer.dart';
 import 'features/activity_monitor/presentation/cubit/activity_monitor_cubit.dart';
 import 'features/activity_monitor/presentation/pages/activity_monitor_page.dart';
 
-void main() {
+// Deber 10: historial en Supabase
+import 'features/history/data/datasources/activity_remote_datasource.dart';
+import 'features/history/presentation/cubit/history_cubit.dart';
+import 'features/history/presentation/pages/history_page.dart';
+
+Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+
+  if (SupabaseConfig.isConfigured) {
+    try {
+      await Supabase.initialize(
+        url: SupabaseConfig.url,
+        publishableKey: SupabaseConfig.publishableKey,
+      );
+    } on Exception catch (error, stackTrace) {
+      debugPrint('No se pudo inicializar Supabase: ${error.runtimeType}');
+      debugPrintStack(stackTrace: stackTrace);
+    }
+  } else {
+    debugPrint(
+      'Falta configurar SUPABASE_URL y SUPABASE_PUBLISHABLE_KEY '
+      '(o SUPABASE_ANON_KEY)',
+    );
+  }
+
   runApp(const FitnessApp());
 }
 
@@ -4135,7 +5328,11 @@ class HomePage extends StatelessWidget {
         padding: const EdgeInsets.all(16),
         child: Column(
           children: [
-            const StepCounterWidget(),
+            // El cubit del contador vive mientras esté HomePage
+            BlocProvider(
+              create: (_) => StepCounterCubit(source: AccelerometerSource()),
+              child: const StepCounterWidget(),
+            ),
             const SizedBox(height: 16),
             const RouteMapWidget(),
             const SizedBox(height: 16),
@@ -4143,6 +5340,18 @@ class HomePage extends StatelessWidget {
               onPressed: () => _openActivityMonitor(context),
               icon: const Icon(Icons.record_voice_over),
               label: const Text('Detector de actividad (reto)'),
+              style: ElevatedButton.styleFrom(
+                backgroundColor: const Color(0xFF6366F1),
+                foregroundColor: Colors.white,
+                padding:
+                    const EdgeInsets.symmetric(horizontal: 24, vertical: 16),
+              ),
+            ),
+            const SizedBox(height: 16),
+            ElevatedButton.icon(
+              onPressed: () => _openHistory(context),
+              icon: const Icon(Icons.history),
+              label: const Text('Historial de actividad'),
               style: ElevatedButton.styleFrom(
                 backgroundColor: const Color(0xFF6366F1),
                 foregroundColor: Colors.white,
@@ -4167,6 +5376,20 @@ class HomePage extends StatelessWidget {
             voice: VoiceAnnouncer(),
           ),
           child: const ActivityMonitorPage(),
+        ),
+      ),
+    );
+  }
+
+  /// Abre el historial y carga los registros al entrar.
+  void _openHistory(BuildContext context) {
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => BlocProvider(
+          create: (_) => HistoryCubit(
+            dataSource: ActivityRemoteDataSourceImpl(),
+          )..load(),
+          child: const HistoryPage(),
         ),
       ),
     );
@@ -4274,10 +5497,20 @@ ARCHIVO: macos\Flutter\GeneratedPluginRegistrant.swift
 import FlutterMacOS
 import Foundation
 
+import app_links
 import flutter_tts
+import geolocator_apple
+import package_info_plus
+import shared_preferences_foundation
+import url_launcher_macos
 
 func RegisterGeneratedPlugins(registry: FlutterPluginRegistry) {
+  AppLinksMacosPlugin.register(with: registry.registrar(forPlugin: "AppLinksMacosPlugin"))
   FlutterTtsPlugin.register(with: registry.registrar(forPlugin: "FlutterTtsPlugin"))
+  GeolocatorPlugin.register(with: registry.registrar(forPlugin: "GeolocatorPlugin"))
+  FPPPackageInfoPlusPlugin.register(with: registry.registrar(forPlugin: "FPPPackageInfoPlusPlugin"))
+  SharedPreferencesPlugin.register(with: registry.registrar(forPlugin: "SharedPreferencesPlugin"))
+  UrlLauncherPlugin.register(with: registry.registrar(forPlugin: "UrlLauncherPlugin"))
 }
 
 
@@ -5283,12 +6516,103 @@ class RunnerTests: XCTestCase {
 
 ================================================
 
+ARCHIVO: pigeons\biometric_api.dart
+================================================
+
+import 'package:pigeon/pigeon.dart';
+
+@ConfigurePigeon(
+  PigeonOptions(
+    dartOut: 'lib/core/pigeon/biometric_api.g.dart',
+    kotlinOut:
+        'android/app/src/main/kotlin/com/tuinstituto/fitness_tracker/BiometricApi.g.kt',
+    kotlinOptions: KotlinOptions(package: 'com.tuinstituto.fitness_tracker'),
+  ),
+)
+
+/// Resultado de la autenticación biométrica.
+class BiometricResult {
+  BiometricResult({required this.success, this.message});
+
+  bool success;
+  String? message;
+}
+
+/// Contrato entre Flutter y Android. Pigeon genera el código de ambos lados.
+@HostApi()
+abstract class BiometricApi {
+  /// Síncrono: solo consulta si el hardware está disponible.
+  bool checkBiometricSupport();
+
+  /// Asíncrono: espera la respuesta del diálogo de huella.
+  @async
+  BiometricResult authenticate();
+}
+
+================================================
+
 ARCHIVO: pubspec.lock
 ================================================
 
 # Generated by pub
 # See https://dart.dev/tools/pub/glossary#lockfile
 packages:
+  _fe_analyzer_shared:
+    dependency: transitive
+    description:
+      name: _fe_analyzer_shared
+      sha256: "1c5591cc6f252d5f440d96ab87c03e43504be552a3fa49d7cb7563f04c51fb0a"
+      url: "https://pub.dev"
+    source: hosted
+    version: "111.0.0"
+  analyzer:
+    dependency: transitive
+    description:
+      name: analyzer
+      sha256: "6c39bd5486a310e56217bed7cb1691377959f31be4227e41750107db7e6dd55c"
+      url: "https://pub.dev"
+    source: hosted
+    version: "14.7.0"
+  app_links:
+    dependency: transitive
+    description:
+      name: app_links
+      sha256: "08ba88bf19d9edea33130cb71c8ced2cb982b4e00b82efef4a434d1357bc69c3"
+      url: "https://pub.dev"
+    source: hosted
+    version: "7.2.2"
+  app_links_linux:
+    dependency: transitive
+    description:
+      name: app_links_linux
+      sha256: "734aa57a2f65d1b35c3643384ccfbe668730157a08479bfa488e10a9da847853"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.0.5"
+  app_links_platform_interface:
+    dependency: transitive
+    description:
+      name: app_links_platform_interface
+      sha256: "7546f09a6e93f4a2df2fe2bd40a5c6c64310ac461b036d82b43033be7a59f809"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.0.4"
+  app_links_web:
+    dependency: transitive
+    description:
+      name: app_links_web
+      sha256: "382d32c6f486f15b1d7f5d6a37a70a481a4fc08382eef419d373169921a3e765"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.0.5"
+  args:
+    dependency: transitive
+    description:
+      name: args
+      sha256: d0481093c50b1da8910eb0bb301626d4d8eb7284aa739614d2b394ee09e3ea04
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.7.0"
   async:
     dependency: transitive
     description:
@@ -5313,6 +6637,22 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.2"
+  built_collection:
+    dependency: transitive
+    description:
+      name: built_collection
+      sha256: "68c430bce63c47a00d7c978545777d2f6315bb1dbbb098d4f60cfd3148b8bc61"
+      url: "https://pub.dev"
+    source: hosted
+    version: "6.0.0"
+  built_value:
+    dependency: transitive
+    description:
+      name: built_value
+      sha256: c909bcf7b192256e8dc710efb11df369fdf069aa4f0615f49371d00eb0d7679f
+      url: "https://pub.dev"
+    source: hosted
+    version: "8.13.1"
   characters:
     dependency: transitive
     description:
@@ -5329,6 +6669,22 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.1.3"
+  code_assets:
+    dependency: transitive
+    description:
+      name: code_assets
+      sha256: "1ef22a0be3af9370bd9481ac76db114db92bfe75d5ca2b2d7bc911764478a4d9"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.2.0"
+  code_builder:
+    dependency: transitive
+    description:
+      name: code_builder
+      sha256: "811709c1badd02fc054039a13f66e0db1961865f9a314175f68c3eaeebec786f"
+      url: "https://pub.dev"
+    source: hosted
+    version: "4.13.0"
   collection:
     dependency: transitive
     description:
@@ -5337,6 +6693,22 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.19.1"
+  convert:
+    dependency: transitive
+    description:
+      name: convert
+      sha256: b30acd5944035672bc15c6b7a8b47d773e41e2f17de064350988c5d02adb1c68
+      url: "https://pub.dev"
+    source: hosted
+    version: "3.1.2"
+  crypto:
+    dependency: transitive
+    description:
+      name: crypto
+      sha256: e3626ae6270383c9e3a549f34c9e4cd26c09ae6a9adaab2bf4737a00340efdc4
+      url: "https://pub.dev"
+    source: hosted
+    version: "3.0.8"
   cupertino_icons:
     dependency: "direct main"
     description:
@@ -5345,6 +6717,30 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.0.9"
+  dart_jsonwebtoken:
+    dependency: transitive
+    description:
+      name: dart_jsonwebtoken
+      sha256: ad84e60181696513d04d5f2078e0bbc20365b911f46f647797317414bdc88fbe
+      url: "https://pub.dev"
+    source: hosted
+    version: "3.4.1"
+  dart_style:
+    dependency: transitive
+    description:
+      name: dart_style
+      sha256: a0e4f65339b31eb6a9e6a12e14b4682a48d46fbc54a82f4a702396fbdbac63a7
+      url: "https://pub.dev"
+    source: hosted
+    version: "3.1.14"
+  dbus:
+    dependency: transitive
+    description:
+      name: dbus
+      sha256: a48d5da28e89bd02196e80d81ed8d7954923d00a0f4a68cc20b575038f023383
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.7.15"
   equatable:
     dependency: "direct main"
     description:
@@ -5361,6 +6757,38 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.3.3"
+  ffi:
+    dependency: transitive
+    description:
+      name: ffi
+      sha256: "6d7fd89431262d8f3125e81b50d3847a091d846eafcd4fdb88dd06f36d705a45"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.2.0"
+  ffi_leak_tracker:
+    dependency: transitive
+    description:
+      name: ffi_leak_tracker
+      sha256: "4093d4ef9ca06ffe2786e73bfb25e22aa92112b9bb4ec941f11e3e6b61489a97"
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.1.2"
+  file:
+    dependency: transitive
+    description:
+      name: file
+      sha256: a3b4f84adafef897088c160faf7dfffb7696046cb13ae90b508c2cbc95d3b8d4
+      url: "https://pub.dev"
+    source: hosted
+    version: "7.0.1"
+  fixnum:
+    dependency: transitive
+    description:
+      name: fixnum
+      sha256: b6dc7065e46c974bc7c5f143080a6764ec7a4be6da1285ececdc37be96de53be
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.1.1"
   flutter:
     dependency: "direct main"
     description: flutter
@@ -5400,6 +6828,158 @@ packages:
     description: flutter
     source: sdk
     version: "0.0.0"
+  functions_client:
+    dependency: transitive
+    description:
+      name: functions_client
+      sha256: c1f35999ca87c3e88be50543bcc8004a1c1f1838a357f2051d4a641ecea1ecdb
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.7.2"
+  geoclue:
+    dependency: transitive
+    description:
+      name: geoclue
+      sha256: c2a998c77474fc57aa00c6baa2928e58f4b267649057a1c76738656e9dbd2a7f
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.1.1"
+  geolocator:
+    dependency: "direct main"
+    description:
+      name: geolocator
+      sha256: "21a6edcc4f265686b0a2662c0bd0e111b3351a8c83c8bcc7f9f86978ec4c7223"
+      url: "https://pub.dev"
+    source: hosted
+    version: "14.2.0"
+  geolocator_android:
+    dependency: transitive
+    description:
+      name: geolocator_android
+      sha256: "3480fe3fb5511872b9522da4a5296869d14e3d84a9bd970058f5c05439a326c8"
+      url: "https://pub.dev"
+    source: hosted
+    version: "5.3.0"
+  geolocator_apple:
+    dependency: transitive
+    description:
+      name: geolocator_apple
+      sha256: "747c46f878b502c1d794f3766d3ad66483699bd45acc1fff2fc5bcc90fad7868"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.5.0"
+  geolocator_linux:
+    dependency: transitive
+    description:
+      name: geolocator_linux
+      sha256: "6144ad9e11e45ab64312ef647e9c1c4b44ea3a606cde31b3c3a17e5f49247e34"
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.3.0"
+  geolocator_platform_interface:
+    dependency: transitive
+    description:
+      name: geolocator_platform_interface
+      sha256: e17486767614611b270fa9939186f112ea427a36ab5e9f7a785063aae38b4d56
+      url: "https://pub.dev"
+    source: hosted
+    version: "4.5.0"
+  geolocator_web:
+    dependency: transitive
+    description:
+      name: geolocator_web
+      sha256: ee19d26b647c244a0b3c8b8c06a152a7f348146578f88f68ec9621bcd8bb2f3a
+      url: "https://pub.dev"
+    source: hosted
+    version: "4.2.0"
+  geolocator_windows:
+    dependency: transitive
+    description:
+      name: geolocator_windows
+      sha256: ab62a5c33644e608e5efebcee1bcd074e05cdfdf016e4cdf96e3f56298356198
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.3.0"
+  glob:
+    dependency: transitive
+    description:
+      name: glob
+      sha256: "218aeb56050c714f62a3182775320dfa04602b55074873e24e31bbd39bda96fb"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.2.0"
+  gotrue:
+    dependency: transitive
+    description:
+      name: gotrue
+      sha256: cca816226824160e40d149816fd89740cc64dda1eaa3d9161e334330b18bba89
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.27.3"
+  graphs:
+    dependency: transitive
+    description:
+      name: graphs
+      sha256: "741bbf84165310a68ff28fe9e727332eef1407342fca52759cb21ad8177bb8d0"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.3.2"
+  gsettings:
+    dependency: transitive
+    description:
+      name: gsettings
+      sha256: "1b0ce661f5436d2db1e51f3c4295a49849f03d304003a7ba177d01e3a858249c"
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.2.8"
+  hooks:
+    dependency: transitive
+    description:
+      name: hooks
+      sha256: eaac480a35ec0814146c2c48d96aaa829e0e44a7662c88ae84c9edf4bc35651f
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.2.0"
+  http:
+    dependency: transitive
+    description:
+      name: http
+      sha256: "79f17b885a65319586e991fd2a5adaf1cb5d42e2a5c284ed9eb214fb7fa0346c"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.7.0"
+  http_parser:
+    dependency: transitive
+    description:
+      name: http_parser
+      sha256: "4cd9cbf928bc9317e66a752acb5a2bc04b35a69d3297526d6e754eca29b672be"
+      url: "https://pub.dev"
+    source: hosted
+    version: "4.1.3"
+  jni:
+    dependency: transitive
+    description:
+      name: jni
+      sha256: "19764f78f6b9e0d40f6395b04649d1046eb57f5ccf05afce50cc63e5a82777b0"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.2.1"
+  jni_util:
+    dependency: transitive
+    description:
+      name: jni_util
+      sha256: "1ba86da04a5f2bf18fde2edb235587e70c5b0fc5bd4ba955f46b00942c3fc35f"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.0.0"
+  json_annotation:
+    dependency: transitive
+    description:
+      name: json_annotation
+      sha256: "2a743920d81b7910627f68ee2c9ac1fc0bfee32b9fc3403587d7c6791ca12f80"
+      url: "https://pub.dev"
+    source: hosted
+    version: "4.12.0"
   leak_tracker:
     dependency: transitive
     description:
@@ -5472,6 +7052,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.19.0"
+  mime:
+    dependency: transitive
+    description:
+      name: mime
+      sha256: bd47de35f07e27267e69c8c8b22edf9473bfee170a60d60fcc93730c5144b7f6
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.1.0"
   nested:
     dependency: transitive
     description:
@@ -5480,6 +7068,46 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.0.0"
+  objective_c:
+    dependency: transitive
+    description:
+      name: objective_c
+      sha256: c965d264fd4b0b4dd402dce9d049b70656bf98d3ca108b9bc55d2544ceadbe5e
+      url: "https://pub.dev"
+    source: hosted
+    version: "9.6.4"
+  package_config:
+    dependency: transitive
+    description:
+      name: package_config
+      sha256: ffcf4cf3d6c0b74ac43708d9f56625506e8a68aa935abe9d267a7330f320eb5d
+      url: "https://pub.dev"
+    source: hosted
+    version: "3.0.0"
+  package_info_plus:
+    dependency: transitive
+    description:
+      name: package_info_plus
+      sha256: "73ef2cd5c11a7548f9b7f6fc2a4f6113de2e64aa2a70de63feede95548822908"
+      url: "https://pub.dev"
+    source: hosted
+    version: "10.2.2"
+  package_info_plus_platform_interface:
+    dependency: transitive
+    description:
+      name: package_info_plus_platform_interface
+      sha256: db762cb2f4f25ee60fb6359773861b0f199e00b90d237bd85a76a1e806b46ef4
+      url: "https://pub.dev"
+    source: hosted
+    version: "4.1.0"
+  passkeys_platform_interface:
+    dependency: transitive
+    description:
+      name: passkeys_platform_interface
+      sha256: "1a4a39920a737dfacfb7d4bb8f03bb0d95e9fdb6c3ff2010cfeb7fc5d087eeb1"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.11.0"
   path:
     dependency: transitive
     description:
@@ -5488,6 +7116,30 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.9.1"
+  path_provider_linux:
+    dependency: transitive
+    description:
+      name: path_provider_linux
+      sha256: "58c2005f147315b11e9b4a7bc889cd5203e250cba8e3f012dae259b4972b5c16"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.2.2"
+  path_provider_platform_interface:
+    dependency: transitive
+    description:
+      name: path_provider_platform_interface
+      sha256: "484838772624c3a4b94f1e44a3e19897fee738f2d5c4ce448443b0417f7c9dda"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.1.3"
+  path_provider_windows:
+    dependency: transitive
+    description:
+      name: path_provider_windows
+      sha256: bd6f00dbd873bfb70d0761682da2b3a2c2fccc2b9e84c495821639601d81afe7
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.3.0"
   permission_handler:
     dependency: "direct main"
     description:
@@ -5536,6 +7188,30 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.2.8"
+  petitparser:
+    dependency: transitive
+    description:
+      name: petitparser
+      sha256: e26319313eacfffd9bd6050936e8f737348774320a1413df686c5568abfa14f8
+      url: "https://pub.dev"
+    source: hosted
+    version: "7.3.0"
+  pigeon:
+    dependency: "direct dev"
+    description:
+      name: pigeon
+      sha256: "5c2ac8dd19571590eaf4c178bf4a093b5646dc376d2d2619943ce2aa0aa860d0"
+      url: "https://pub.dev"
+    source: hosted
+    version: "30.0.4"
+  platform:
+    dependency: transitive
+    description:
+      name: platform
+      sha256: a36d119c13416516a7b5913fbe8af8531e11633d784c550b2125f76c758524ec
+      url: "https://pub.dev"
+    source: hosted
+    version: "3.2.0"
   plugin_platform_interface:
     dependency: transitive
     description:
@@ -5544,6 +7220,22 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.8"
+  pointycastle:
+    dependency: transitive
+    description:
+      name: pointycastle
+      sha256: "92aa3841d083cc4b0f4709b5c74fd6409a3e6ba833ffc7dc6a8fee096366acf5"
+      url: "https://pub.dev"
+    source: hosted
+    version: "4.0.0"
+  postgrest:
+    dependency: transitive
+    description:
+      name: postgrest
+      sha256: f1266a1222edcd4f63951e979c788bd5d5598c8f31a9d1ee9c27a101e8e799bd
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.9.2"
   provider:
     dependency: transitive
     description:
@@ -5552,6 +7244,30 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "6.1.5+1"
+  pub_semver:
+    dependency: transitive
+    description:
+      name: pub_semver
+      sha256: "261236774e8b1d69cfc6b9eabbc96c40f25e7a2d6b171f3385d4f65d5734fb24"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.2.1"
+  realtime_client:
+    dependency: transitive
+    description:
+      name: realtime_client
+      sha256: "2ef680d83ba2c0f76019d16194ca7067fa2458b2d4091b52323a9ca4a964fd40"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.13.2"
+  record_use:
+    dependency: transitive
+    description:
+      name: record_use
+      sha256: "1cb8564af8d43b464294411db9217f5ec04891c6f22ee2c32d73ae05e88a6bd2"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.1.1"
   sensors_plus:
     dependency: "direct main"
     description:
@@ -5568,6 +7284,62 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.0.2"
+  shared_preferences:
+    dependency: transitive
+    description:
+      name: shared_preferences
+      sha256: "1e85e0dccf5b4a016077fea7dfbb4a7cb39c759ac1596fcf60c06deadb7da91f"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.5.6"
+  shared_preferences_android:
+    dependency: transitive
+    description:
+      name: shared_preferences_android
+      sha256: "137dedccacb394b8f470d6c9b435ffc3d33faaa6ce2949c4f54a61007d64396d"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.5.5"
+  shared_preferences_foundation:
+    dependency: transitive
+    description:
+      name: shared_preferences_foundation
+      sha256: "89435cb71ecb1ad1bf29ef73a381f871a06f433d4182b7e2ba7243b02b2c544b"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.6.2"
+  shared_preferences_linux:
+    dependency: transitive
+    description:
+      name: shared_preferences_linux
+      sha256: "580abfd40f415611503cae30adf626e6656dfb2f0cee8f465ece7b6defb40f2f"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.4.1"
+  shared_preferences_platform_interface:
+    dependency: transitive
+    description:
+      name: shared_preferences_platform_interface
+      sha256: "649dc798a33931919ea356c4305c2d1f81619ea6e92244070b520187b5140ef9"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.4.2"
+  shared_preferences_web:
+    dependency: transitive
+    description:
+      name: shared_preferences_web
+      sha256: c49bd060261c9a3f0ff445892695d6212ff603ef3115edbb448509d407600019
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.4.3"
+  shared_preferences_windows:
+    dependency: transitive
+    description:
+      name: shared_preferences_windows
+      sha256: "94ef0f72b2d71bc3e700e025db3710911bd51a71cefb65cc609dd0d9a982e3c1"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.4.1"
   sky_engine:
     dependency: transitive
     description: flutter
@@ -5589,6 +7361,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.12.2"
+  storage_client:
+    dependency: transitive
+    description:
+      name: storage_client
+      sha256: b951281b8e2b293460f0e6cc4e866f2546681390f0e37d24fbbd7b4a0deb27a3
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.8.1"
   stream_channel:
     dependency: transitive
     description:
@@ -5605,6 +7385,30 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.4.1"
+  supabase:
+    dependency: transitive
+    description:
+      name: supabase
+      sha256: c8ecf972d446f45aaf9431920d8d55e6b404d40a6b0a94549665585ac0cf6fd6
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.16.6"
+  supabase_common:
+    dependency: transitive
+    description:
+      name: supabase_common
+      sha256: a7961a44953cf8d9da049381fc3377516348255042fbb12b9d4f8540816f2fe9
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.1.2"
+  supabase_flutter:
+    dependency: "direct main"
+    description:
+      name: supabase_flutter
+      sha256: "32a677e518840e9add0ddf6b44425809ff69bbb73c310187dfe56c5764afe8a9"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.18.5"
   term_glyph:
     dependency: transitive
     description:
@@ -5621,6 +7425,86 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.7.14"
+  typed_data:
+    dependency: transitive
+    description:
+      name: typed_data
+      sha256: f9049c039ebfeb4cf7a7104a675823cd72dba8297f264b6637062516699fa006
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.4.0"
+  url_launcher:
+    dependency: transitive
+    description:
+      name: url_launcher
+      sha256: e8cc955c97e06df9879140a1fe301f3d493f01b7c62dec7f46834be31d7e9fda
+      url: "https://pub.dev"
+    source: hosted
+    version: "6.3.3"
+  url_launcher_android:
+    dependency: transitive
+    description:
+      name: url_launcher_android
+      sha256: b8073b1e5173d63afe1a18985a75896d72f759d3bc1817eb1ae8d26e8527cceb
+      url: "https://pub.dev"
+    source: hosted
+    version: "6.3.35"
+  url_launcher_ios:
+    dependency: transitive
+    description:
+      name: url_launcher_ios
+      sha256: "8faa1aab294f1ab4040b43660c887b0418d5fa4f0cffef76a484e6aa1092eb4a"
+      url: "https://pub.dev"
+    source: hosted
+    version: "6.4.2"
+  url_launcher_linux:
+    dependency: transitive
+    description:
+      name: url_launcher_linux
+      sha256: "10f86fef4c2c43563fa6c211ff9cf757adf4d3ab762c56bd430664a947d70cd0"
+      url: "https://pub.dev"
+    source: hosted
+    version: "3.2.3"
+  url_launcher_macos:
+    dependency: transitive
+    description:
+      name: url_launcher_macos
+      sha256: "5e835a3b869c2d70325349c81c5a45c28e20791265b67b2669da6b08c5cd5201"
+      url: "https://pub.dev"
+    source: hosted
+    version: "3.2.6"
+  url_launcher_platform_interface:
+    dependency: transitive
+    description:
+      name: url_launcher_platform_interface
+      sha256: "552f8a1e663569be95a8190206a38187b531910283c3e982193e4f2733f01029"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.3.2"
+  url_launcher_web:
+    dependency: transitive
+    description:
+      name: url_launcher_web
+      sha256: "85c81589622fbc87c1c683aaea164d3604a7777495a79d91e39ffcdec39ddb34"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.4.3"
+  url_launcher_windows:
+    dependency: transitive
+    description:
+      name: url_launcher_windows
+      sha256: "6c8c27735f7fe778dce3d6e534d3b480ca58ad82432514c9d8c43bf94290e665"
+      url: "https://pub.dev"
+    source: hosted
+    version: "3.1.7"
+  uuid:
+    dependency: transitive
+    description:
+      name: uuid
+      sha256: "83dbef912bd344d484f1fabbde8e38e83c81b1a78d77f15d22017325e12ba013"
+      url: "https://pub.dev"
+    source: hosted
+    version: "4.7.0"
   vector_math:
     dependency: transitive
     description:
@@ -5637,6 +7521,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "15.4.0"
+  watcher:
+    dependency: transitive
+    description:
+      name: watcher
+      sha256: "1398c9f081a753f9226febe8900fce8f7d0a67163334e1c94a2438339d79d635"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.2.1"
   web:
     dependency: transitive
     description:
@@ -5645,6 +7537,46 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.1.2"
+  web_socket:
+    dependency: transitive
+    description:
+      name: web_socket
+      sha256: "34d64019aa8e36bf9842ac014bb5d2f5586ca73df5e4d9bf5c936975cae6982c"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.0.1"
+  web_socket_channel:
+    dependency: transitive
+    description:
+      name: web_socket_channel
+      sha256: d645757fb0f4773d602444000a8131ff5d48c9e47adfe9772652dd1a4f2d45c8
+      url: "https://pub.dev"
+    source: hosted
+    version: "3.0.3"
+  win32:
+    dependency: transitive
+    description:
+      name: win32
+      sha256: a0b93865d5644f11cf6a8c3f6db909f1ec168958b5805f6cc684adea957cd63d
+      url: "https://pub.dev"
+    source: hosted
+    version: "6.4.0"
+  xdg_directories:
+    dependency: transitive
+    description:
+      name: xdg_directories
+      sha256: "7a3f37b05d989967cdddcbb571f1ea834867ae2faa29725fd085180e0883aa15"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.1.0"
+  xml:
+    dependency: transitive
+    description:
+      name: xml
+      sha256: e50aca797a31e0cc84de6fad87088c28adc6ea9f0cc41528c4218024e2253f59
+      url: "https://pub.dev"
+    source: hosted
+    version: "7.2.0"
   yaml:
     dependency: transitive
     description:
@@ -5653,9 +7585,17 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.1.4"
+  yet_another_json_isolate:
+    dependency: transitive
+    description:
+      name: yet_another_json_isolate
+      sha256: f0d2984665cebe98832b0a1de9ad54835f1eff12907981e944a85bde18a94d6c
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.1.2"
 sdks:
-  dart: ">=3.13.0 <4.0.0"
-  flutter: ">=3.44.0"
+  dart: ">=3.14.0 <4.0.0"
+  flutter: ">=3.47.0"
 
 
 ================================================
@@ -5688,11 +7628,14 @@ dependencies:
   # Paquetes para el RETO (Sensores y Voz)
   sensors_plus: 6.1.2
   flutter_tts: 4.2.5
+  geolocator: ^14.2.0
+  supabase_flutter: ^2.18.5
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^5.0.0
+  pigeon: ^30.0.4
 
 flutter:
   uses-material-design: true
@@ -5703,6 +7646,19 @@ ARCHIVO: README.md
 ================================================
 
 # fitness_tracker
+
+## Configuración de Supabase
+
+Para que el historial pueda crear usuarios anónimos y guardar registros:
+
+1. Abre el proyecto en Supabase.
+2. Ve a **Authentication > Providers**.
+3. Habilita **Anonymous sign-in**.
+4. Ejecuta la app con:
+
+```powershell
+flutter run --dart-define-from-file=env/supabase.json
+```
 
 A new Flutter project.
 
@@ -5738,7 +7694,7 @@ void main() {
   group('FallDetector', () {
     final start = DateTime.utc(2026);
 
-    test('requires free fall followed by impact', () {
+    test('requires an impact above normal gravity after free fall', () {
       final detector = FallDetector();
 
       expect(detector.analyze(23, start), isFalse);
@@ -5752,56 +7708,107 @@ void main() {
         isFalse,
       );
       expect(
-        detector.analyze(23, start.add(const Duration(milliseconds: 200))),
+        detector.analyze(12.5, start.add(const Duration(milliseconds: 200))),
         isTrue,
       );
     });
 
-    test('detects a shorter free-fall phase and lower impact', () {
+    test('ignores a hand-like motion and detects moderate falls repeatedly',
+        () {
       final detector = FallDetector();
       final start = DateTime.utc(2026);
 
       expect(detector.analyze(9.8, start), isFalse);
-      expect(detector.analyze(2.5, start.add(const Duration(milliseconds: 10))),
+      expect(detector.analyze(3.2, start.add(const Duration(milliseconds: 10))),
           isFalse);
       expect(
-          detector.analyze(2.5, start.add(const Duration(milliseconds: 100))),
+          detector.analyze(3.2, start.add(const Duration(milliseconds: 130))),
           isFalse);
       expect(
-          detector.analyze(10.5, start.add(const Duration(milliseconds: 120))),
+          detector.analyze(9.8, start.add(const Duration(milliseconds: 150))),
+          isFalse);
+      expect(
+          detector.analyze(12.2, start.add(const Duration(milliseconds: 600))),
+          isFalse);
+
+      expect(detector.analyze(3.2, start.add(const Duration(seconds: 6))),
+          isFalse);
+      expect(
+          detector.analyze(3.2, start.add(const Duration(milliseconds: 6120))),
+          isFalse);
+      expect(
+          detector.analyze(12.2, start.add(const Duration(milliseconds: 6140))),
           isTrue);
     });
   });
 
   group('MotionAnalyzer', () {
-    test('distinguishes walking and running cadence', () {
-      expect(_activityAtCadence(const Duration(milliseconds: 600)),
-          MovementActivity.walking);
-      expect(_activityAtCadence(const Duration(milliseconds: 360)),
-          MovementActivity.running);
+    test('detects soft, normal, and brisk walking without calling it running',
+        () {
+      expect(
+        _activityAtIntervals(
+          [1200, 1200],
+          pulseAmplitude: 2.0,
+          pulseDuration: const Duration(milliseconds: 120),
+        ),
+        MovementActivity.walking,
+      );
+      expect(
+        _activityAtIntervals(
+          [800, 800],
+          pulseAmplitude: 2.0,
+          pulseDuration: const Duration(milliseconds: 120),
+        ),
+        MovementActivity.walking,
+      );
+      expect(_activityAtIntervals([440, 440]), MovementActivity.walking);
+      expect(_activityAtIntervals([360]), MovementActivity.running);
+      expect(_activityAtIntervals([510]), MovementActivity.still);
+      expect(_activityAtIntervals([510, 510]), MovementActivity.walking);
+      expect(
+        _activityAtIntervals([510, 510], pulseAmplitude: 8),
+        MovementActivity.running,
+      );
+      expect(
+        _activityAtIntervals(
+          [300, 520],
+          pulseDuration: const Duration(milliseconds: 120),
+        ),
+        MovementActivity.walking,
+      );
     });
 
     test('does not classify isolated movements as activity', () {
       final analyzer = MotionAnalyzer();
       final start = DateTime.utc(2026);
-      late MovementActivity activity;
+      late MotionFrame frame;
 
       for (var index = 0; index <= 35; index++) {
         final time = start.add(Duration(milliseconds: index * 20));
         final isImpulse = index == 5 || index == 35;
-        activity = analyzer
-            .analyze(
-              MotionSample(
-                x: isImpulse ? 2 : 0,
-                y: 0,
-                z: 9.8,
-                time: time,
-              ),
-            )
-            .activity;
+        frame = analyzer.analyze(
+          MotionSample(
+            x: isImpulse ? 2 : 0,
+            y: 0,
+            z: 9.8,
+            time: time,
+          ),
+        );
       }
 
-      expect(activity, MovementActivity.still);
+      expect(frame.activity, MovementActivity.still);
+      expect(frame.totalSteps, 0);
+    });
+
+    test('does not count short phone-motion bursts as steps', () {
+      expect(_frameAtIntervals([350, 350]).totalSteps, 0);
+      expect(_frameAtIntervals([350, 900, 350]).totalSteps, 0);
+    });
+
+    test('counts a sustained, regular sequence and then each following step',
+        () {
+      expect(_frameAtIntervals([400, 400, 400]).totalSteps, 4);
+      expect(_frameAtIntervals([400, 400, 400, 400]).totalSteps, 5);
     });
   });
 
@@ -5816,14 +7823,14 @@ void main() {
       expect(
         debouncer.offer(
           MovementActivity.walking,
-          start.add(const Duration(milliseconds: 999)),
+          start.add(const Duration(milliseconds: 1299)),
         ),
         isNull,
       );
       expect(
         debouncer.offer(
           MovementActivity.walking,
-          start.add(const Duration(seconds: 1)),
+          start.add(const Duration(milliseconds: 1300)),
         ),
         MovementActivity.walking,
       );
@@ -5835,31 +7842,135 @@ void main() {
         isNull,
       );
     });
+
+    test('confirms activity and still states after the stability hold', () {
+      final debouncer = StableValueDebouncer<MovementActivity>(
+        hold: DetectionConfig.defaults.debounceHold,
+      );
+      final start = DateTime.utc(2026);
+
+      expect(debouncer.offer(MovementActivity.walking, start), isNull);
+      expect(
+        debouncer.offer(
+          MovementActivity.walking,
+          start.add(const Duration(milliseconds: 1300)),
+        ),
+        MovementActivity.walking,
+      );
+      expect(
+        debouncer.offer(
+          MovementActivity.running,
+          start.add(const Duration(milliseconds: 1400)),
+        ),
+        isNull,
+      );
+      expect(
+        debouncer.offer(
+          MovementActivity.running,
+          start.add(const Duration(milliseconds: 2700)),
+        ),
+        MovementActivity.running,
+      );
+      expect(
+        debouncer.offer(
+          MovementActivity.still,
+          start.add(const Duration(milliseconds: 2710)),
+        ),
+        isNull,
+      );
+      expect(
+        debouncer.offer(
+          MovementActivity.still,
+          start.add(const Duration(milliseconds: 4010)),
+        ),
+        MovementActivity.still,
+      );
+    });
+
+    test('confirms running immediately but keeps other transitions debounced',
+        () {
+      final debouncer = StableValueDebouncer<MovementActivity>(
+        hold: DetectionConfig.defaults.debounceHold,
+      );
+      final start = DateTime.utc(2026);
+
+      expect(
+        debouncer.offer(
+          MovementActivity.running,
+          start,
+          immediate: true,
+        ),
+        MovementActivity.running,
+      );
+      expect(
+        debouncer.offer(
+          MovementActivity.running,
+          start.add(const Duration(milliseconds: 100)),
+          immediate: true,
+        ),
+        isNull,
+      );
+      expect(
+        debouncer.offer(
+          MovementActivity.walking,
+          start.add(const Duration(milliseconds: 200)),
+        ),
+        isNull,
+      );
+      expect(
+        debouncer.offer(
+          MovementActivity.walking,
+          start.add(const Duration(milliseconds: 1500)),
+        ),
+        MovementActivity.walking,
+      );
+    });
   });
 }
 
-MovementActivity _activityAtCadence(Duration cadence) {
+MovementActivity _activityAtIntervals(
+  List<int> intervals, {
+  double pulseAmplitude = 2,
+  Duration pulseDuration = const Duration(milliseconds: 20),
+}) =>
+    _frameAtIntervals(
+      intervals,
+      pulseAmplitude: pulseAmplitude,
+      pulseDuration: pulseDuration,
+    ).activity;
+
+MotionFrame _frameAtIntervals(
+  List<int> intervals, {
+  double pulseAmplitude = 2,
+  Duration pulseDuration = const Duration(milliseconds: 20),
+}) {
   final analyzer = MotionAnalyzer();
   final start = DateTime.utc(2026);
-  final intervalMs = cadence.inMilliseconds;
-  final sampleCount = (intervalMs * 3 / 20).ceil();
-  late MovementActivity activity;
+  final stepTimes = <int>[100];
+  for (final interval in intervals) {
+    stepTimes.add(stepTimes.last + interval);
+  }
+  final sampleCount = ((stepTimes.last + 100) / 20).ceil();
+  late MotionFrame frame;
 
   for (var index = 0; index <= sampleCount; index++) {
     final time = start.add(Duration(milliseconds: index * 20));
-    final isImpulse = index >= 5 && (index - 5) * 20 % intervalMs == 0;
-    activity = analyzer
-        .analyze(
-          MotionSample(
-            x: isImpulse ? 2 : 0,
-            y: 0,
-            z: 9.8,
-            time: time,
-          ),
-        )
-        .activity;
+    final sampleMs = index * 20;
+    final isImpulse = stepTimes.any(
+      (stepTime) =>
+          sampleMs >= stepTime &&
+          sampleMs < stepTime + pulseDuration.inMilliseconds,
+    );
+    frame = analyzer.analyze(
+      MotionSample(
+        x: isImpulse ? pulseAmplitude : 0,
+        y: 0,
+        z: 9.8,
+        time: time,
+      ),
+    );
   }
-  return activity;
+  return frame;
 }
 
 

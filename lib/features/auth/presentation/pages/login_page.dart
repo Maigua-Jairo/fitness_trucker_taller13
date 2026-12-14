@@ -9,7 +9,13 @@ class LoginPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    const background = Color(0xFF0D0D0D);
+    const surface = Color(0xFF1A1A1A);
+    const lime = Color(0xFFBFF205);
+    const red = Color(0xFFF23005);
+
     return Scaffold(
+      backgroundColor: background,
       body: BlocListener<AuthBloc, AuthState>(
         listener: (context, state) {
           if (state is AuthSuccess) {
@@ -17,60 +23,87 @@ class LoginPage extends StatelessWidget {
           } else if (state is AuthFailure) {
             ScaffoldMessenger.of(context).showSnackBar(
               SnackBar(
-                content: Text(state.message),
-                backgroundColor: Colors.red,
+                content: Text(
+                  state.message,
+                  style: const TextStyle(color: Colors.white),
+                ),
+                backgroundColor: red,
               ),
             );
           }
         },
         child: BlocBuilder<AuthBloc, AuthState>(
           builder: (context, state) {
-            return Container(
-              decoration: const BoxDecoration(
-                gradient: LinearGradient(
-                  begin: Alignment.topLeft,
-                  end: Alignment.bottomRight,
-                  colors: [Color(0xFF6366F1), Color(0xFF8B5CF6)],
-                ),
-              ),
-              child: SafeArea(
-                child: Center(
+            return SafeArea(
+              child: Center(
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 24),
                   child: Column(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
-                      const Icon(
-                        Icons.fitness_center,
-                        size: 100,
-                        color: Colors.white,
+                      Container(
+                        width: 140,
+                        height: 140,
+                        decoration: BoxDecoration(
+                          color: surface,
+                          shape: BoxShape.circle,
+                          border: Border.all(color: lime, width: 3),
+                        ),
+                        child: const Icon(
+                          Icons.fitness_center,
+                          size: 64,
+                          color: lime,
+                        ),
                       ),
-                      const SizedBox(height: 24),
+                      const SizedBox(height: 28),
                       const Text(
                         'Fitness Tracker',
                         style: TextStyle(
                           fontSize: 32,
                           fontWeight: FontWeight.bold,
                           color: Colors.white,
+                          letterSpacing: 0.5,
+                        ),
+                      ),
+                      const SizedBox(height: 8),
+                      const Text(
+                        'Monitoreo de actividad física',
+                        style: TextStyle(
+                          fontSize: 15,
+                          color: Colors.white60,
                         ),
                       ),
                       const SizedBox(height: 48),
                       if (state is AuthLoading)
-                        const CircularProgressIndicator(color: Colors.white)
+                        const CircularProgressIndicator(color: lime)
                       else
-                        ElevatedButton.icon(
-                          onPressed: () {
-                            context
-                                .read<AuthBloc>()
-                                .add(AuthenticateRequested());
-                          },
-                          icon: const Icon(Icons.fingerprint),
-                          label: const Text('Autenticar con Huella'),
-                          style: ElevatedButton.styleFrom(
-                            padding: const EdgeInsets.symmetric(
-                              horizontal: 32,
-                              vertical: 16,
+                        SizedBox(
+                          width: double.infinity,
+                          child: ElevatedButton.icon(
+                            onPressed: () {
+                              context
+                                  .read<AuthBloc>()
+                                  .add(AuthenticateRequested());
+                            },
+                            icon: const Icon(Icons.fingerprint, size: 26),
+                            label: const Text(
+                              'Autenticar con Huella',
+                              style: TextStyle(
+                                fontSize: 16,
+                                fontWeight: FontWeight.bold,
+                              ),
                             ),
-                            backgroundColor: Colors.white,
-                            foregroundColor: const Color(0xFF6366F1),
+                            style: ElevatedButton.styleFrom(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 32,
+                                vertical: 18,
+                              ),
+                              backgroundColor: lime,
+                              foregroundColor: background,
+                              shape: RoundedRectangleBorder(
+                                borderRadius: BorderRadius.circular(16),
+                              ),
+                            ),
                           ),
                         ),
                     ],

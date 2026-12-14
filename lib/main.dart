@@ -15,6 +15,8 @@ import 'features/auth/presentation/pages/login_page.dart';
 import 'features/activity_monitor/data/sensors/accelerometer_source.dart';
 import 'features/steps/presentation/cubit/step_counter_cubit.dart';
 import 'features/steps/presentation/widgets/step_counter_widget.dart';
+import 'features/tracking/data/datasources/gps_datasource.dart';
+import 'features/tracking/presentation/cubit/route_tracking_cubit.dart';
 import 'features/tracking/presentation/widgets/route_map_widget.dart';
 
 // Reto: detector de actividad con voz
@@ -58,12 +60,50 @@ class FitnessApp extends StatelessWidget {
     final biometricDataSource = BiometricDataSourceImpl();
     final authenticateUser = AuthenticateUser(biometricDataSource);
 
+    const background = Color(0xFF0D0D0D);
+    const surface = Color(0xFF1A1A1A);
+    const lime = Color(0xFFBFF205);
+    const orange = Color(0xFFF28705);
+    const red = Color(0xFFF23005);
+
     return MaterialApp(
       title: 'Fitness Tracker',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF6366F1)),
+        brightness: Brightness.dark,
         useMaterial3: true,
+        scaffoldBackgroundColor: background,
+        colorScheme: const ColorScheme.dark(
+          primary: lime,
+          onPrimary: background,
+          secondary: orange,
+          onSecondary: background,
+          surface: surface,
+          onSurface: Colors.white,
+          error: red,
+          onError: Colors.white,
+        ),
+        appBarTheme: const AppBarTheme(
+          backgroundColor: background,
+          foregroundColor: Colors.white,
+          elevation: 0,
+          centerTitle: true,
+        ),
+        cardTheme: CardThemeData(
+          color: surface,
+          elevation: 0,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(16),
+            side: const BorderSide(color: Color(0xFF2A2A2A)),
+          ),
+        ),
+        dialogTheme: DialogThemeData(
+          backgroundColor: surface,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(20),
+            side: const BorderSide(color: Color(0xFF2A2A2A)),
+          ),
+        ),
       ),
       home: BlocProvider(
         create: (_) => AuthBloc(authenticateUser),
@@ -98,83 +138,145 @@ class _AuthWrapperState extends State<AuthWrapper> {
   }
 }
 
-class HomePage extends StatelessWidget {
+class HomePage extends StatefulWidget {
   const HomePage({super.key});
 
   @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('Fitness Tracker'),
-        backgroundColor: const Color(0xFF6366F1),
-        foregroundColor: Colors.white,
-        elevation: 0,
-      ),
-      body: SingleChildScrollView(
-        padding: const EdgeInsets.all(16),
-        child: Column(
-          children: [
-            // El cubit del contador vive mientras esté HomePage
-            BlocProvider(
-              create: (_) => StepCounterCubit(source: AccelerometerSource()),
-              child: const StepCounterWidget(),
-            ),
-            const SizedBox(height: 16),
-            const RouteMapWidget(),
-            const SizedBox(height: 16),
-            ElevatedButton.icon(
-              onPressed: () => _openActivityMonitor(context),
-              icon: const Icon(Icons.record_voice_over),
-              label: const Text('Detector de actividad (reto)'),
-              style: ElevatedButton.styleFrom(
-                backgroundColor: const Color(0xFF6366F1),
-                foregroundColor: Colors.white,
-                padding:
-                    const EdgeInsets.symmetric(horizontal: 24, vertical: 16),
-              ),
-            ),
-            const SizedBox(height: 16),
-            ElevatedButton.icon(
-              onPressed: () => _openHistory(context),
-              icon: const Icon(Icons.history),
-              label: const Text('Historial de actividad'),
-              style: ElevatedButton.styleFrom(
-                backgroundColor: const Color(0xFF6366F1),
-                foregroundColor: Colors.white,
-                padding:
-                    const EdgeInsets.symmetric(horizontal: 24, vertical: 16),
-              ),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
+  State<HomePage> createState() => _HomePageState();
+}
 
-  /// Abre el reto con su propio Cubit. Al cerrar la pantalla,
-  /// el Cubit se cierra y detiene el sensor y la voz.
-  void _openActivityMonitor(BuildContext context) {
-    Navigator.of(context).push(
-      MaterialPageRoute<void>(
-        builder: (_) => BlocProvider(
+class _HomePageState extends State<HomePage> {
+  int _currentIndex = 0;
+
+  static const _titles = [
+    'Hoy',
+    'Detector con Voz',
+    'Ruta GPS',
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    const background = Color(0xFF0D0D0D);
+    const surface = Color(0xFF1A1A1A);
+    const lime = Color(0xFFBFF205);
+
+    return MultiBlocProvider(
+      providers: [
+        BlocProvider(
+          create: (_) => StepCounterCubit(source: AccelerometerSource()),
+        ),
+        BlocProvider(
+          create: (_) => RouteTrackingCubit(dataSource: GpsDataSourceImpl()),
+        ),
+        BlocProvider(
           create: (_) => ActivityMonitorCubit(
             source: AccelerometerSource(),
             voice: VoiceAnnouncer(),
           ),
-          child: const ActivityMonitorPage(),
         ),
+        BlocProvider(
+          create: (_) => HistoryCubit(
+            dataSource: ActivityRemoteDataSourceImpl(),
+          ),
+        ),
+      ],
+      child: Builder(
+        builder: (context) {
+          return Scaffold(
+            backgroundColor: background,
+            appBar: AppBar(
+              title: Column(
+                children: [
+                  Text(
+                    _titles[_currentIndex],
+                    style: const TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                  Text(
+                    _formattedToday(),
+                    style: const TextStyle(
+                      fontSize: 12,
+                      color: Colors.white54,
+                    ),
+                  ),
+                ],
+              ),
+              actions: [
+                IconButton(
+                  icon: const Icon(Icons.history, color: lime),
+                  tooltip: 'Historial de registros',
+                  onPressed: () => _openHistory(context),
+                ),
+              ],
+            ),
+            body: IndexedStack(
+              index: _currentIndex,
+              children: const [
+                StepCounterWidget(),
+                ActivityMonitorPage(),
+                SingleChildScrollView(
+                  padding: EdgeInsets.all(16),
+                  child: RouteMapWidget(),
+                ),
+              ],
+            ),
+            bottomNavigationBar: Container(
+              decoration: const BoxDecoration(
+                color: surface,
+                border: Border(
+                  top: BorderSide(color: Color(0xFF2A2A2A)),
+                ),
+              ),
+              child: NavigationBar(
+                backgroundColor: surface,
+                indicatorColor: lime.withValues(alpha: 0.16),
+                selectedIndex: _currentIndex,
+                onDestinationSelected: (index) {
+                  setState(() => _currentIndex = index);
+                },
+                labelBehavior: NavigationDestinationLabelBehavior.alwaysShow,
+                destinations: const [
+                  NavigationDestination(
+                    icon: Icon(Icons.directions_walk_outlined,
+                        color: Colors.white60),
+                    selectedIcon: Icon(Icons.directions_walk, color: lime),
+                    label: 'Pasos',
+                  ),
+                  NavigationDestination(
+                    icon: Icon(Icons.record_voice_over_outlined,
+                        color: Colors.white60),
+                    selectedIcon: Icon(Icons.record_voice_over, color: lime),
+                    label: 'Voz',
+                  ),
+                  NavigationDestination(
+                    icon: Icon(Icons.map_outlined, color: Colors.white60),
+                    selectedIcon: Icon(Icons.map, color: lime),
+                    label: 'Mapa',
+                  ),
+                ],
+              ),
+            ),
+          );
+        },
       ),
     );
   }
 
-  /// Abre el historial y carga los registros al entrar.
+  String _formattedToday() {
+    final now = DateTime.now();
+    const weekdays = ['Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb', 'Dom'];
+    final dayName = weekdays[now.weekday - 1];
+    return '$dayName ${now.day}/${now.month}';
+  }
+
   void _openHistory(BuildContext context) {
+    final historyCubit = context.read<HistoryCubit>()..load();
     Navigator.of(context).push(
       MaterialPageRoute<void>(
-        builder: (_) => BlocProvider(
-          create: (_) => HistoryCubit(
-            dataSource: ActivityRemoteDataSourceImpl(),
-          )..load(),
+        builder: (_) => BlocProvider.value(
+          value: historyCubit,
           child: const HistoryPage(),
         ),
       ),
