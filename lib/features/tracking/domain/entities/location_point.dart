@@ -1,7 +1,8 @@
 import 'package:equatable/equatable.dart';
 import 'dart:math' as math;
 
-/// Punto de ubicación GPS
+/// Punto de ubicación GPS.
+/// No depende de ningún plugin: la conversión está en el data source.
 class LocationPoint extends Equatable {
   final double latitude;
   final double longitude;
@@ -19,32 +20,18 @@ class LocationPoint extends Equatable {
     required this.timestamp,
   });
 
-  factory LocationPoint.fromMap(Map<dynamic, dynamic> map) {
-    return LocationPoint(
-      latitude: (map['latitude'] as num).toDouble(),
-      longitude: (map['longitude'] as num).toDouble(),
-      altitude: (map['altitude'] as num?)?.toDouble() ?? 0,
-      speed: (map['speed'] as num?)?.toDouble() ?? 0,
-      accuracy: (map['accuracy'] as num?)?.toDouble() ?? 0,
-      timestamp: DateTime.now(),
-    );
-  }
-
   /// Calcular distancia a otro punto (fórmula Haversine)
   double distanceTo(LocationPoint other) {
     const earthRadius = 6371000.0; // metros
-
     final lat1Rad = latitude * math.pi / 180;
     final lat2Rad = other.latitude * math.pi / 180;
     final deltaLat = (other.latitude - latitude) * math.pi / 180;
     final deltaLon = (other.longitude - longitude) * math.pi / 180;
 
     final a = math.sin(deltaLat / 2) * math.sin(deltaLat / 2) +
-              math.cos(lat1Rad) * math.cos(lat2Rad) *
-              math.sin(deltaLon / 2) * math.sin(deltaLon / 2);
-
+        math.cos(lat1Rad) * math.cos(lat2Rad) *
+            math.sin(deltaLon / 2) * math.sin(deltaLon / 2);
     final c = 2 * math.atan2(math.sqrt(a), math.sqrt(1 - a));
-
     return earthRadius * c;
   }
 
@@ -74,7 +61,6 @@ class Route {
 
   double get totalDistance {
     if (points.length < 2) return 0;
-
     double distance = 0;
     for (int i = 1; i < points.length; i++) {
       distance += points[i - 1].distanceTo(points[i]);

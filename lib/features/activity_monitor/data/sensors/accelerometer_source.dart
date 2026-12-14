@@ -6,7 +6,7 @@ import '../../domain/entities/motion_sample.dart';
 /// Envuelve sensors_plus y el permiso de actividad física.
 class AccelerometerSource {
   /// Solicita el permiso antes de tocar el sensor.
-  Future<bool> requestActivityPermission() async {
+  Future<bool> requestPermission() async {
     final status = await Permission.activityRecognition.request();
     return status.isGranted;
   }

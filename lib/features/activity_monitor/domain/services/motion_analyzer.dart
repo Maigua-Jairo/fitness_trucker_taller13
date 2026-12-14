@@ -1,12 +1,14 @@
 import 'dart:collection';
 import 'dart:math' as math;
 
+import 'package:flutter/foundation.dart';
+
 import '../config/detection_config.dart';
 import '../entities/motion_sample.dart';
 import '../entities/movement_activity.dart';
 
 /// Convierte muestras crudas en actividad y expone las métricas intermedias
-/// (RMS e intervalo entre pasos) para poder calibrar.
+/// (RMS, intervalo entre pasos y total de pasos) para poder calibrar.
 class MotionAnalyzer {
   MotionAnalyzer({this.config = DetectionConfig.defaults});
 
@@ -18,7 +20,13 @@ class MotionAnalyzer {
 
   final Queue<(DateTime, double)> _linearHistory = Queue();
   final Queue<DateTime> _stepTimes = Queue();
+  final Queue<DateTime> _stepCountCandidates = Queue();
   bool _aboveThreshold = false;
+  bool _stepCountSequenceConfirmed = false;
+  int _totalSteps = 0;
+
+  // Diagnóstico: pico de la aceleración lineal durante el cruce actual
+  double _currentPeak = 0;
 
   MotionFrame analyze(MotionSample s) {
     final raw = math.sqrt(s.x * s.x + s.y * s.y + s.z * s.z);
@@ -42,6 +50,7 @@ class MotionAnalyzer {
       activity: _classify(s.time, rms, averageInterval),
       rms: rms,
       averageInterval: averageInterval,
+      totalSteps: _totalSteps,
     );
   }
 
@@ -63,15 +72,96 @@ class MotionAnalyzer {
 
     if (!_aboveThreshold && linear >= threshold) {
       _aboveThreshold = true;
-      final lastStep = _stepTimes.isEmpty ? null : _stepTimes.last;
+      _currentPeak = linear;
+
+      var lastStep = _stepTimes.isEmpty ? null : _stepTimes.last;
+      if (lastStep != null && t.difference(lastStep) > config.stepTimeout) {
+        _stepTimes.clear();
+        lastStep = null;
+      }
+
       if (lastStep == null || t.difference(lastStep) >= config.stepRefractory) {
         _stepTimes.add(t);
-        if (_stepTimes.length > 4) _stepTimes.removeFirst();
+        _recordStepCountCandidate(t);
+        if (_stepTimes.length > config.minimumStepsForClassification) {
+          _stepTimes.removeFirst();
+        }
+        if (kDebugMode) {
+          final gap = lastStep == null
+              ? '-'
+              : '${t.difference(lastStep).inMilliseconds} ms';
+          debugPrint('[PASOS] candidato lineal=${linear.toStringAsFixed(2)} intervalo=$gap total=$_totalSteps');
+        }
+      } else {
+        if (kDebugMode) {
+          debugPrint('[PASOS] DESCARTADO por refractario  lineal=${linear.toStringAsFixed(2)}  desde último=${t.difference(lastStep).inMilliseconds} ms');
+        }
       }
-    } else if (_aboveThreshold &&
-        linear < threshold * config.stepHysteresisRatio) {
-      _aboveThreshold = false;
+    } else if (_aboveThreshold) {
+      if (linear > _currentPeak) _currentPeak = linear;
+      if (linear < threshold * config.stepHysteresisRatio) {
+        _aboveThreshold = false;
+        if (kDebugMode) {
+          debugPrint('[PASOS] fin del cruce, pico=${_currentPeak.toStringAsFixed(2)}');
+        }
+      }
     }
+  }
+
+  void _recordStepCountCandidate(DateTime time) {
+    final previous = _stepCountCandidates.isEmpty
+        ? null
+        : _stepCountCandidates.last;
+    if (previous != null && time.difference(previous) > config.stepTimeout) {
+      _stepCountCandidates.clear();
+      _stepCountSequenceConfirmed = false;
+    }
+
+    _stepCountCandidates.add(time);
+    while (_stepCountCandidates.length >
+        config.stepSequenceConfirmationCount) {
+      _stepCountCandidates.removeFirst();
+    }
+
+    if (!_hasConsistentStepSequence()) {
+      if (_stepCountSequenceConfirmed) {
+        _stepCountCandidates
+          ..clear()
+          ..add(time);
+        _stepCountSequenceConfirmed = false;
+      }
+      return;
+    }
+
+    if (_stepCountSequenceConfirmed) {
+      _totalSteps++;
+    } else {
+      _totalSteps += config.stepSequenceConfirmationCount;
+      _stepCountSequenceConfirmed = true;
+    }
+  }
+
+  bool _hasConsistentStepSequence() {
+    if (_stepCountCandidates.length < config.stepSequenceConfirmationCount) {
+      return false;
+    }
+
+    final times = _stepCountCandidates.toList();
+    final intervals = <double>[];
+    for (var i = 1; i < times.length; i++) {
+      final interval =
+          times[i].difference(times[i - 1]).inMicroseconds / 1e6;
+      if (interval > config.stepTimeout.inMilliseconds / 1000) return false;
+      intervals.add(interval);
+    }
+
+    final average =
+        intervals.reduce((total, interval) => total + interval) /
+        intervals.length;
+    return intervals.every(
+      (interval) =>
+          (interval - average).abs() <= config.stepIntervalToleranceSeconds,
+    );
   }
 
   void _trimHistory(DateTime now) {
@@ -106,12 +196,32 @@ class MotionAnalyzer {
     double? averageInterval,
   ) {
     if (rms < config.stillRms) return MovementActivity.still;
-    if (averageInterval == null) return MovementActivity.still;
+    if (_stepTimes.length < config.minimumStepsForRunning ||
+        averageInterval == null) {
+      return MovementActivity.still;
+    }
     if (now.difference(_stepTimes.last) > config.stepTimeout) {
       return MovementActivity.still;
     }
-    return averageInterval <= config.runningMaxIntervalSeconds
-        ? MovementActivity.running
-        : MovementActivity.walking;
+    if (_hasRunningCadence(rms)) return MovementActivity.running;
+    return _stepTimes.length >= config.minimumStepsForClassification
+        ? MovementActivity.walking
+        : MovementActivity.still;
+  }
+
+  bool _hasRunningCadence(double rms) {
+    final times = _stepTimes.toList();
+    final intervals = <double>[];
+    for (var i = 1; i < times.length; i++) {
+      final interval =
+          times[i].difference(times[i - 1]).inMicroseconds / 1e6;
+      if (interval > config.runningMaxIntervalSeconds) return false;
+      intervals.add(interval);
+    }
+
+    final fastCadence = intervals.every(
+      (interval) => interval <= config.fastRunningIntervalSeconds,
+    );
+    return fastCadence || rms >= config.runningMinRms;
   }
 }

@@ -81,7 +81,7 @@ class ActivityMonitorCubit extends Cubit<ActivityMonitorState> {
   Future<void> start() async {
     if (state.monitoring) return;
 
-    final granted = await _source.requestActivityPermission();
+    final granted = await _source.requestPermission();
     if (!granted) {
       emit(state.copyWith(permissionDenied: true));
       return;
@@ -109,7 +109,11 @@ class ActivityMonitorCubit extends Cubit<ActivityMonitorState> {
       emit(state.copyWith(fallEventId: state.fallEventId + 1));
     }
 
-    final confirmed = _debouncer.offer(frame.activity, t);
+    final confirmed = _debouncer.offer(
+      frame.activity,
+      t,
+      immediate: frame.activity == MovementActivity.running,
+    );
     if (confirmed != null) {
       _voice.speak(confirmed.announcement);
       emit(state.copyWith(activity: confirmed));
@@ -119,6 +123,7 @@ class ActivityMonitorCubit extends Cubit<ActivityMonitorState> {
       emit(state.copyWith(
         diagnostics: MotionDiagnostics(
           sampleRate: _sampleRate,
+          totalSteps: frame.totalSteps,
           rawMagnitude: frame.rawMagnitude,
           peakRaw: _peakRaw,
           rms: frame.rms,

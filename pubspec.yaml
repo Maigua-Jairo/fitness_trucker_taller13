@@ -23,11 +23,14 @@ dependencies:
   # Paquetes para el RETO (Sensores y Voz)
   sensors_plus: 6.1.2
   flutter_tts: 4.2.5
+  geolocator: ^14.2.0
+  supabase_flutter: ^2.18.5
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^5.0.0
+  pigeon: ^30.0.4
 
 flutter:
   uses-material-design: true

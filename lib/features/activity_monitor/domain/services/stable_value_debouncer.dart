@@ -12,11 +12,16 @@ class StableValueDebouncer<T> {
   DateTime? _candidateSince;
   T? _announced;
 
-  T? offer(T value, DateTime now) {
+  T? offer(T value, DateTime now, {bool immediate = false}) {
     if (value != _candidate) {
       _candidate = value;
       _candidateSince = now;
-      return null;
+    }
+
+    if (immediate) {
+      if (value == _announced) return null;
+      _announced = value;
+      return value;
     }
 
     final since = _candidateSince ?? now;

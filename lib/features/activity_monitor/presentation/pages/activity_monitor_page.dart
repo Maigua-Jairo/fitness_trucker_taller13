@@ -148,7 +148,9 @@ class _FallAlertDialogState extends State<FallAlertDialog> {
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text('Detectamos un impacto fuerte. Confirma que estás bien.'),
+          const Text(
+            'Detectamos señales de una posible caída. Confirma que estás bien.',
+          ),
           if (_showSecondaryMessage) ...[
             const SizedBox(height: 12),
             const Text(

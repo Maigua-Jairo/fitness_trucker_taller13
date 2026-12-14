@@ -1,18 +1,42 @@
 const fs = require('fs');
 const path = require('path');
 
-// Nombre del archivo final que contendrá todo tu código
+// Nombre del archivo final que contendrá todo el código
 const OUTPUT_FILE = 'contexto_proyecto.md';
 const ROOT_DIR = __dirname;
 
-// Carpetas que ignoramos porque son pesadas o no contienen código fuente útil
-const IGNORE_DIRS = ['node_modules', '.expo', '.vscode', '.opencode', '.git', 'assets', '__tests__', '.tamagui'];
+// Carpetas que ignoramos porque son pesadas, generadas o no contienen código fuente útil
+const IGNORE_DIRS = [
+    // Web / Node
+    'node_modules', '.expo', '.vscode', '.opencode', '.git', 'assets', '__tests__', '.tamagui',
+    // Flutter / Dart
+    'build', '.dart_tool', '.idea', '.fvm',
+    // Android / Gradle
+    '.gradle', '.kotlin', '.cxx',
+    // iOS / macOS
+    'Pods', 'DerivedData', 'ephemeral'
+];
 
 // Archivos específicos que no queremos incluir
-const IGNORE_FILES = ['package-lock.json', 'yarn.lock', OUTPUT_FILE, 'export_context.js'];
+const IGNORE_FILES = [
+    'package-lock.json', 'yarn.lock', 'pubspec.lock.bak',
+    OUTPUT_FILE, 'export_context.js', 'contexto.js'
+];
 
-// Extensiones permitidas
-const ALLOWED_EXTENSIONS = ['.js', '.jsx', '.ts', '.tsx', '.json', '.md'];
+// Archivos incluidos por nombre exacto (no tienen extensión reconocida)
+const ALLOWED_FILE_NAMES = ['pubspec.lock', 'analysis_options.yaml', 'local.properties'];
+
+// Extensiones permitidas (web + Flutter + Android nativo)
+const ALLOWED_EXTENSIONS = [
+    // Web / JS
+    '.js', '.jsx', '.ts', '.tsx', '.json', '.md',
+    // Flutter / Dart
+    '.dart', '.yaml', '.yml', '.arb',
+    // Android nativo
+    '.kt', '.kts', '.java', '.xml', '.gradle', '.properties', '.pro',
+    // iOS / macOS
+    '.swift', '.m', '.h', '.plist', '.xcconfig', '.pbxproj'
+];
 
 function buildContext(currentPath) {
     const items = fs.readdirSync(currentPath);
@@ -28,11 +52,12 @@ function buildContext(currentPath) {
         } else {
             const ext = path.extname(item);
             const isAllowedExtension = ALLOWED_EXTENSIONS.includes(ext);
+            const isAllowedName = ALLOWED_FILE_NAMES.includes(item);
 
             // Permitimos archivos de configuración que empiezan con punto (ej. .gitignore, eslint.config.js)
             const isConfigFile = item.startsWith('.') || item.includes('config');
 
-            if (!IGNORE_FILES.includes(item) && (isAllowedExtension || isConfigFile)) {
+            if (!IGNORE_FILES.includes(item) && (isAllowedExtension || isAllowedName || isConfigFile)) {
                 try {
                     const content = fs.readFileSync(itemPath, 'utf8');
                     const relativePath = path.relative(ROOT_DIR, itemPath);
@@ -51,7 +76,7 @@ function buildContext(currentPath) {
 }
 
 // 1. Inicializar/Limpiar el archivo de salida
-fs.writeFileSync(path.join(ROOT_DIR, OUTPUT_FILE), '# Contexto Completo del Proyecto CV-CREATOR-APP\n');
+fs.writeFileSync(path.join(ROOT_DIR, OUTPUT_FILE), '# Contexto Completo del Proyecto fitness_tracker\n');
 console.log('Recopilando codigo...');
 
 // 2. Ejecutar la lectura

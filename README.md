@@ -1,5 +1,18 @@
 # fitness_tracker
 
+## Configuración de Supabase
+
+Para que el historial pueda crear usuarios anónimos y guardar registros:
+
+1. Abre el proyecto en Supabase.
+2. Ve a **Authentication > Providers**.
+3. Habilita **Anonymous sign-in**.
+4. Ejecuta la app con:
+
+```powershell
+flutter run --dart-define-from-file=env/supabase.json
+```
+
 A new Flutter project.
 
 ## Getting Started

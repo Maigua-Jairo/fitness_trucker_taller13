@@ -1,148 +1,100 @@
-import 'dart:async';
 import 'package:flutter/material.dart';
-import '../../../auth/data/datasources/accelerometer_datasource.dart';
-import '../../../auth/domain/entities/step_data.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 
-/// Widget que muestra el contador de pasos
-/// - Usa StreamSubscription para escuchar el EventChannel
-/// - Actualiza UI cada vez que llegan nuevos datos
-class StepCounterWidget extends StatefulWidget {
+import '../../../auth/domain/entities/step_data.dart';
+import '../cubit/step_counter_cubit.dart';
+
+/// Widget que muestra el contador de pasos.
+class StepCounterWidget extends StatelessWidget {
   const StepCounterWidget({super.key});
 
   @override
-  State<StepCounterWidget> createState() => _StepCounterWidgetState();
-}
-
-class _StepCounterWidgetState extends State<StepCounterWidget> {
-  final AccelerometerDataSource _dataSource = AccelerometerDataSourceImpl();
-
-  StreamSubscription<StepData>? _subscription;
-  StepData? _currentData;
-  bool _isTracking = false;
-
-  @override
-  void dispose() {
-    _subscription?.cancel();
-    super.dispose();
-  }
-
-  void _toggleTracking() {
-    if (_isTracking) {
-      _stopTracking();
-    } else {
-      _startTracking();
-    }
-  }
-
-  Future<void> _startTracking() async {
-    // Solicitar permisos
-    final hasPermission = await _dataSource.requestPermissions();
-    if (!hasPermission) {
-      if (mounted) {
+  Widget build(BuildContext context) {
+    return BlocConsumer<StepCounterCubit, StepCounterState>(
+      listenWhen: (previous, current) =>
+          current.permissionDenied && !previous.permissionDenied,
+      listener: (context, state) {
         ScaffoldMessenger.of(context).showSnackBar(
           const SnackBar(
             content: Text('Permisos de sensores denegados'),
             backgroundColor: Colors.red,
           ),
         );
-      }
-      return;
-    }
-
-    await _dataSource.startCounting();
-
-    // SUSCRIBIRSE AL STREAM
-    _subscription = _dataSource.stepStream.listen(
-      (data) {
-        if (!mounted) return;
-        setState(() {
-          _currentData = data;
-        });
       },
-      onError: (error) {
-        debugPrint('Error en stream: $error');
-      },
-    );
+      builder: (context, state) {
+        final data = state.data;
+        final cubit = context.read<StepCounterCubit>();
 
-    if (!mounted) return;
-    setState(() {
-      _isTracking = true;
-    });
-  }
-
-  Future<void> _stopTracking() async {
-    await _dataSource.stopCounting();
-    await _subscription?.cancel();
-
-    if (!mounted) return;
-    setState(() {
-      _isTracking = false;
-    });
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    return Card(
-      elevation: 4,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
-      child: Padding(
-        padding: const EdgeInsets.all(20),
-        child: Column(
-          children: [
-            // Header
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        return Card(
+          elevation: 4,
+          shape:
+              RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+          child: Padding(
+            padding: const EdgeInsets.all(20),
+            child: Column(
               children: [
-                const Text(
-                  'Contador de Pasos',
-                  style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    const Text(
+                      'Contador de Pasos',
+                      style:
+                          TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+                    ),
+                    ElevatedButton.icon(
+                      onPressed: () async {
+                        if (state.tracking) {
+                          await cubit.stop();
+                        } else {
+                          await cubit.start();
+                        }
+                      },
+                      icon:
+                          Icon(state.tracking ? Icons.stop : Icons.play_arrow),
+                      label: Text(state.tracking ? 'Detener' : 'Iniciar'),
+                      style: ElevatedButton.styleFrom(
+                        backgroundColor:
+                            state.tracking ? Colors.red : Colors.green,
+                        foregroundColor: Colors.white,
+                      ),
+                    ),
+                  ],
                 ),
-                ElevatedButton.icon(
-                  onPressed: _toggleTracking,
-                  icon: Icon(_isTracking ? Icons.stop : Icons.play_arrow),
-                  label: Text(_isTracking ? 'Detener' : 'Iniciar'),
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: _isTracking ? Colors.red : Colors.green,
-                    foregroundColor: Colors.white,
+                const Divider(),
+                Text(
+                  '${data?.stepCount ?? 0}',
+                  style: const TextStyle(
+                    fontSize: 64,
+                    fontWeight: FontWeight.bold,
+                    color: Color(0xFF6366F1),
                   ),
                 ),
-              ],
-            ),
-            const Divider(),
-
-            // Contador
-            Text(
-              '${_currentData?.stepCount ?? 0}',
-              style: const TextStyle(
-                fontSize: 64,
-                fontWeight: FontWeight.bold,
-                color: Color(0xFF6366F1),
-              ),
-            ),
-            const Text('pasos',
-                style: TextStyle(fontSize: 16, color: Colors.grey)),
-            const SizedBox(height: 16),
-
-            // Indicadores
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-              children: [
-                _buildInfoChip(
-                  icon: _getActivityIcon(_currentData?.activityType),
-                  label: _getActivityLabel(_currentData?.activityType),
-                  color: Colors.blue,
+                const Text(
+                  'pasos',
+                  style: TextStyle(fontSize: 16, color: Colors.grey),
                 ),
-                _buildInfoChip(
-                  icon: Icons.local_fire_department,
-                  label:
-                      '${_currentData?.estimatedCalories.toStringAsFixed(1) ?? "0"} cal',
-                  color: Colors.orange,
+                const SizedBox(height: 16),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                  children: [
+                    _buildInfoChip(
+                      icon: _getActivityIcon(data?.activityType),
+                      label: _getActivityLabel(data?.activityType),
+                      color: Colors.blue,
+                    ),
+                    _buildInfoChip(
+                      icon: Icons.local_fire_department,
+                      label:
+                          '${data?.estimatedCalories.toStringAsFixed(1) ?? "0"} cal',
+                      color: Colors.orange,
+                    ),
+                  ],
                 ),
               ],
             ),
-          ],
-        ),
-      ),
+          ),
+        );
+      },
     );
   }
 

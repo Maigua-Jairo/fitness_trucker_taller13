@@ -23,6 +23,7 @@ class MotionFrame {
     required this.activity,
     required this.rms,
     required this.averageInterval,
+    required this.totalSteps,
   });
 
   final DateTime time;
@@ -34,12 +35,16 @@ class MotionFrame {
 
   /// Promedio de intervalos entre pasos (s). Null si hay menos de 2 pasos.
   final double? averageInterval;
+
+  /// Total de pasos desde que se creó el analizador.
+  final int totalSteps;
 }
 
 /// Datos que se muestran en pantalla durante la calibración
 class MotionDiagnostics {
   const MotionDiagnostics({
     required this.sampleRate,
+    required this.totalSteps,
     required this.rawMagnitude,
     required this.peakRaw,
     required this.rms,
@@ -49,6 +54,7 @@ class MotionDiagnostics {
 
   /// Muestras recibidas en el último segundo
   final int sampleRate;
+  final int totalSteps;
   final double rawMagnitude;
 
   /// Máximo de la magnitud bruta en los últimos 3 s

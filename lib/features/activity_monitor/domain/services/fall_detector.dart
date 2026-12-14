@@ -2,7 +2,7 @@ import '../config/detection_config.dart';
 
 /// Detecta caídas con dos fases consecutivas:
 /// 1) Caída libre: magnitud muy baja sostenida (≥ freeFallMinDuration).
-/// 2) Impacto: magnitud alta dentro de impactWindow tras la caída libre.
+/// 2) Recuperación/impacto: magnitud suficiente dentro de impactWindow.
 /// Correr produce impactos fuertes pero NO caída libre, por eso reduce falsos positivos.
 class FallDetector {
   FallDetector({this.config = DetectionConfig.defaults});

@@ -37,6 +37,7 @@ class DiagnosticsPanel extends StatelessWidget {
               ),
               const SizedBox(height: 6),
               Text('Muestras/s: ${d.sampleRate}'),
+              Text('Pasos detectados: ${d.totalSteps}'),
               Text('Magnitud bruta: ${d.rawMagnitude.toStringAsFixed(1)} m/s²'),
               Text(
                 'Pico 3 s: ${d.peakRaw.toStringAsFixed(1)} '
@@ -47,9 +48,26 @@ class DiagnosticsPanel extends StatelessWidget {
                 '[quieto ${cfg.stillRms}]',
               ),
               Text(
+                'Umbral de paso: ${cfg.stepThreshold} m/s² '
+                '[conteo tras ${cfg.stepSequenceConfirmationCount} pasos '
+                'regulares; correr: ${cfg.minimumStepsForRunning}; '
+                'caminar: ${cfg.minimumStepsForClassification}]',
+              ),
+              Text(
                 'Intervalo pasos: $interval '
-                '[corriendo ≤ '
-                '${cfg.runningMaxIntervalSeconds.toStringAsFixed(2)} s]',
+                '[correr ≤ ${cfg.fastRunningIntervalSeconds.toStringAsFixed(2)} s; '
+                'o ≤ ${cfg.runningMaxIntervalSeconds.toStringAsFixed(2)} s '
+                'con RMS ≥ ${cfg.runningMinRms}]',
+              ),
+              Text(
+                'Caída: < ${cfg.freeFallThreshold} m/s² por '
+                '${cfg.freeFallMinDuration.inMilliseconds} ms; '
+                'impacto ≥ ${cfg.impactThreshold} m/s²; '
+                'espera ${cfg.fallCooldown.inSeconds} s',
+              ),
+              Text(
+                'Estabilidad del estado: '
+                '${cfg.debounceHold.inMilliseconds} ms',
               ),
               Text('Estado calculado: ${d.activity.label}'),
             ],
